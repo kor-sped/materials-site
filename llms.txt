@@ -690,6 +690,22 @@
 - [수 감각 27 — 가까운 몇십·몇백 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-sense-27-v2.html): 점을 찍어요 · 가운데를 찾아요 · 가까운 쪽 골라요. 약 3분, 자막이 있어요.
 - [수 감각 28 — 수의 범위 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-sense-28-v1.html): 이상·이하는 들어가요 · 초과·미만은 빠져요 · ● 들어감, ○ 빠짐. 약 3분, 자막이 있어요.
 - [수 감각 29 — 올림·버림·반올림 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-sense-29-v1.html): 어느 자리까지 밑줄 · 바로 아래 자리 · 5부터 올려요. 약 3분, 자막이 있어요.
+- [자료 1 — 같은 것·다른 것 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-1-v1.html): 색을 봐요 · 모양을 봐요 · 크기도 봐요. 약 4분, 자막이 있어요.
+- [자료 2 — 기준으로 나누기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-2-v1.html): 기준을 정해요 · 하나씩 들어요 · 맞는 쟁반에 놓아요. 약 4분, 자막이 있어요.
+- [자료 3 — 세고 견주기 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-3-v1.html): 줄 세워요 · 짝지어요 · 남은 것을 세요. 약 3분, 자막이 있어요.
+- [자료 4 — 기준 찾기 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-4-v1.html): 같은 점을 찾아요 · 기준을 말해요 · 누가 해도 같게. 약 3분, 자막이 있어요.
+- [자료 5 — 두 기준 겹쳐 나누기 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-5-v1.html): 하나씩 물어요 · 둘 다 네면 가운데 · 둘 다 아니면 밖. 약 3분, 자막이 있어요.
+- [자료 6 — 표 만들기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-6-v1.html): 세면 / 그어요 · 正 하나는 5 · 합계는 모두. 약 4분, 자막이 있어요.
+- [자료 7 — 표 읽기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-7-v1.html): 낱말을 찾아요 · 아래 수를 읽어요 · 합계는 모두. 약 4분, 자막이 있어요.
+- [자료 8 — ○ 그래프 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-8-v1.html): 아래부터 채워요 · 한 칸에 하나 · 높은 줄이 많아요. 약 4분, 자막이 있어요.
+- [자료 9 — 표와 그래프 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-9-v1.html): 표는 수가 보여요 · 그래프는 높이가 보여요 · 같은 자료예요. 약 3분, 자막이 있어요.
+- [자료 10 — 그림그래프 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-10-v1.html): 큰 그림은 10 · 작은 그림은 1 · 큰 것부터 세요. 약 4분, 자막이 있어요.
+- [자료 11 — 막대그래프 읽기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-11-v1.html): 한 칸이 몇? · 끝에서 옆으로 · 뛰어 세요. 약 4분, 자막이 있어요.
+- [자료 12 — 막대그래프 그리기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-12-v1.html): 한 칸을 정해요 · 점을 찍어요 · 점까지 칠해요. 약 4분, 자막이 있어요.
+- [자료 13 — 조사하기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-13-v1.html): 질문을 정해요 · 묻고 / 그어요 · 표·그래프로. 약 4분, 자막이 있어요.
+- [자료 14 — 꺾은선그래프 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-14-v1.html): 요일 줄을 위로 · 점에서 옆으로 · 선을 봐요. 약 4분, 자막이 있어요.
+- [자료 15 — 평균 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-15-v1.html): 높은 데서 옮겨요 · 모두 더해요 · 개수로 나눠요. 약 4분, 자막이 있어요.
+- [자료 16 — 띠그래프·원그래프 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-16-v1.html): 넓은 칸이 많아요 · 전체는 100% · 알맞게 골라요. 약 4분, 자막이 있어요.
 - [측정 1 — 길이·높이 비교 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-measure-1-v1.html): 끝을 맞춰요 · 길다·짧다 · 높다·낮다. 약 4분, 자막이 있어요.
 - [측정 2 — 무게·들이·넓이 비교 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-measure-2-v1.html): 무게: 저울 · 들이: 옮겨 붓기 · 넓이: 겹치기. 약 4분, 자막이 있어요.
 - [측정 3 — 여러 단위로 재기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-measure-3-v1.html): 빈틈없이 이어요 · 하나씩 세요 · 작은 단위 → 큰 수. 약 4분, 자막이 있어요.
