@@ -643,6 +643,24 @@
 - [돈 2 — 같은 동전 세기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-money-2-v1.html): 동전 값만큼 뛰어요 · 마지막 수가 얼마 · 개수가 아니라 값. 약 4분, 자막이 있어요.
 - [돈 3 — 섞어 세기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-money-3-v1.html): 큰 돈부터 세요 · 이어서 세요 · 같은 값, 다른 동전. 약 4분, 자막이 있어요.
 - [돈 4 — 물건 사기와 거스름돈 영상 (5분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-money-4-v1.html): 가진 돈 먼저 세요 · 값과 견줘요 · 거스름돈 = 낸 돈 − 값. 약 5분, 자막이 있어요.
+- [변화와 관계 1 — 반복 무늬 영상 (5분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-1-v1.html): 되풀이 묶음을 찾아요 · 묶음에 테두리를 쳐요 · 다음 묶음 첫째를 놓아요. 약 5분, 자막이 있어요.
+- [변화와 관계 2 — 규칙 바꿔 나타내기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-2-v1.html): 약속을 먼저 정해요 · 하나씩 바꿔요 · 모양이 달라도 같은 규칙. 약 4분, 자막이 있어요.
+- [변화와 관계 3 — 내가 만든 규칙 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-3-v1.html): 한 묶음을 정해요 · 묶음을 되풀이해요 · 안 맞는 곳을 고쳐요. 약 4분, 자막이 있어요.
+- [변화와 관계 4 — 100판 규칙 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-4-v1.html): 옆으로 1씩 커져요 · 아래로 10씩 커져요 · 위로 10씩 작아져요. 약 4분, 자막이 있어요.
+- [변화와 관계 5 — 뛰어 세기 규칙 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-5-v1.html): 같은 크기로 뛰어요 · 둘씩 짝지어 봐요 · 하나 남으면 홀수. 약 4분, 자막이 있어요.
+- [변화와 관계 6 — 늘어나는 모양 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-6-v1.html): 모양마다 칸을 세요 · 늘어난 칸을 봐요 · 다음 모양을 만들어요. 약 4분, 자막이 있어요.
+- [변화와 관계 7 — 덧셈표·곱셈표 규칙 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-7-v1.html): 왼쪽과 위쪽을 짚어요 · 한 줄을 색칠해요 · 몇씩 커지는지 봐요. 약 4분, 자막이 있어요.
+- [변화와 관계 8 — 생활 속 규칙 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-8-v1.html): 같은 요일은 세로줄 · 아래로 7씩 커져요 · 자리 번호도 규칙. 약 4분, 자막이 있어요.
+- [변화와 관계 9 — 수 배열 규칙 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-9-v1.html): 옆 수와 견주어요 · 모든 사이를 확인해요 · +, −, ×로 써요. 약 4분, 자막이 있어요.
+- [변화와 관계 10 — 도형 배열 규칙 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-10-v1.html): 모양마다 세어 써요 · 표로 정리해요 · 늘어난 수를 더해요. 약 4분, 자막이 있어요.
+- [변화와 관계 11 — 계산식 규칙 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-11-v1.html): 바뀌는 수에 ○해요 · 몇씩 바뀌는지 봐요 · 계산기로 확인해요. 약 4분, 자막이 있어요.
+- [변화와 관계 12 — 등호 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-12-v1.html): 양쪽을 다 계산해요 · 같으면 참이에요 · □로 양쪽을 맞춰요. 약 4분, 자막이 있어요.
+- [변화와 관계 13 — 대응을 표로 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-13-v1.html): 짝을 표로 써요 · 위아래를 견주어요 · 규칙을 찾아요. 약 4분, 자막이 있어요.
+- [변화와 관계 14 — 대응을 식으로 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-14-v1.html): □는 넣은 수 · △는 나온 수 · △ = □ × 4. 약 4분, 자막이 있어요.
+- [변화와 관계 15 — 비 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-15-v1.html): 말한 순서대로 써요 · : 는 '대'라 읽어요 · 뒤가 기준량이에요. 약 4분, 자막이 있어요.
+- [변화와 관계 16 — 비율 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-16-v1.html): 기준량이 분모예요 · 100칸 중 몇 칸이 % · 같은 양, 세 가지 표기. 약 4분, 자막이 있어요.
+- [변화와 관계 17 — 비례식 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-17-v1.html): 앞뒤에 같은 수를 곱해요 · 같은 수로 나눠도 돼요 · 그래도 같은 비예요. 약 4분, 자막이 있어요.
+- [변화와 관계 18 — 비례배분 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-change-18-v1.html): 두 수를 더해요 · 몇 번 주는지 봐요 · 더해서 처음 수인지 봐요. 약 4분, 자막이 있어요.
 - [수 감각 1 — 구체물 세기 영상 (5분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-sense-1-v1.html): 하나에 수 하나 · 센 것은 옆으로 · 말한 수에서 멈춰요. 약 5분, 자막이 있어요.
 - [수 감각 2 — 마지막 수가 전체 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-sense-2-v1.html): 마지막 수가 모두 · 다시 안 세요 · 흩어도 같은 수. 약 4분, 자막이 있어요.
 - [수 감각 3 — 순간 보기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-sense-3-v1.html): 세지 말고 봐요 · 윗줄 꽉 = 5 · 빈칸을 봐요. 약 4분, 자막이 있어요.
