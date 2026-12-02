@@ -545,6 +545,10 @@
 - [6학년 2학기 5단원 「원의 둘레와 넓이」 — 쉬운 영상 (1분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-6-2-5-easy-v1.html): 굴러가는 바퀴로 원주와 원주율을 알아봐요. 짧고 천천히.
 - [6학년 2학기 6단원 「원기둥, 원뿔, 구」 — 단원 전체 영상 (14분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-6-2-6-v1.html): 원기둥은 밑면 2개, 원뿔은 꼭짓점 1개, 구는 어디서 보아도 원. 15분 영상, 자막이 있어요.
 - [6학년 2학기 6단원 「원기둥, 원뿔, 구」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-6-2-6-easy-v1.html): 캔 · 고깔 · 공으로 원기둥 · 원뿔 · 구를 알아봐요. 짧고 천천히.
+- [가능성 1 — 가능성을 말로 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-chance-1-v1.html): 없으면 불가능 · 반씩이면 반반 · 다 있으면 확실. 약 4분, 자막이 있어요.
+- [가능성 2 — 가능성 견주기 영상 (5분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-chance-2-v1.html): 띠 위에 놓아요 · 왼쪽은 작아요 · 오른쪽은 커요. 약 5분, 자막이 있어요.
+- [가능성 3 — 가능성을 수로 영상 (5분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-chance-3-v1.html): 불가능은 0 · 반반은 1/2 · 확실은 1. 약 5분, 자막이 있어요.
+- [가능성 4 — 예상하기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-chance-4-v1.html): 많이 든 색을 봐요 · 예상해요 · 꺼내서 확인해요. 약 4분, 자막이 있어요.
 - [곱셈과 나눗셈 1 — 똑같이 묶어 세기 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-muldiv-1-v1.html): 묶음 = 똑같이 모은 것 · 한 묶음에 몇 개? · 묶음은 몇 개?. 약 3분, 자막이 있어요.
 - [곱셈과 나눗셈 2 — 묶음 뛰어 세기 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-muldiv-2-v1.html): 묶음째 뛰어 세요 · 뛴 횟수 = 묶음 수 · 멈춘 곳 = 모두. 약 3분, 자막이 있어요.
 - [곱셈과 나눗셈 3 — 몇의 몇 배 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-muldiv-3-v1.html): 몇 배 = 몇 번 있나 · 3의 4배 = 3씩 4묶음 · 더하기가 아니에요. 약 3분, 자막이 있어요.
