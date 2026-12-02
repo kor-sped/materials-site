@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="문서열쇠" content="읽기3세트-22-극본"><meta name="버전" content="1"><meta name="양식" content="MAK 학습지 새 양식 2026-09-16">
+<title>갈래별 읽기 3세트 22 눈사람과 아이</title>
+<style>
+  :root{--ink:#16323D;--ink2:#4A6272;--ink3:#8799A5;--rule:#C6D5DD;--rule2:#E3ECF0;--blue:#1F5D8C;--blue-tint:#E4EFF6;--amber:#BF860F;--amber-tint:#FAF0D9;--tint:#EFF4F7;--red:#B5432F;--red-tint:#FBEAE6;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:#DFE8ED;color:var(--ink);font-family:'Gothic A1','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:13pt;line-height:1.6;-webkit-font-smoothing:antialiased;padding:0 10px 60px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .bar{position:sticky;top:0;z-index:50;background:rgba(223,232,237,.95);border-bottom:1px solid var(--rule);display:flex;gap:6px;align-items:center;justify-content:center;padding:8px 10px;margin:0 -10px 20px;flex-wrap:wrap;}
+  .bar button{font-family:inherit;font-size:10pt;font-weight:500;color:var(--ink);background:#fff;border:1px solid var(--rule);border-radius:2px;padding:5px 13px;cursor:pointer;}
+  .bar button:hover{background:var(--ink);color:#fff;}
+  .bar .tag{font-size:8.5pt;letter-spacing:.14em;font-weight:800;color:var(--ink3);}
+  .page{position:relative;background:#fff;width:210mm;max-width:100%;margin:0 auto 18px;padding:11mm 13mm 9mm;border:1px solid var(--rule);box-shadow:0 2px 12px rgba(22,50,61,.10);min-height:297mm;display:flex;flex-direction:column;}
+  .head{border-bottom:2px solid var(--ink);padding-bottom:5px;margin-bottom:8px;}
+  .head .eyebrow{font-size:9pt;letter-spacing:.16em;font-weight:800;color:var(--blue);}
+  .head h1{font-family:'Gowun Batang',serif;font-weight:700;font-size:19pt;line-height:1.22;letter-spacing:-.02em;margin:4px 0 4px;}
+  .head .lede{font-size:9.5pt;color:var(--ink2);}
+  .phead{display:flex;align-items:baseline;gap:8px;border-bottom:1.5px solid var(--ink);padding-bottom:3px;margin:4px 0 6px;}
+  .phead .n{font-family:'IBM Plex Mono',monospace;font-size:8.5pt;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--blue);padding:2px 8px;flex:none;}
+  .phead.m .n{background:var(--red);}
+  .phead h2{font-family:'Gowun Batang',serif;font-weight:700;font-size:13pt;letter-spacing:-.01em;}
+  .phead small{font-size:8.5pt;color:var(--ink3);font-weight:500;}
+  .rule{background:var(--tint);border-left:4px solid var(--blue);padding:6px 12px;margin:4px 0 8px;}
+  .rule.c{text-align:center;}
+  .rule .big{font-family:'Gowun Batang',serif;font-size:14pt;font-weight:700;line-height:1.4;}
+  .rule .big .one{font-size:22pt;color:var(--blue);vertical-align:-3px;}
+  .rule .ex{font-size:11pt;margin-top:3px;color:var(--ink2);}
+  .rule b{color:var(--blue);}
+  .say{color:var(--blue);font-weight:800;}
+  .note{background:var(--amber-tint);border-left:4px solid var(--amber);padding:5px 10px;margin:4px 0 6px;font-size:10pt;line-height:1.5;}
+  .note b:first-child{color:var(--amber);}
+  .warn{background:var(--red-tint);border-left:4px solid var(--red);padding:5px 10px;margin:4px 0 6px;font-size:10pt;font-weight:700;color:#7a2d20;}
+  .steps{list-style:none;counter-reset:s;margin:4px 0 8px;}
+  .steps li{counter-increment:s;position:relative;padding-left:34px;margin:0 0 6px;font-size:12pt;line-height:1.55;}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:3px;width:24px;height:24px;border:2px solid var(--blue);color:var(--blue);border-radius:50%;font-size:10pt;font-weight:800;display:flex;align-items:center;justify-content:center;}
+  .meta{font-size:14pt;font-weight:700;color:var(--ink);margin:2px 0 8px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 28px;}
+  .meta .line{display:inline-block;border-bottom:2px solid var(--ink);min-width:80px;height:26px;vertical-align:bottom;}
+  .meta .line.name{min-width:150px;}
+  .cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:10px 0 4px;}
+  .card{border:1.5px solid var(--rule);padding:10px 8px 12px;text-align:center;}
+  .card .num{font-family:'Gowun Batang',serif;font-size:44pt;font-weight:700;line-height:1;letter-spacing:.02em;}
+  .card .num .one{color:var(--blue);font-size:54pt;}
+  .card .read{font-size:20pt;font-weight:800;margin-top:6px;}
+  .card .read b{background:var(--amber-tint);padding:0 6px;}
+  .items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 10px;}
+  .items.c1{grid-template-columns:1fr;}
+  .items.c2{grid-template-columns:repeat(2,1fr);gap:0 24px;}
+  .items.c3{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px;}
+  .items.c5{grid-template-columns:repeat(5,1fr);gap:0 8px;}
+  .item{border-bottom:1.5px solid var(--rule);padding:8px 4px 8px;}
+  .item .no{font-family:'IBM Plex Mono',monospace;font-size:10pt;color:var(--ink3);display:block;}
+  .item .num{font-family:'Gowun Batang',serif;font-size:44pt;font-weight:700;line-height:1.05;display:block;letter-spacing:.02em;}
+  .item .num.s{font-size:24pt;white-space:nowrap;letter-spacing:0;}
+  .item .num .one{color:var(--blue);}
+  .item .mk{display:block;font-size:20pt;letter-spacing:.18em;color:var(--ink2);margin-top:2px;white-space:nowrap;}
+  .item .mk.x{letter-spacing:.3em;}
+  .item .hint{display:block;font-size:10pt;color:var(--ink3);}
+  .item .sub2{display:block;font-size:12pt;color:var(--ink2);}
+  .item .work{display:grid;grid-template-columns:.55fr 1fr 1fr 1fr;grid-template-rows:repeat(3,12mm);margin-top:5px;border:1.5px solid var(--rule);}
+  .item .work i{display:block;border-right:1px solid var(--rule2);border-bottom:1px solid var(--rule2);}
+  .item .work i:nth-child(4n){border-right:0;}
+  .item .work i:nth-child(n+9){border-bottom:0;border-top:1.5px solid var(--ink2);margin-top:-1px;}
+  .item .work i:nth-child(4n+1){background:var(--bg);}
+  .item .num.s.w{letter-spacing:.03em;font-size:20pt;}
+  .items.c3 .num.s.w{font-size:24pt;}
+  .item .ans{display:block;font-size:11pt;margin-top:6px;color:var(--ink2);}
+  .item .ans u{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:38px;height:16px;text-decoration:none;}
+  .item .mul{display:block;font-size:10.5pt;margin-top:4px;color:var(--ink2);}
+  .item .mul span{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:30px;text-align:center;margin:0 2px;}
+  .item.dv{padding:12px 4px 16px;}
+  .item.dv .mul{font-size:13pt;margin-top:12px;line-height:1.6;display:flex;align-items:flex-end;gap:5px;white-space:nowrap;}
+  .item.dv .mul span{flex:1 1 0;min-width:0;height:26px;margin:0;}
+  .item.dv.nm{padding:24px 4px 28px;}
+  .item.dv .ans .chk{display:flex;align-items:flex-end;gap:4px;margin-top:10px;font-size:12.5pt;white-space:nowrap;}
+  .item.dv .ans .chk u{flex:1 1 0;min-width:0;height:24px;margin:0;}
+  .item.dv .ans{font-size:14pt;margin-top:10px;line-height:2.1;}
+  .item.dv .ans u{min-width:80px;height:26px;vertical-align:bottom;margin:0 6px 0 2px;}
+  .item .sent{font-size:20pt;font-weight:700;line-height:1.4;display:block;}
+  .item .sent u{text-decoration-color:var(--blue);text-decoration-thickness:2.5px;text-underline-offset:4px;}
+  .tbl{width:100%;border-collapse:collapse;margin:6px 0 10px;font-size:11.5pt;}
+  .tbl th,.tbl td{border:1.5px solid var(--rule);padding:6px 8px;text-align:center;vertical-align:middle;}
+  .tbl th{background:var(--tint);font-size:10pt;font-weight:800;color:var(--ink2);letter-spacing:.04em;}
+  .tbl td.l{text-align:left;}
+  .tbl td.w{font-family:'Gowun Batang',serif;font-size:26pt;font-weight:700;}
+  .tbl td.j{font-family:'Gowun Batang',serif;font-size:20pt;font-weight:700;color:var(--blue);}
+  .tbl td.mk{font-size:15pt;letter-spacing:.25em;color:var(--ink2);white-space:nowrap;}
+  .tbl td.faint{color:#DCE5EA;font-size:9pt;}
+  .tbl td.cell{height:34px;}
+  .tbl td.flash{font-family:'Gowun Batang',serif;font-size:18pt;font-weight:700;}
+  .bigcards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px;}
+  .bigcard{border:2.5px dashed var(--ink3);border-radius:6px;height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .bigcard .l{font-family:'Gowun Batang',serif;font-size:140px;font-weight:700;line-height:1;}
+  .bigcard .hint{font-size:11pt;margin-top:8px;color:var(--ink2);}
+  .cut{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .cut div{border:2.5px dashed var(--ink3);border-radius:6px;padding:16px 6px;text-align:center;}
+  .cut .g{font-family:'Gowun Batang',serif;font-size:84pt;line-height:1.05;font-weight:700;}
+  .cut .h{font-size:11pt;border-top:1px solid var(--rule);margin-top:8px;padding-top:4px;color:var(--ink2);}
+  .clocks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 14px;}
+  .clock{border:1.5px solid var(--rule);padding:8px;text-align:center;}
+  .clock svg{width:100%;max-width:150px;height:auto;}
+  .clock .ans{font-size:15pt;margin-top:4px;}
+  .clock .blank{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:56px;height:22px;}
+  .nc{display:grid;grid-template-columns:1fr;gap:8px;}
+  .nc>div{border:1.5px solid var(--rule);padding:6px 14px;display:flex;align-items:center;gap:16px;}
+  .nc .d{font-family:'Gowun Batang',serif;font-size:40pt;font-weight:700;min-width:64px;text-align:center;color:var(--blue);}
+  .nc .k{font-size:24pt;font-weight:800;min-width:110px;}
+  .nc .dots{font-size:16pt;letter-spacing:3px;min-width:150px;color:var(--ink2);}
+  .nc .t{font-size:13pt;color:var(--ink2);} .nc .t b{color:var(--ink);}
+  .check{border:2px solid var(--ink);padding:6px 12px;margin:8px 0;}
+  .check .it{font-size:13pt;font-weight:800;margin:5px 0;}
+  .check .it small{font-size:10.5pt;font-weight:400;color:var(--ink2);display:block;}
+  .sc{border:1.5px solid var(--rule);background:var(--tint);padding:6px 12px;margin-top:8px;font-size:10.5pt;}
+  /* 자유롭게 연습하기 — 장의 남는 여백을 채우는 흐릿한 가로줄(2026-09-17 사용자). 여백이 28mm보다 작으면 저절로 숨는다 */
+  .free{flex:1 1 0;min-height:0;position:relative;margin-top:6mm;container-type:size;}
+  .free .fl{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--amber-tint);border-left:4px solid var(--amber);padding:0 10px;font-size:10pt;font-weight:800;color:var(--amber);display:flex;align-items:center;}   /* 메모 상자와 같은 노란 띠 */
+  .free .lines{position:absolute;left:0;right:0;top:9mm;bottom:2mm;background:repeating-linear-gradient(to bottom,transparent 0 16mm,#D3DDE3 16mm 16.5mm);-webkit-print-color-adjust:exact;print-color-adjust:exact;}   /* 띠 아래 한 줄 띄고 시작, 줄 간격 16.5mm(아이들 큰 글씨) */
+  @container (max-height:20mm){.free .fl,.free .lines{display:none;}}   /* 2026-09-18: 32→20mm */
+  .foot{margin-top:auto;padding-top:5px;border-top:1px solid var(--rule);font-size:9pt;color:var(--ink3);display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;}   /* 2026-09-18 사용자: 꼬리말은 항상 종이 아래(margin-top:auto) */
+  .foot .brand{letter-spacing:.06em;}
+  .foot b{color:var(--ink2);}
+  @media print{body{background:#fff;padding:0}.bar{display:none}.page{border:none;box-shadow:none;margin:0;width:auto;min-height:276mm;padding:0;break-after:page;height:auto}   /* min-height: 종이를 채워야 '자유롭게 연습하기'가 남는 여백만큼 늘어난다 */.page:last-child{break-after:auto}.page{padding-bottom:12mm}.foot{position:absolute;left:0;right:0;bottom:0}   /* 2026-09-18 인쇄: 꼬리말 절대 위치로 종이 아래 고정 */
+    .item{padding:5px 4px}.item .num{font-size:40pt}.item .num.s{font-size:22pt}.item .num.s.w{font-size:19pt}.items.c3 .num.s.w{font-size:22pt}.item .mk{font-size:18pt}.card .num{font-size:40pt}.card .num .one{font-size:48pt}.card .read{font-size:18pt}.rule .big{font-size:18pt}.rule .big .one{font-size:28pt}.head h1{font-size:23pt}.bigcard{height:250px}.bigcard .l{font-size:120px}.cut .g{font-size:72pt}
+    @page{size:A4;margin:0}}
+
+  .phead{flex-wrap:wrap;align-items:flex-end;row-gap:2px;}
+  .phead .ph-l{display:flex;align-items:baseline;gap:8px;flex:1 1 auto;min-width:0;}
+  .phead .meta.in{margin:0 0 0 auto;font-size:13pt;gap:4px 16px;flex:none;}
+  .phead .meta.in .line{min-width:52px;height:24px;}
+  .phead .meta.in .line.name{min-width:120px;}
+  .phead .meta.in .line.period{min-width:30px;}
+
+  .key{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0 8px;}
+  .key div{border:1.5px solid var(--rule);padding:8px 8px 10px;text-align:center;}
+  .key .k{font-size:9pt;letter-spacing:.14em;font-weight:800;color:var(--blue);}
+  .key .t{font-family:'Gowun Batang',serif;font-size:15pt;font-weight:700;line-height:1.3;margin-top:2px;}
+  .key .t .one{color:var(--blue);font-size:22pt;}
+  .big3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:4px 0 8px;}
+  .big3.c2{grid-template-columns:1fr 1fr;}
+  .big3 div{border:1.5px solid var(--rule);text-align:center;padding:6px 4px 8px;}
+  .big3 .g{font-family:'Gowun Batang',serif;font-size:38pt;font-weight:700;line-height:1.1;}
+  .big3 .g.go{font-family:'Gothic A1','Apple SD Gothic Neo',sans-serif;font-weight:800;}
+  .big3 .g .one{color:var(--blue);}
+  .big3 .r{font-size:13pt;font-weight:800;color:var(--ink2);}
+  .big3 .r b{background:var(--amber-tint);padding:0 5px;color:var(--ink);}
+  .home{border-top:1px dashed var(--rule);margin-top:8px;padding-top:6px;font-size:10.5pt;color:var(--ink2);}
+  .tr{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin:4px 0 8px;}
+  .tr .c{border:1.5px solid var(--rule);height:19mm;display:flex;align-items:center;justify-content:center;font-family:'Gowun Batang',serif;font-size:40pt;font-weight:700;position:relative;}
+  .tr .c.model{border:2px solid var(--blue);color:var(--blue);}
+  .tr .c.faint{color:#C9D6DE;}
+  .tr .c .dot{position:absolute;width:8px;height:8px;border-radius:50%;background:#B5432F;}
+  .tr .c .tag{position:absolute;top:1px;left:4px;font-size:7.5pt;color:var(--ink3);font-family:'Gothic A1',sans-serif;font-weight:800;}
+  .vt{width:100%;border-collapse:collapse;margin:6px 0 8px;}
+  .vt th,.vt td{border:1.5px solid var(--rule);text-align:center;vertical-align:middle;}
+  .vt th{font-family:'Gothic A1','Apple SD Gothic Neo',sans-serif;font-size:30pt;font-weight:800;padding:4px 0;background:#fff;}
+  .vt th.l,.vt td.l{font-size:11pt;font-weight:800;color:var(--ink2);background:var(--tint);width:64px;}
+  .vt td{height:15mm;font-size:12pt;color:var(--ink3);}
+  .vt td.sum{height:11mm;font-size:11pt;color:var(--ink2);}
+  .cnt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 12px;}
+  .cnt .q{border:1.5px solid var(--rule);padding:6px 8px;}
+  .cnt .q .no{font-family:'IBM Plex Mono',monospace;font-size:9pt;color:var(--ink3);}
+  .cnt .q .ex{font-family:'Gowun Batang',serif;font-size:30pt;font-weight:700;white-space:nowrap;line-height:1.1;}
+  .cnt .q .ex .one{color:var(--blue);}
+  .cnt .q .ex u{display:inline-block;border-bottom:2.5px solid var(--ink);min-width:1.3em;height:.9em;text-decoration:none;}
+  .cnt .q .ln{display:block;border-bottom:1.2px dashed var(--rule);height:12mm;margin-top:4px;font-size:9.5pt;color:var(--ink3);}
+  .cnt.dv .q .ex{font-size:15pt;white-space:nowrap;line-height:1.3;} .cnt.dv .q .ln{height:7mm;font-size:8.5pt;}
+  .wl{margin:4px 0 8px;}
+  .wl .row{display:flex;align-items:flex-end;gap:8px;margin:0 0 6px;}
+  .wl .row .lab{font-size:11pt;font-weight:800;color:var(--blue);min-width:52px;}
+  .wl .row .ln{flex:1;border-bottom:1.5px solid var(--ink);height:13mm;font-family:'Gowun Batang',serif;font-size:20pt;color:#C9D6DE;font-weight:700;line-height:13mm;white-space:nowrap;overflow:hidden;}
+  .wl .row .ln.w{color:transparent;}
+  .pick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 8px;}
+  .pick.c2{grid-template-columns:1fr 1fr;} .pick.c4{grid-template-columns:repeat(4,1fr);}
+  .pick .q{border:1.5px solid var(--rule);text-align:center;padding:8px 4px 8px;}
+  .pick .q .w{font-family:'Gowun Batang',serif;font-size:24pt;font-weight:700;line-height:1.2;}
+  .pick .q .o{font-size:14pt;color:var(--ink2);margin-top:4px;letter-spacing:.04em;white-space:nowrap;}
+  .pick .q .o b{color:var(--blue);}
+  .cutcard{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0;}
+  .cutcard div{border:2.5px dashed var(--ink3);border-radius:6px;padding:14px 6px;text-align:center;}
+  .cutcard .g{font-family:'Gowun Batang',serif;font-size:24pt;font-weight:700;line-height:1.25;}
+  .cutcard .h{font-size:10.5pt;color:var(--ink2);border-top:1px solid var(--rule);margin-top:8px;padding-top:4px;}
+  .ck{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 12px;}
+  .ck .q{border:1.5px solid var(--rule);padding:6px;text-align:center;}
+  .ck .q .a{font-size:14pt;margin-top:2px;white-space:nowrap;}
+  .ck .q .a u{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:44px;height:20px;text-decoration:none;}
+  @media print{.tr .c{height:16mm;font-size:34pt}.vt td{height:13mm}.vt th{font-size:26pt}.cnt .q .ex{font-size:26pt}.cnt.dv .q .ex{font-size:14pt}.cnt .q .ln{height:10mm}.wl .row .ln{height:11mm;line-height:11mm}.pick .q .w{font-size:21pt}.cutcard .g{font-size:21pt}}
+
+  .rp{--ax-ink:#1b1b1b;--ax-ink2:#474747;--ax-ink3:#919191;--ax-line:#d4d4d4;--ax-soft:#f1f1f1;
+      --ax-blue-bg:#e3effe;--ax-blue-bd:#a1caff;--ax-blue-tx:#003978;--ax-yel-bg:#fdf3d6;--ax-yel-bd:#e3c36c;--ax-yel-tx:#4b3900;
+      --r-in:6px;--r-el:10px;--r-co:12px;}
+  .page.rp{height:297mm;min-height:297mm;overflow:hidden;box-sizing:border-box;padding-top:21mm;padding-bottom:9mm;}
+  .page.rp[data-over="1"]{outline:4px solid #de4745;}
+  .rp .rpb{--k:1;flex:none;text-align:left;font-family:'Gothic A1','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--ax-ink);}
+  .rp .foot{margin-top:auto;}
+  .rp .chips{display:flex;gap:calc(6px*var(--k));flex-wrap:wrap;margin:calc(5mm*var(--k)) 0 calc(3mm*var(--k));}
+  .rp .chip{border-radius:999px;padding:1px 11px;font-size:calc(10pt*var(--k));font-weight:800;background:var(--ax-blue-bg);color:var(--ax-blue-tx);border:1px solid var(--ax-blue-bd);}
+  .rp .chip.gr{background:#fff;color:var(--ax-ink2);border-color:var(--ax-line);}
+  .rp .tt{font-size:calc(24pt*var(--k));font-weight:900;letter-spacing:-.02em;margin:0 0 calc(4mm*var(--k));}
+  .rp .greet{font-size:calc(17pt*var(--k));font-weight:800;margin:0 0 calc(2mm*var(--k));}
+  .rp .txt p{font-size:calc(18.5pt*var(--k));line-height:1.9;font-weight:600;margin:0 0 calc(3.5mm*var(--k));text-align:justify;word-break:normal;text-indent:1em;}
+  .rp .sign{text-align:right;font-size:calc(15pt*var(--k));font-weight:700;}
+  .rp .pn{display:inline-flex;width:calc(8mm*var(--k));height:calc(8mm*var(--k));border-radius:50%;background:var(--ax-ink);color:#fff;font-size:calc(11pt*var(--k));font-weight:800;align-items:center;justify-content:center;margin-right:2mm;vertical-align:2px;flex:none;}
+  .rp .badge{display:inline-flex;align-items:center;justify-content:center;min-width:calc(6.5mm*var(--k));height:calc(6.5mm*var(--k));padding:0 4px;border-radius:var(--r-in);background:var(--blue);color:#fff;font-size:calc(10pt*var(--k));font-weight:900;flex:none;box-sizing:border-box;}
+  .rp .badge.y{background:var(--ax-yel-bd);color:var(--ax-yel-tx);}
+  .rp .call{border-radius:var(--r-co);background:var(--ax-yel-bg);border:1px solid var(--ax-yel-bd);padding:calc(2mm*var(--k)) 4mm;margin:0 0 calc(3mm*var(--k));color:var(--ax-yel-tx);}
+  .rp .call .h{font-size:calc(9.5pt*var(--k));font-weight:900;letter-spacing:.06em;margin-bottom:1mm;}
+  .rp .call ol{list-style:none;margin:0;padding:0;}
+  .rp .call li{display:flex;align-items:center;gap:2mm;font-size:calc(11.5pt*var(--k));font-weight:700;line-height:1.7;}
+  .rp .card{border:1px solid var(--ax-line);border-radius:var(--r-co);background:#fff;padding:calc(2.4mm*var(--k)) 4mm calc(2.6mm*var(--k));margin:0 0 calc(2.6mm*var(--k));}
+  .rp .card .st{display:flex;align-items:center;gap:2mm;flex-wrap:wrap;font-size:calc(15pt*var(--k));font-weight:800;margin:0 0 calc(1.4mm*var(--k));}
+  .rp .card .st.sub{font-size:calc(12.5pt*var(--k));font-weight:700;color:var(--ax-ink2);padding-left:calc(10mm*var(--k));}
+  .rp .opt{display:inline-flex;align-items:center;gap:3px;border:1.5px solid var(--ax-line);border-radius:999px;padding:0 12px;font-size:calc(15pt*var(--k));font-weight:800;background:#fff;}
+  .rp .opt b{color:var(--blue);}
+  .rp .ops{display:flex;flex-wrap:nowrap;gap:2.5mm;margin:0 0 calc(1.6mm*var(--k)) 0;white-space:nowrap;}
+  .rp .card .ptx{font-size:calc(14.5pt*var(--k));line-height:2.15;font-weight:600;text-align:justify;word-break:normal;text-indent:1em;margin-top:calc(1mm*var(--k));}
+  .rp .h3{font-size:calc(12.5pt*var(--k));font-weight:900;margin:calc(2.5mm*var(--k)) 0 calc(1.2mm*var(--k));display:flex;align-items:center;gap:2mm;}
+  .rp .h3 small{font-weight:600;color:var(--ax-ink2);font-size:calc(10pt*var(--k));}
+  .rp .sum{display:grid;grid-template-columns:1fr 1fr;gap:calc(2mm*var(--k)) 3mm;margin:0 0 calc(2mm*var(--k));}
+  .rp .sum div{display:flex;align-items:stretch;border:1px solid var(--ax-line);border-radius:var(--r-el);overflow:hidden;height:calc(11mm*var(--k));}
+  .rp .sum div b{display:flex;align-items:center;justify-content:center;padding:0 3mm;white-space:nowrap;background:var(--ax-soft);font-size:calc(11pt*var(--k));font-weight:800;color:var(--ax-ink2);border-right:1px solid var(--ax-line);flex:none;}
+  .rp .frame{border:1.5px solid var(--blue);border-radius:var(--r-co);padding:calc(1.5mm*var(--k)) 5mm;font-size:calc(14pt*var(--k));font-weight:800;line-height:2.3;}
+  .rp .frame .ln{display:flex;align-items:flex-end;gap:2mm;white-space:nowrap;}
+  .rp .frame .bl{flex:1;border-bottom:2px solid var(--ax-ink);height:calc(10mm*var(--k));}
+  .rp .q{border:1px solid var(--ax-line);border-radius:var(--r-co);background:#fff;padding:calc(3mm*var(--k)) 4mm calc(3mm*var(--k));margin:0 0 calc(3.5mm*var(--k));}
+  .rp .q .qh{display:flex;align-items:flex-start;gap:2.5mm;font-size:calc(14.5pt*var(--k));font-weight:800;line-height:1.5;word-break:keep-all;}
+  .rp .q .ty{flex:none;border-radius:var(--r-in);border:1px solid var(--ax-blue-bd);background:var(--ax-blue-bg);color:var(--ax-blue-tx);font-size:calc(9pt*var(--k));font-weight:900;padding:1px 6px;margin-top:3px;}
+  .rp .q .ab{margin-left:auto;flex:none;width:calc(14mm*var(--k));height:calc(9mm*var(--k));border:1.5px solid var(--ax-ink);border-radius:var(--r-in);}
+  .rp .q ol{list-style:none;margin:calc(2mm*var(--k)) 0 0 calc(10mm*var(--k));padding:0;}
+  .rp .q li{font-size:calc(13.5pt*var(--k));font-weight:600;line-height:1.85;word-break:keep-all;}
+  .rp .q li b{color:var(--blue);margin-right:5px;}
+  .rp .wd{display:grid;grid-template-columns:auto 1fr;border:1px solid var(--ax-line);border-radius:var(--r-co);overflow:hidden;margin:0 0 calc(3mm*var(--k));}
+  .rp .wd > *{padding:calc(2mm*var(--k)) 4mm;border-bottom:1px solid var(--ax-line);font-size:calc(13pt*var(--k));line-height:1.55;word-break:keep-all;}
+  .rp .wd > *:nth-last-child(-n+2){border-bottom:none;}
+  .rp .wd dt{background:var(--ax-soft);font-weight:900;white-space:nowrap;}
+  .rp .wd dd{margin:0;font-weight:600;}
+  .rp .rv{border:1px solid var(--ax-line);border-radius:var(--r-co);padding:calc(1mm*var(--k)) 4mm;}
+  .rp .rv .it{padding:calc(2.2mm*var(--k)) 0;border-bottom:1px dashed var(--ax-line);}
+  .rp .rv .it:last-child{border-bottom:none;}
+  .rp .rv .s{display:flex;align-items:center;flex-wrap:wrap;gap:1.5mm;font-size:calc(13.5pt*var(--k));font-weight:700;line-height:1.7;}
+  .rp .rv .cb{display:inline-flex;gap:2px;}
+  .rp .rv .cb i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:calc(7.5mm*var(--k));height:calc(7.5mm*var(--k));border:1.5px solid var(--ax-ink);border-radius:var(--r-in);font-size:calc(11pt*var(--k));font-weight:800;color:var(--ax-ink2);}
+  .rp .rv .wl{display:block;border-bottom:1.5px solid var(--ax-ink);width:55mm;height:calc(9mm*var(--k));margin:0 0 0 auto;}
+  .rp .ans{margin-top:calc(4mm*var(--k));border-top:1.5px dashed var(--ax-line);padding-top:1.5mm;font-size:calc(8pt*var(--k));line-height:1.5;color:var(--ax-ink3);word-break:keep-all;}
+  .rp .ans b{color:var(--ax-ink2);}
+  .rp .gist{margin-top:calc(4mm*var(--k));border:1.5px solid var(--ax-line);border-radius:var(--r-co);background:var(--ax-soft);padding:calc(2.5mm*var(--k)) 4mm;font-size:calc(12.5pt*var(--k));font-weight:700;line-height:1.75;word-break:keep-all;}
+  .rp .gist b{display:block;font-size:calc(10pt*var(--k));color:var(--blue);font-weight:900;margin-bottom:1mm;}
+  .rp .lo .txt p{font-size:calc(22pt*var(--k));line-height:2.0;}
+  .rp .lo .card .ptx{font-size:calc(17pt*var(--k));}
+  .rp .lo .card .st,.rp .lo .opt{font-size:calc(16.5pt*var(--k));}
+  .rp .lo .q .qh{font-size:calc(16pt*var(--k));} .rp .lo .q li{font-size:calc(15.5pt*var(--k));}
+  .rp .lo .wd > *{font-size:calc(15pt*var(--k));} .rp .lo .rv .s{font-size:calc(15pt*var(--k));} .rp .lo .gist{font-size:calc(14pt*var(--k));}
+  .rp .ln-mode p,.rp .card .ptx.lm{text-align:left;}
+  .rp .card .ptx.lm{text-indent:0;line-height:1.6;}
+  .rp .ln-mode p{line-height:1.7;text-indent:0;}
+  .rp .spk{font-weight:900;color:var(--blue);}
+  .rp .dir{color:var(--ax-ink2);font-weight:600;}
+  .rp .ord{display:inline-flex;align-items:center;border-radius:999px;background:var(--ax-ink);color:#fff;font-size:calc(11.5pt*var(--k));font-weight:800;padding:1px 10px;margin-right:1mm;flex:none;}
+  .rp .stp{display:flex;flex-wrap:wrap;align-items:center;gap:calc(1.5mm*var(--k)) 2mm;border:2px solid var(--blue);border-radius:var(--r-co);background:var(--ax-blue-bg);padding:calc(2mm*var(--k)) 4mm;margin:0 0 calc(3mm*var(--k));}
+  .rp .stp span{font-size:calc(15pt*var(--k));font-weight:900;color:var(--ax-blue-tx);white-space:nowrap;}
+  .rp .stp i{font-style:normal;font-size:calc(15pt*var(--k));font-weight:900;color:var(--blue);}
+  .rp .ta{width:100%;border-collapse:collapse;font-size:calc(13pt*var(--k));line-height:1.5;margin:0 0 calc(2mm*var(--k));}
+  .rp .ta th,.rp .ta td{border:1px solid var(--ax-line);padding:calc(1.6mm*var(--k)) 3mm;text-align:left;vertical-align:top;word-break:keep-all;}
+  .rp .ta th{background:var(--ax-soft);font-size:calc(11pt*var(--k));}
+  .rp .ta td.o{white-space:nowrap;font-weight:800;color:var(--ax-ink2);font-size:calc(11pt*var(--k));}
+  .rp .ta b{color:var(--blue);white-space:nowrap;}
+  .rp .ta-box{border:1.5px solid var(--blue);border-radius:var(--r-co);padding:calc(2mm*var(--k)) 4mm;font-size:calc(13.5pt*var(--k));font-weight:700;line-height:1.7;word-break:keep-all;margin:0 0 calc(2mm*var(--k));}
+  .rp .ta-box b{color:var(--blue);}
+  .rp .qa,.rp .ra{list-style:none;margin:0 0 calc(2mm*var(--k));padding:0;}
+  .rp .qa li{display:flex;align-items:center;gap:2mm;font-size:calc(13.5pt*var(--k));font-weight:600;line-height:1.9;word-break:keep-all;}
+  .rp .qa li b{color:var(--blue);font-weight:900;}
+  .rp .ty2{font-size:calc(9.5pt*var(--k));font-weight:900;border:1px solid var(--ax-blue-bd);background:var(--ax-blue-bg);color:var(--ax-blue-tx);border-radius:var(--r-in);padding:0 6px;}
+  .rp .ra li{font-size:calc(13.5pt*var(--k));font-weight:600;line-height:1.9;border-bottom:1px dashed var(--ax-line);}
+  .rp .ra li b{color:var(--blue);font-weight:900;text-decoration:underline;}
+  .rp .bank{display:flex;flex-wrap:wrap;align-items:center;gap:2mm;margin:0 0 calc(2mm*var(--k));}
+  .rp .bank .opt{font-size:calc(13.5pt*var(--k));padding:0 10px;white-space:nowrap;}
+  .rp .bank .bl0{font-size:calc(10.5pt*var(--k));font-weight:900;color:var(--ax-ink2);margin-right:1mm;}
+  .rp .std{margin-top:calc(3mm*var(--k));font-size:calc(9.5pt*var(--k));color:var(--ax-ink2);line-height:1.6;word-break:keep-all;}
+  .rp .tree{display:flex;align-items:center;margin:calc(2mm*var(--k)) 0 calc(3mm*var(--k));}
+  .rp .tree .tc{flex:0 0 30%;box-sizing:border-box;border:3px solid var(--blue);border-radius:3mm;padding:calc(3mm*var(--k)) 2.5mm;text-align:center;word-break:keep-all;background:#fff;}
+  .rp .tree .tc small{display:block;font-size:calc(9.5pt*var(--k));font-weight:700;color:var(--ink2,#555);}
+  .rp .tree .tc b{display:block;font-size:calc(17pt*var(--k));font-weight:900;line-height:1.3;color:var(--blue);}
+  .rp .tree .bus{flex:0 0 6mm;align-self:stretch;position:relative;}
+  .rp .tree .bus::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px solid #2b3442;}
+  .rp .tree .br{flex:1;display:flex;flex-direction:column;gap:3mm;position:relative;padding-left:6mm;}
+  .rp .tree .br::before{content:"";position:absolute;left:0;top:calc(var(--th)*var(--k)/2);bottom:calc(var(--th)*var(--k)/2);border-left:2px solid #2b3442;}
+  .rp .tree .bx{position:relative;height:calc(var(--th)*var(--k));box-sizing:border-box;border:2px solid #2b3442;border-radius:2.5mm;padding:calc(1.5mm*var(--k)) 3mm;display:flex;flex-direction:column;justify-content:space-around;}
+  .rp .tree .bx::before{content:"";position:absolute;left:-6mm;width:6mm;top:50%;border-top:2px solid #2b3442;}
+  .rp .tree .bx .u{font-size:calc(10pt*var(--k));font-weight:800;color:#555e6b;}
+  .rp .tree .wl{display:block;border-bottom:1.5px solid #2b3442;height:calc(9mm*var(--k));}
+  .rp .tree .wl.s{border-bottom:1px dashed #8a929d;height:calc(7mm*var(--k));}
+  .rp .tree.f .bx b{font-size:calc(12pt*var(--k));font-weight:900;}
+  .rp .tree.f .bx small{font-size:calc(9.5pt*var(--k));color:#555e6b;}
+  .rp .tree.f .bx{padding:1mm 2.5mm;justify-content:center;gap:0.5mm;}
+  .rp .tree.f .bx .u{display:none;}
+  .rp .tree.f .tc b{font-size:calc(12pt*var(--k));}
+  .rp .draw{border:2px solid #2b3442;border-radius:3mm;padding:calc(2mm*var(--k)) 4mm;margin:calc(1mm*var(--k)) 0;font-size:calc(12pt*var(--k));}
+  .rp .draw b{color:var(--blue);}
+  .rp .draw ol{margin:1mm 0 0;padding-left:6mm;line-height:1.6;}
+  .rp .one2{border:2px solid #2b3442;border-radius:3mm;padding:1mm 4mm 4mm;}
+  .rp .one2 .wl{display:block;border-bottom:1.5px solid #2b3442;height:calc(12mm*var(--k));}
+  .rp .mm{position:relative;height:calc(118mm*var(--k));margin:calc(1mm*var(--k)) 0 calc(3mm*var(--k));}
+  .rp .mm svg{position:absolute;inset:0;width:100%;height:100%;}
+  .rp .mm .nd{position:absolute;transform:translate(-50%,-50%);width:41%;box-sizing:border-box;border:2px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:var(--r-co);padding:calc(2mm*var(--k)) 3mm;text-align:center;word-break:keep-all;}
+  .rp .mm .nd .u{display:inline-block;font-size:calc(9.5pt*var(--k));font-weight:900;background:#fff;border:1px solid var(--bd);border-radius:999px;padding:0 8px;}
+  .rp .mm .nd .kw{font-size:calc(19pt*var(--k));font-weight:900;line-height:1.35;margin:calc(1mm*var(--k)) 0;}
+  .rp .mm .nd .nt{font-size:calc(11.5pt*var(--k));font-weight:700;line-height:1.5;color:var(--ax-ink);}
+  .rp .mm .ct{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:30%;box-sizing:border-box;background:var(--ax-ink);color:#fff;border-radius:999px;padding:calc(3mm*var(--k)) 3mm;text-align:center;word-break:keep-all;}
+  .rp .mm .ct small{display:block;font-size:calc(9pt*var(--k));font-weight:700;opacity:.8;}
+  .rp .mm .ct b{display:block;font-size:calc(17pt*var(--k));font-weight:900;line-height:1.3;}
+  .rp .chain{display:flex;flex-wrap:wrap;align-items:center;gap:1.5mm;font-size:calc(12.5pt*var(--k));font-weight:800;margin:0 0 calc(2mm*var(--k));}
+  .rp .chain i{font-style:normal;border:1.5px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:999px;padding:0 10px;}
+  .rp .one{border:2px solid var(--blue);border-radius:var(--r-co);padding:calc(3mm*var(--k)) 5mm;font-size:calc(16pt*var(--k));font-weight:700;line-height:1.9;word-break:keep-all;}
+  .rp .one i{font-style:normal;font-weight:900;color:var(--tx);background:var(--bg);border-bottom:3px solid var(--bd);padding:0 3px;border-radius:4px;}
+  .rp .c0{--bg:#e3effe;--bd:#7fb3f5;--tx:#003978;} .rp .c1{--bg:#e2f4e8;--bd:#86cfa0;--tx:#0f5c2e;}
+  .rp .c2{--bg:#fdebdc;--bd:#eea877;--tx:#7a3400;} .rp .c3{--bg:#efe8fb;--bd:#b9a2ea;--tx:#4a2a8a;} .rp .c4{--bg:#fdf3d6;--bd:#e3c36c;--tx:#4b3900;}
+  @media print{.page.rp{width:210mm;height:297mm;min-height:297mm;padding:21mm 13mm 9mm;margin:0;break-after:page;}
+    .page.rp:last-child{break-after:auto;} .page.rp .foot{position:static;}
+    @page{size:A4;margin:0}}
+</style>
+<!--seo-->
+<meta name="description" content="극본 읽기 이해 학습지(2문단 · 어절 37 · A4 6장). 글 → 중심 찾기 → 문제 → 정리 → 교사용 답지. 성취기준 2국02-03 · 6국05-03. 글은 새로 지었다.">
+<link rel="canonical" href="https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B0%88%EB%9E%98%EB%B3%84-%EC%9D%BD%EA%B8%B0/%EA%B0%88%EB%9E%98%EB%B3%84%EC%9D%BD%EA%B8%B0-2%EB%AC%B8%EB%8B%A8-22-%EA%B7%B9%EB%B3%B8-%EB%88%88%EC%82%AC%EB%9E%8C%EA%B3%BC%EC%95%84%EC%9D%B4-v1.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAK 나눔터">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="갈래별 읽기 2문단 22 극본 — 눈사람과 아이">
+<meta property="og:description" content="극본 읽기 이해 학습지(2문단 · 어절 37 · A4 6장). 글 → 중심 찾기 → 문제 → 정리 → 교사용 답지. 성취기준 2국02-03 · 6국05-03. 글은 새로 지었다.">
+<meta property="og:url" content="https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B0%88%EB%9E%98%EB%B3%84-%EC%9D%BD%EA%B8%B0/%EA%B0%88%EB%9E%98%EB%B3%84%EC%9D%BD%EA%B8%B0-2%EB%AC%B8%EB%8B%A8-22-%EA%B7%B9%EB%B3%B8-%EB%88%88%EC%82%AC%EB%9E%8C%EA%B3%BC%EC%95%84%EC%9D%B4-v1.html">
+<meta property="og:image" content="https://kor-sped.github.io/materials-site/assets/logo-full.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "갈래별 읽기 2문단 22 극본 — 눈사람과 아이", "description": "극본 읽기 이해 학습지(2문단 · 어절 37 · A4 6장). 글 → 중심 찾기 → 문제 → 정리 → 교사용 답지. 성취기준 2국02-03 · 6국05-03. 글은 새로 지었다.", "url": "https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B0%88%EB%9E%98%EB%B3%84-%EC%9D%BD%EA%B8%B0/%EA%B0%88%EB%9E%98%EB%B3%84%EC%9D%BD%EA%B8%B0-2%EB%AC%B8%EB%8B%A8-22-%EA%B7%B9%EB%B3%B8-%EB%88%88%EC%82%AC%EB%9E%8C%EA%B3%BC%EC%95%84%EC%9D%B4-v1.html", "inLanguage": "ko", "isAccessibleForFree": true, "learningResourceType": "학습지(인쇄용 HTML)", "datePublished": "2026-12-02"}</script>
+<!--/seo-->
+</head>
+<body>
+<div class="bar"><span class="tag">갈래별 읽기 3세트 22 · 극본</span><button onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)*1.1)+'px'">글자 크게</button><button onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)/1.1)+'px'">글자 작게</button><button onclick="window.print()">인쇄하기</button><span class="tag">A4 6장</span></div>
+<div class="page rp"><div class="rpb lo" data-max="1.7" data-min="0.8"><div class="phead"><span class="ph-l"><span class="n">글</span><h2>눈사람과 아이</h2><small>극본 · 2장면</small></span><div class="meta in"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span><span class="line period"></span> 교시</span><span>이름 <span class="line name"></span></span></div></div><div class="chips"><span class="chip">극본</span><span class="chip gr">쉬운 판 · 1~2학년</span><span class="chip gr">2국02-03 중심 내용 · 극의 인물 · 사건</span></div><div class="tt">눈사람과 아이</div><div class="txt ln-mode"><p><span class="dir">(눈 내린 마당. 아이가 눈사람을 다 만들었다.)</span><br><span class="spk">아이</span> 눈사람아, 너는 이제 내 친구야.<br><span class="spk">눈사람</span> (눈을 깜박이며) 고마워. 나를 만들어 줘서.</p><p><span class="dir">(다음 날 아침. 해가 쨍쨍 비친다.)</span><br><span class="spk">아이</span> 눈사람아, 네가 녹고 있어!<br><span class="spk">눈사람</span> 괜찮아. 겨울이 오면 다시 만나자.</p></div></div><div class="foot"><span>갈래별 읽기 3세트 22 · 극본</span><span class="brand">MAK · 모든 아이들과 함께</span><span>글 · 1</span></div></div><div class="page rp"><div class="rpb lo" data-max="1.7" data-min="0.72"><div class="phead"><span class="ph-l"><span class="n">찾기</span><h2>장면의 중심 찾기</h2></span><div class="meta in"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span><span class="line period"></span> 교시</span><span>이름 <span class="line name"></span></span></div></div><div class="stp"><span>중심 낱말 고르기</span> <i>→</i> <span>가장 중요한 일에 밑줄 긋기</span> <i>→</i> <span>중심 낱말 쓰기</span> <i>→</i> <span>한 문장으로 모으기</span></div><div class="card"><div class="st"><span class="ord">첫 번째 장면</span>누가 · 무엇이 나와요?</div><div class="ops"><span class="opt"><b>①</b>마당</span><span class="opt"><b>②</b>내 친구</span><span class="opt"><b>③</b>깜박이며</span></div><div class="ptx lm"><span class="dir">(눈 내린 마당. 아이가 눈사람을 다 만들었다.)</span><br><span class="spk">아이</span> 눈사람아, 너는 이제 내 친구야.<br><span class="spk">눈사람</span> (눈을 깜박이며) 고마워. 나를 만들어 줘서.</div></div><div class="card"><div class="st"><span class="ord">두 번째 장면</span>누가 · 무엇이 나와요?</div><div class="ops"><span class="opt"><b>①</b>해</span><span class="opt"><b>②</b>다시 만나자</span><span class="opt"><b>③</b>아침</span></div><div class="ptx lm"><span class="dir">(다음 날 아침. 해가 쨍쨍 비친다.)</span><br><span class="spk">아이</span> 눈사람아, 네가 녹고 있어!<br><span class="spk">눈사람</span> 괜찮아. 겨울이 오면 다시 만나자.</div></div><div class="h3"><span class="badge">1</span>장면마다 중심 낱말을 써요. <small>위에서 고른 낱말을 옮겨 써도 돼요. 한 낱말도, 두세 낱말도 괜찮아요.</small></div><div class="sum"><div><b>첫 번째 장면</b></div><div><b>두 번째 장면</b></div></div><div class="h3"><span class="badge">2</span>한 문장으로 모아요. <small>위 낱말을 이어서 써요.</small></div><div class="bank"><span class="bl0">쓸 말 고르기</span><span class="opt">썰매를 탄 아이</span><span class="opt">눈사람과 친구가 된 아이</span><span class="opt">길을 잃은 눈사람</span></div><div class="frame"><div class="ln">이 극본은<span class="bl"></span></div><div class="ln"><span class="bl"></span> 이야기예요.</div></div></div><div class="foot"><span>갈래별 읽기 3세트 22 · 극본</span><span class="brand">MAK · 모든 아이들과 함께</span><span>찾기 · 2</span></div></div><div class="page rp"><div class="rpb lo" data-max="1.7" data-min="0.8"><div class="phead"><span class="ph-l"><span class="n">문제</span><h2>읽고 풀어요</h2><small>알맞은 것을 골라 번호를 써요</small></span><div class="meta in"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span><span class="line period"></span> 교시</span><span>이름 <span class="line name"></span></span></div></div><div class="q"><div class="qh"><span class="badge">1</span><span class="ty">배경</span><span>첫째 장면의 배경은 어디인가요?</span><span class="ab"></span></div><ol><li><b>①</b>바닷가</li><li><b>②</b>교실</li><li><b>③</b>눈 내린 마당</li><li><b>④</b>시장</li></ol></div><div class="q"><div class="qh"><span class="badge">2</span><span class="ty">사건</span><span>다음 날 눈사람에게 무슨 일이 생겼나요?</span><span class="ab"></span></div><ol><li><b>①</b>눈사람이 녹고 있었어요.</li><li><b>②</b>눈사람이 커졌어요.</li><li><b>③</b>눈사람이 집에 들어왔어요.</li><li><b>④</b>눈사람이 노래했어요.</li></ol></div><div class="q"><div class="qh"><span class="badge">3</span><span class="ty">극본의 짜임</span><span>극본에서 괄호 안에 쓴 말은 무엇인가요?</span><span class="ab"></span></div><ol><li><b>①</b>인물이 하는 말</li><li><b>②</b>책 제목</li><li><b>③</b>글쓴이 이름</li><li><b>④</b>때와 곳, 인물의 행동</li></ol></div></div><div class="foot"><span>갈래별 읽기 3세트 22 · 극본</span><span class="brand">MAK · 모든 아이들과 함께</span><span>문제 · 3</span></div></div><div class="page rp"><div class="rpb lo" data-max="1.7" data-min="0.8"><div class="phead"><span class="ph-l"><span class="n">낱말</span><h2>낱말 풀이 · 내용 정리</h2><small>초성을 보고 낱말을 써요</small></span><div class="meta in"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span><span class="line period"></span> 교시</span><span>이름 <span class="line name"></span></span></div></div><div class="h3"><span class="badge">1</span>낱말 풀이</div><dl class="wd"><dt>극본</dt><dd>연극을 하려고 쓴 글</dd><dt>지문</dt><dd>괄호 안에 쓴 때와 곳, 행동의 설명</dd><dt>깜박이다</dt><dd>눈을 감았다 떴다 하다</dd><dt>쨍쨍</dt><dd>햇볕이 아주 세게 비치는 모양</dd></dl><div class="h3"><span class="badge">2</span>내용 정리 <small>글에서 찾아 줄에 써요.</small></div><div class="rv"><div class="it"><div class="s">아이는 눈사람에게 너는 이제 내 <span class="cb"><i>ㅊ</i><i>ㄱ</i></span>야 하고 말했어요.</div><span class="wl"></span></div><div class="it"><div class="s">다음 날 아침, 해가 <span class="cb"><i>ㅉ</i><i>ㅉ</i></span> 비쳤어요.</div><span class="wl"></span></div><div class="it"><div class="s">눈을 감았다 떴다 하는 것을 <span class="cb"><i>ㄲ</i><i>ㅂ</i><i>ㅇ</i><i>ㄷ</i></span>라고 해요.</div><span class="wl"></span></div></div><div class="gist"><b>요약 예시</b>이 극본은 눈사람과 친구가 된 아이 이야기예요. 아이가 만든 눈사람과 친구가 되었어요. 다음 날 눈사람은 녹으며 겨울에 다시 만나자고 했어요.</div></div><div class="foot"><span>갈래별 읽기 3세트 22 · 극본</span><span class="brand">MAK · 모든 아이들과 함께</span><span>낱말 · 4</span></div></div><div class="page rp"><div class="rpb lo" data-max="1.7" data-min="0.78"><div class="phead"><span class="ph-l"><span class="n">정리</span><h2>가지 표로 정리하기</h2><small>글의 중심 → 장면마다 중심 낱말 → 한 문장</small></span><div class="meta in"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span><span class="line period"></span> 교시</span><span>이름 <span class="line name"></span></span></div></div><div class="draw"><b>공책에 이렇게 그려요</b><ol><li>왼쪽에 네모 하나를 그리고 제목(글의 중심)을 써요.</li><li>오른쪽에 장면 수만큼 네모를 그리고 선으로 이어요.</li><li>네모마다 중심 낱말을 쓰고, 아래 줄에 짧게 덧붙여요.</li></ol></div><div class="tree" style="--th:40mm"><div class="tc"><small>이 글의 중심</small><b>눈사람과 아이</b></div><div class="bus"></div><div class="br"><div class="bx"><span class="u">첫 번째 장면</span><i class="wl"></i><i class="wl s"></i></div><div class="bx"><span class="u">두 번째 장면</span><i class="wl"></i><i class="wl s"></i></div></div></div><div class="h3"><span class="badge">3</span>한 문장으로 정리해요. <small>네모 속 낱말을 이어서 써요. 어려우면 두 문장도 괜찮아요.</small></div><div class="one2"><i class="wl"></i><i class="wl"></i></div></div><div class="foot"><span>갈래별 읽기 3세트 22 · 극본</span><span class="brand">MAK · 모든 아이들과 함께</span><span>정리 · 5</span></div></div><div class="page rp"><div class="rpb" data-min="0.75"><div class="phead"><span class="n">답지</span><h2>교사용 답지</h2><small>아이에게 나눠 주지 않는 장</small></div><div class="h3"><span class="badge">2</span>찾기 — 무엇에 대한 말? · 가장 중요한 일</div><table class="ta"><tr><th></th><th>고를 낱말</th><th>가장 중요한 일(밑줄)</th></tr><tr><td class="o">첫 번째 장면</td><td><b>② 내 친구</b></td><td>눈사람아, 너는 이제 내 친구야.</td></tr><tr><td class="o">두 번째 장면</td><td><b>② 다시 만나자</b></td><td>괜찮아. 겨울이 오면 다시 만나자.</td></tr></table><div class="ta-box">한 문장: 이 극본은 <b>눈사람과 친구가 된 아이</b> 이야기예요.</div><div class="h3"><span class="badge">3</span>문제</div><ol class="qa"><li><span class="badge">1</span><span class="ty2">배경</span><b>③</b> 눈 내린 마당</li><li><span class="badge">2</span><span class="ty2">사건</span><b>①</b> 눈사람이 녹고 있었어요.</li><li><span class="badge">3</span><span class="ty2">극본의 짜임</span><b>④</b> 때와 곳, 인물의 행동</li></ol><div class="h3"><span class="badge">4</span>내용 정리</div><ol class="ra"><li>아이는 눈사람에게 너는 이제 내 <b>친구</b>야 하고 말했어요.</li><li>다음 날 아침, 해가 <b>쨍쨍</b> 비쳤어요.</li><li>눈을 감았다 떴다 하는 것을 <b>깜박이다</b>라고 해요.</li></ol><div class="h3"><span class="badge">5</span>가지 표 · 한 문장 정리</div><div class="tree f" style="--th:13mm"><div class="tc"><small>이 글의 중심</small><b>눈사람과 아이</b></div><div class="bus"></div><div class="br"><div class="bx"><span class="u">첫 번째 장면</span><b>내 친구</b><small>아이가 눈사람을 만들고 친구가 되었어요.</small></div><div class="bx"><span class="u">두 번째 장면</span><b>다시 만나자</b><small>눈사람이 녹으며 겨울에 다시 만나자고 했어요.</small></div></div></div><div class="ta-box">아이는 눈사람과 내 친구가 되었어요. 눈사람은 녹으며 다시 만나자고 했어요.</div><div class="std">쉬운 판 · 1~2학년 · [2국02-03] 글을 읽고 중심 내용을 확인한다. [6국05-03] 소설이나 극을 읽고 인물, 사건, 배경을 파악한다. · 37어절 · 글과 문제는 새로 지음</div></div><div class="foot"><span>갈래별 읽기 3세트 22 · 극본</span><span class="brand">MAK · 모든 아이들과 함께</span><span>답지 · 6</span></div></div>
+<script>
+(function(){function fit(){document.querySelectorAll('.page.rp').forEach(function(p){var b=p.querySelector('.rpb');if(!b)return;
+var mn=parseFloat(b.dataset.min||'0.8'),mx=parseFloat(b.dataset.max||'1.45'),f=p.querySelector('.foot'),LO=26,HI=57,k=1;
+function set(v){k=Math.round(v*100)/100;b.style.setProperty('--k',k);}
+function gap(){return f?f.offsetTop-(b.offsetTop+b.offsetHeight):0;}
+function over(){return p.scrollHeight>p.clientHeight+1||gap()<LO;}
+set(1);while(!over()&&gap()>HI&&k<mx){set(k+0.02);}
+while(over()&&k>mn){set(k-0.02);}
+p.dataset.over=(p.scrollHeight>p.clientHeight+1)?'1':'0';p.dataset.k=k;});}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(fit);}else{window.addEventListener('load',fit);}
+window.addEventListener('beforeprint',fit);})();
+</script><!-- mak-home --><a href="../../" style="position:fixed;left:12px;bottom:12px;z-index:2147483000;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:22px;background:#232320;color:#efe6d6;font:14px/1 'Apple SD Gothic Neo','Noto Sans KR',sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.35);opacity:.92" title="나눔터 첫 화면으로" aria-label="나눔터 첫 화면으로">⌂ 나눔터</a><style>@media print{a[href="../../"]{display:none!important}}</style>
+<!--gc--><script>window.goatcounter={path:function(p){try{return decodeURIComponent(p)}catch(e){return p}}}</script><script data-goatcounter="https://mak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
