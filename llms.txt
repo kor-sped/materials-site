@@ -819,6 +819,8 @@
 - [4학년 1학기 4단원 「다양한 생물과 우리 생활」 — 쉬운 영상 (1분 19초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-sci-4-1-4-easy-v1.html): 우리 둘레에는 버섯 · 곰팡이 · 해캄 · 세균 같은 작은 생물이 함께 살아요.
 - [4학년 2학기 1단원 「밤하늘 관찰」 — 영상 (15분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-sci-4-2-1-v1.html): 달, 태양계, 별과 별자리 — 세 길로 달의 표면과 모양, 태양과 여덟 행성, 별과 북극성을 알아봐요. 자막이 있어요.
 - [4학년 2학기 1단원 「밤하늘 관찰」 — 쉬운 영상 (1분 16초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-sci-4-2-1-easy-v1.html): 밤하늘에는 달과 행성, 그리고 별이 있어요.
+- [4학년 2학기 2단원 「생물과 환경」 — 영상 (16분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-sci-4-2-2-v1.html): 생태계, 먹이 관계, 생태계 보전 — 세 길로 생물과 환경, 먹이사슬과 먹이그물, 생태계를 지키는 일을 알아봐요. 자막이 있어요.
+- [4학년 2학기 2단원 「생물과 환경」 — 쉬운 영상 (1분 19초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-sci-4-2-2-easy-v1.html): 생물과 환경이 함께 사는 곳이 생태계예요.
 - [5학년 2학기 4단원 「자원과 에너지」 — 영상 (17분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-sci-5-2-4-v1.html): 우리가 쓰는 물건이 어떤 자원에서 왔는지 알아보고, 자원에 끝이 있다는 것을 놀이로 알아봐요. 재생에너지와 아껴 쓰는 방법도 알아봐요. 자막이 있어요.
 - [5학년 2학기 4단원 「자원과 에너지」 — 쉬운 영상 (1분 27초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-sci-5-2-4-easy-v1.html): 우리가 쓰는 물건은 자연에서 얻은 자원으로 만들어요. 자원은 끝이 있어요. 해와 바람은 다시 생겨요. 아껴 써요.
 - [5학년 2학기 3단원 「열과 우리 생활」 — 영상 (18분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-sci-5-2-3-v1.html): 온도를 온도계로 바르게 재고, 열이 따뜻한 쪽에서 차가운 쪽으로 옮겨 가는 것을 실험으로 알아봐요. 전도 · 대류 · 복사와 단열도 알아봐요. 자막이 있어요.
