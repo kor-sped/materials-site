@@ -454,7 +454,7 @@
 - [1학년 2학기 5단원 「규칙 찾기」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-5-easy-v1.html): 묶음을 찾으면 다음 구슬을 맞힐 수 있어요! 짧고 천천히.
 - [2학년 1학기 2단원 「여러 가지 도형」 — 단원 전체 영상 (16분 18초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-2-v1.html): 곧은 선을 세면 이름을 알 수 있어요! 삼각형, 사각형, 원을 찾고 칠교판과 쌓기나무로 만들어 봐요. 16분 영상, 자막이 있어요.
 - [2학년 1학기 2단원 「여러 가지 도형」 — 쉬운 영상 (1분 59초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-2-easy-v1.html): 곧은 선을 세어요! 짧고 천천히.
-- [2학년 1학기 4단원 「길이 재기」 — 단원 전체 영상 (15분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-4-v2.html): 새 책상이 문으로 들어갈까요? 끝을 맞춰 비교하고, 1cm를 알고, 자로 재고, 어림해 봐요. 15분 영상, 자막이 있어요.
+- [2학년 1학기 4단원 「길이 재기」 — 단원 전체 영상 (15분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-4-v3.html): 새 책상이 문으로 들어갈까요? 끝을 맞춰 비교하고, 1cm를 알고, 자로 재고, 어림해 봐요. 15분 영상, 자막이 있어요.
 - [2학년 1학기 4단원 「길이 재기」 — 쉬운 영상 (1분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-4-easy-v1.html): 0에 맞춰요! 짧고 천천히.
 - [2학년 1학기 5단원 「분류하기」 — 단원 전체 영상 (13분 11초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-5-v1.html): 단추가 뒤죽박죽! 기준을 정해 나누고, 세어서 표에 쓰고, 결과를 말해 봐요. 13분 영상, 자막이 있어요.
 - [2학년 1학기 5단원 「분류하기」 — 쉬운 영상 (2분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-5-easy-v1.html): 같은 것끼리 나눠요! 짧고 천천히.
