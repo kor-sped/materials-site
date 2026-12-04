@@ -57,6 +57,8 @@
 - [1~2학년군 1학년 준비 단원 「재미있게 표현해요」 — 쉬운 영상 (1분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-0-easy-v2.html): 좋으면 엄지, 싫으면 도리도리! 짧고 천천히.
 - [1~2학년군 1학년 1단원 「소리에는 뜻이 있어요」 — 영상 (7분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-1-v2.html): 소리를 듣고 무슨 뜻인지 알아요. 진짜 소리가 나와요. 7분 영상, 자막이 있어요.
 - [1~2학년군 1학년 1단원 「소리에는 뜻이 있어요」 — 쉬운 영상 (1분 32초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-1-easy-v2.html): 딩동, 따르릉, 종! 소리를 듣고 어떻게 할까요? 짧고 천천히.
+- [1~2학년군 1학년 2단원 「마음대로 쓱쓱」 — 영상 (5분 37초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-2-v1.html): 크레파스, 붓, 손가락으로 마음대로 쓱쓱! 점, 선, 면을 그려요. 자막이 있어요.
+- [1~2학년군 1학년 2단원 「마음대로 쓱쓱」 — 쉬운 영상 (1분 14초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-2-easy-v1.html): 콕콕, 쭉, 빙글빙글! 선 놀이를 해요. 짧고 천천히.
 - [5~6학년군 7단원 「글자를 만들어요」 — 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-v1.html): 자음자와 모음자를 붙여 글자를 만들어요. 3분 영상, 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-easy-v1.html): ㄱ ㄴ ㅁ과 ㅏ ㅗ로만 글자를 만들어요. 짧고 천천히.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
