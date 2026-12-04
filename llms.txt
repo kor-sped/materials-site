@@ -343,7 +343,7 @@
 - [받침 7개 읽기 11 와·왜·워·웨·의 — 따라 읽기 영상 (3분 6초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-batchim7-11-v1.html): 와·왜·워·웨·의 글자에 받침을 넣어 읽어요. 먼저 읽고, 소리를 들어요.
 - [받침 7개 읽기 학습 11 와·왜·워·웨·의](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%84%9C-%EC%A3%BC%EC%A0%9C-%EA%B5%AD%EC%96%B4/%EB%B0%9B%EC%B9%A8-7%EA%B0%9C-%EC%9D%BD%EA%B8%B0-%ED%95%99%EC%8A%B5-11-%EC%99%80%EC%99%9C%EC%9B%8C%EC%9B%A8%EC%9D%98-v1.html): 글자를 하나씩 소리 내어 읽어요. 괄호 안 낱말도 읽어요. ○△✕ 칸이 없어 교사가 옆에서 체크해요.
 - [받침 7개 읽기 측정 11 와·왜·워·웨·의](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%84%9C-%EC%A3%BC%EC%A0%9C-%EA%B5%AD%EC%96%B4/%EB%B0%9B%EC%B9%A8-7%EA%B0%9C-%EC%9D%BD%EA%B8%B0-%EC%B8%A1%EC%A0%95-11-%EC%99%80%EC%99%9C%EC%9B%8C%EC%9B%A8%EC%9D%98-v1.html): 섞은 글자를 읽는 아이 장 + 교사 기록 장(맞은 개수 · 걸린 시간 · 자주 틀린 받침). 측정 A · B 두 벌.
-- [AI, 바르게 써요 — 잘 묻고 · 확인하고 · 바르게 쓰고 · 속지 않기, AI와 함께 네 걸음 영상 (11분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-ai-wisely-v1.html): AI도 틀려요. 네 걸음으로 AI를 바르게 써요. AI를 쓰지 않아도 괜찮아요. 11분 영상, 자막이 있어요.
+- [AI, 바르게 써요 — 잘 묻고 · 확인하고 · 바르게 쓰고 · 속지 않기, AI와 함께 네 걸음 영상 (11분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-ai-wisely-v2.html): AI도 틀려요. 네 걸음으로 AI를 바르게 써요. AI를 쓰지 않아도 괜찮아요. 11분 영상, 자막이 있어요.
 - [AI, 바르게 써요 쉬운 영상 — AI 답도 물어봐요 (1분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-ai-wisely-easy-v1.html): AI 답을 듣고 세 가지를 물어봐요. 1분 영상.
 - [AI, 바르게 써요 학습지 — 해보기 12 · 배운 것 · 측정 2(AI 답 확인하기 · 괜찮아요/안 돼요) · 부록 종이 AI 답 카드 (16장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%84%9C-%EC%A3%BC%EC%A0%9C-%EA%B5%AD%EC%96%B4/AI-%EB%B0%94%EB%A5%B4%EA%B2%8C-%EC%8D%A8%EC%9A%94-%ED%95%99%EC%8A%B5%EC%A7%80-v1.html): AI 답이 맞는지 물음 넷으로 확인하고, 괜찮은 쓰기와 안 되는 쓰기를 골라요. 실제 AI 대신 종이 AI 답 카드로도 할 수 있어요.
 - [받침이 옆 칸으로 넘어가요 — 낱말에서 글까지 영상 (10분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-sound-over-v1.html): 받침이 옆 칸으로 넘어가요! 낱말부터 글까지 이어서 읽어요. 10분 영상, 자막이 있어요.
@@ -452,7 +452,7 @@
 - [1학년 2학기 5단원 「규칙 찾기」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-5-easy-v1.html): 묶음을 찾으면 다음 구슬을 맞힐 수 있어요! 짧고 천천히.
 - [2학년 1학기 2단원 「여러 가지 도형」 — 단원 전체 영상 (16분 18초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-2-v1.html): 곧은 선을 세면 이름을 알 수 있어요! 삼각형, 사각형, 원을 찾고 칠교판과 쌓기나무로 만들어 봐요. 16분 영상, 자막이 있어요.
 - [2학년 1학기 2단원 「여러 가지 도형」 — 쉬운 영상 (1분 59초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-2-easy-v1.html): 곧은 선을 세어요! 짧고 천천히.
-- [2학년 1학기 4단원 「길이 재기」 — 단원 전체 영상 (15분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-4-v1.html): 새 책상이 문으로 들어갈까요? 끝을 맞춰 비교하고, 1cm를 알고, 자로 재고, 어림해 봐요. 15분 영상, 자막이 있어요.
+- [2학년 1학기 4단원 「길이 재기」 — 단원 전체 영상 (15분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-4-v2.html): 새 책상이 문으로 들어갈까요? 끝을 맞춰 비교하고, 1cm를 알고, 자로 재고, 어림해 봐요. 15분 영상, 자막이 있어요.
 - [2학년 1학기 4단원 「길이 재기」 — 쉬운 영상 (1분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-4-easy-v1.html): 0에 맞춰요! 짧고 천천히.
 - [2학년 1학기 5단원 「분류하기」 — 단원 전체 영상 (13분 11초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-5-v1.html): 단추가 뒤죽박죽! 기준을 정해 나누고, 세어서 표에 쓰고, 결과를 말해 봐요. 13분 영상, 자막이 있어요.
 - [2학년 1학기 5단원 「분류하기」 — 쉬운 영상 (2분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-5-easy-v1.html): 같은 것끼리 나눠요! 짧고 천천히.
@@ -462,7 +462,7 @@
 - [2학년 2학기 1단원 「네 자리 수」 — 쉬운 영상 (2분 27초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-2-1-easy-v1.html): 칸은 넷, 숫자도 넷! 짧고 천천히.
 - [2학년 2학기 2단원 「곱셈구구」 — 단원 전체 영상 (23분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-2-2-v1.html): 구슬과 컵으로 곱셈구구를 내 손으로 만들어 봐요. 24분 영상, 자막이 있어요.
 - [2학년 2학기 2단원 「곱셈구구」 — 쉬운 영상 (2분 9초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-2-2-easy-v1.html): 앞의 곱에 더하면 다음 곱! 짧고 천천히.
-- [2학년 2학기 3단원 「길이 재기」 — 단원 전체 영상 (17분 57초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-2-3-v1.html): 100cm는 1m! 줄자로 재고, 더하고 빼고, 내 몸으로 어림해 봐요. 18분 영상, 자막이 있어요.
+- [2학년 2학기 3단원 「길이 재기」 — 단원 전체 영상 (17분 57초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-2-3-v2.html): 100cm는 1m! 줄자로 재고, 더하고 빼고, 내 몸으로 어림해 봐요. 18분 영상, 자막이 있어요.
 - [2학년 2학기 3단원 「길이 재기」 — 쉬운 영상 (2분 11초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-2-3-easy-v1.html): 100cm는 1m! 짧고 천천히.
 - [2학년 2학기 4단원 「시각과 시간」 — 단원 전체 영상 (22분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-2-4-v1.html): 짧은바늘은 시, 긴바늘은 분! 시계를 읽고 하루와 달력도 살펴봐요. 23분 영상, 자막이 있어요.
 - [2학년 2학기 4단원 「시각과 시간」 — 쉬운 영상 (2분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-2-4-easy-v1.html): 짧은바늘 먼저, 긴바늘은 다섯씩! 짧고 천천히.
@@ -897,7 +897,7 @@
 - [1학년 1학기 「사람들」 — 쉬운 영상 (1분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-people-easy-v1.html): 친구가 슬퍼 보이면 "괜찮아?" 웃으면 "멋지다!" 짧고 천천히.
 - [1학년 1학기 「우리나라」 — 단원 전체 영상 (8분 4초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-korea-v1.html): 우리나라의 모습을 알고, 우리 문화를 즐기고, 소중히 여겨요. 8분 영상, 자막이 있어요.
 - [1학년 1학기 「우리나라」 — 쉬운 영상 (1분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-korea-easy-v1.html): 태극기는 빨강과 파랑, 우리나라 꽃은 무궁화. 짧고 천천히.
-- [1학년 1학기 「탐험」 — 단원 전체 영상 (9분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-explore-v1.html): 궁금한 곳을 상상하고, 책에서 찾아보고, 그리고 만들어서 나타내요. 9분 영상, 자막이 있어요.
+- [1학년 1학기 「탐험」 — 단원 전체 영상 (9분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-explore-v2.html): 궁금한 곳을 상상하고, 책에서 찾아보고, 그리고 만들어서 나타내요. 9분 영상, 자막이 있어요.
 - [1학년 1학기 「탐험」 — 쉬운 영상 (1분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-explore-easy-v1.html): 우주선을 타고, 우주복을 입고, 가방을 메면 준비 끝. 짧고 천천히.
 - [1학년 2학기 「하루」 — 단원 전체 영상 (10분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-day-v1.html): 해가 뜨고 지는 하루를 알고, 건강하게 보내고, 오늘을 소중히 여겨요. 10분 영상, 자막이 있어요.
 - [1학년 2학기 「하루」 — 쉬운 영상 (1분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-day-easy-v1.html): 아침, 낮, 저녁, 밤. 하루의 차례를 짧고 천천히.
