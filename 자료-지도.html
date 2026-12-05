@@ -8,29 +8,45 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
 <style> 끝 주석 참고).
+  · 접근성(2026-12-05, 기준 WCAG 2.2 AA, 설계 13장): 본문으로 가기 · 화면읽기 전용 글 .sr · 쪽마다 제목 아래 쉬운 말 p.easy ·
+    그림은 role="img"+aria-label, 숫자 그림은 아래에 「표로 보기」(details.table) · 표는 caption + th scope ·
+    글씨 13px 이상 · 입력칸·단추 테두리는 --line-strong(3:1) · 위 띠 「움직임 끄기」(html.still, 움직임 줄이기 설정과 같게. 문서 스크립트는 'gb-still' 사건을 받아 멈춘다) ·
+    쪽을 옮기면 초점이 그 쪽 제목으로 간다 · 새 창 링크에는 스크립트가 "(새 창)"을 붙인다 · 영어 구절은 lang="en".
 -->
 <style>
 :root{
   --ink:#1f2328; --mute:#59636e; --line:#d9dee3; --bg:#fff; --side:#f6f8fa;
-  --acc:#1a56db; --acc-bg:#eef3ff;
+  --acc:#1a56db; --acc-bg:#eef3ff; --line-strong:#858d96;
   --ok:#1a7f37; --ok-bg:#eaf7ee; --warn:#9a6700; --warn-bg:#fff8e5; --bad:#b42318; --bad-bg:#fdecea;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:var(--fs,16px);word-break:keep-all;overflow-wrap:break-word}
 a{color:var(--acc)}
+/* 접근성 (2026-12-05): 초점 · 본문으로 가기 · 화면읽기 전용 글 · 쉬운 말 · 움직임 끄기 */
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main:focus,.page h1:focus,.page [tabindex="-1"]:focus{outline:none}
+.skip{position:absolute;left:12px;top:-60px;z-index:40;background:var(--ink);color:#fff;padding:10px 16px;border-radius:6px;font-weight:700;text-decoration:none}
+.skip:focus{top:8px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.easy{border-left:3px solid var(--acc);padding:4px 0 4px 12px;margin:0 0 16px}
+.easy b{display:block;font-size:13px;color:var(--acc);letter-spacing:.04em}
+.a11y-m{display:none;margin:16px 20px 0;padding-top:12px;border-top:1px solid var(--line);gap:6px;flex-wrap:wrap}
+.a11y-m b{width:100%;font-size:13px;color:var(--mute)}
+.a11y-m button{border:1px solid var(--line-strong);background:#fff;border-radius:6px;height:32px;padding:0 10px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+.top .fs button[aria-pressed="true"],.a11y-m button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
 /* 위 띠 */
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;height:52px;padding:0 16px;border-bottom:1px solid var(--line);background:var(--bg)}
 .top .brand{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .top .logo{width:24px;height:24px;border-radius:5px;flex:none}
 .top .brand small{font-weight:400;color:var(--mute);margin-left:8px}
-.top .menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:6px;width:36px;height:36px;font-size:18px;cursor:pointer;flex:none}
-.top .pos{font-size:12.5px;color:var(--mute);white-space:nowrap;flex:none}
+.top .menu-btn{display:none;border:1px solid var(--line-strong);background:#fff;border-radius:6px;width:36px;height:36px;font-size:18px;cursor:pointer;flex:none}
+.top .pos{font-size:13px;color:var(--mute);white-space:nowrap;flex:none}
 .top .fs{display:flex;gap:4px;flex:none}
-.top .fs button{border:1px solid var(--line);background:#fff;border-radius:6px;height:30px;padding:0 8px;font-size:13px;cursor:pointer;color:var(--ink)}
+.top .fs button{border:1px solid var(--line-strong);background:#fff;border-radius:6px;height:30px;padding:0 8px;font-size:13px;cursor:pointer;color:var(--ink)}
 .top .fs button:hover{border-color:var(--acc);color:var(--acc)}
 .search{margin-left:auto;position:relative;width:min(320px,45vw);flex:none}
-.search input{width:100%;height:34px;border:1px solid var(--line);border-radius:6px;padding:0 10px;font-size:14px;background:var(--side)}
+.search input{width:100%;height:34px;border:1px solid var(--line-strong);border-radius:6px;padding:0 10px;font-size:14px;background:var(--side)}
 .search .hits{position:absolute;top:38px;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:6px;max-height:60vh;overflow:auto;display:none;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .search .hits a{display:block;padding:8px 10px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:14px}
 .search .hits a b{color:var(--acc);display:block;font-size:13px}
@@ -39,8 +55,8 @@ a{color:var(--acc)}
 /* 세 칸 */
 .wrap{display:grid;grid-template-columns:240px minmax(0,1fr) 200px;min-height:calc(100vh - 52px)}
 .side{border-right:1px solid var(--line);background:var(--side);padding:16px 0;position:sticky;top:52px;height:calc(100vh - 52px);overflow:auto}
-.side .grp{display:flex;align-items:center;width:100%;border:0;background:none;text-align:left;font:inherit;font-size:12px;font-weight:700;color:var(--mute);padding:14px 20px 4px;letter-spacing:.02em;cursor:pointer}
-.side .grp::before{content:"▸";font-size:11px;width:14px;flex:none}
+.side .grp{display:flex;align-items:center;width:100%;border:0;background:none;text-align:left;font:inherit;font-size:13px;font-weight:700;color:var(--mute);padding:14px 20px 4px;letter-spacing:.02em;cursor:pointer}
+.side .grp::before{content:"▸";font-size:13px;width:16px;flex:none}
 .side .g.open>.grp::before{content:"▾"}
 .side .grp:hover{color:var(--ink)}
 .side .g .item{display:none}
@@ -51,10 +67,10 @@ a{color:var(--acc)}
 .side a{display:block;padding:6px 20px;color:var(--ink);text-decoration:none;font-size:14.5px;border-left:3px solid transparent}
 .side a:hover{background:#eceff2}
 .side a.on{color:var(--acc);border-left-color:var(--acc);background:#fff;font-weight:600}
-.side a small{float:right;color:var(--mute);font-size:12px;font-weight:400}
+.side a small{float:right;color:var(--mute);font-size:13px;font-weight:400}
 .side .item{position:relative}
 .side .item>a{padding-right:34px}
-.side .tg{position:absolute;right:10px;top:5px;width:24px;height:24px;border:0;background:none;color:var(--mute);cursor:pointer;font-size:12px;border-radius:4px}
+.side .tg{position:absolute;right:10px;top:5px;width:24px;height:24px;border:0;background:none;color:var(--mute);cursor:pointer;font-size:13px;border-radius:4px}
 .side .tg:hover{background:#e3e7eb}
 .side .tg::before{content:"▸"}
 .side .item.open .tg::before{content:"▾"}
@@ -68,7 +84,7 @@ main{padding:32px 40px 60px;max-width:760px;width:100%}
 .onpage{padding:32px 16px;position:sticky;top:52px;height:calc(100vh - 52px);overflow:auto;font-size:13px}
 .onpage .t{font-weight:700;color:var(--mute);margin-bottom:6px}
 .onpage a{display:block;color:var(--mute);text-decoration:none;padding:3px 0}
-.onpage a.h3{padding-left:12px;font-size:12.5px}
+.onpage a.h3{padding-left:12px;font-size:13px}
 .onpage a:hover{color:var(--acc)}
 /* 쪽 */
 .page{display:none}
@@ -90,14 +106,14 @@ li{margin:3px 0}
 .lead{font-size:17px;color:var(--mute)}
 .pn{display:flex;gap:12px;justify-content:space-between;margin-top:48px;padding-top:16px;border-top:1px solid var(--line)}
 .pn a{flex:1;border:1px solid var(--line);border-radius:8px;padding:12px 14px;text-decoration:none;color:var(--ink)}
-.pn a small{display:block;color:var(--mute);font-size:12px}
+.pn a small{display:block;color:var(--mute);font-size:13px}
 .pn a.next{text-align:right}
 .pn a:hover{border-color:var(--acc)}
-.pn .key{display:inline-block;font-size:11px;color:var(--mute);border:1px solid var(--line);border-radius:3px;padding:0 5px;margin:0 4px;line-height:1.5;vertical-align:middle}
+.pn .key{display:inline-block;font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:3px;padding:0 5px;margin:0 4px;line-height:1.5;vertical-align:middle}
 @media (hover:none){.pn .key{display:none}}
 @media (hover:hover){.pn .arr{display:none}}
 /* 맨 위로(스크립트가 만든다) · 휴대폰 메뉴 뒤 어둡게 */
-.totop{position:fixed;right:18px;bottom:18px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12);cursor:pointer;font-size:18px;color:var(--ink);display:none;z-index:18}
+.totop{position:fixed;right:18px;bottom:18px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-strong);background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12);cursor:pointer;font-size:18px;color:var(--ink);display:none;z-index:18}
 .totop.show{display:block}
 body.nav-open .totop{display:none}
 /* ↩ 돌아가기(스크립트가 만든다): 본문 링크로 옮겼을 때만 보인다. 도착한 자리는 잠깐 비춘다 */
@@ -108,21 +124,23 @@ body.nav-open .back{display:none}
 .flash{animation:flash 1.4s ease}
 @keyframes flash{0%,100%{background-color:transparent}25%{background-color:var(--acc-bg)}}
 /* 확인 필요 양식(스크립트가 pre.ask의 JSON으로 만든다) */
-.qform .qi{border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:0 0 10px}
-.qform .qi>b{display:block;margin-bottom:6px}
+.qform .qi{border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:0 0 10px;min-width:0}
+.qform .qi>legend{font-weight:700;padding:0 4px}
 .qform label{display:block;padding:2px 0;cursor:pointer}
-.qform input[type=text],.qform textarea{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:4px;padding:3px 6px}
+.qform input[type=text],.qform textarea{font:inherit;font-size:14px;border:1px solid var(--line-strong);border-radius:4px;padding:3px 6px}
 .qform textarea{width:100%;min-height:60px}
 .qform .copy{border:1px solid var(--acc);background:var(--acc);color:#fff;border-radius:6px;height:34px;padding:0 14px;font:inherit;font-size:14px;cursor:pointer}
 .qform .done{color:var(--ok);font-size:13px;margin-left:8px}
 .scrim{display:none;position:fixed;left:0;right:0;bottom:0;top:52px;background:rgba(0,0,0,.35);z-index:14}
-.upd{font-size:12.5px;color:var(--mute);margin-top:14px}
+.upd{font-size:13px;color:var(--mute);margin-top:14px}
 /* 표 */
 .tw{overflow-x:auto;margin:0 0 16px}
 table{border-collapse:collapse;width:100%;font-size:14.5px}
 th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
 th{background:var(--side)}
-td.k{white-space:nowrap;font-weight:600}
+caption{caption-side:top;text-align:left;font-size:13px;color:var(--mute);padding:0 0 4px}
+.tw:focus-visible{outline-offset:0}
+td.k,th.k{white-space:nowrap;font-weight:600}
 /* 힌트 상자 4종 */
 .hint{border-left:4px solid var(--acc);background:var(--acc-bg);padding:10px 14px;border-radius:0 6px 6px 0;margin:0 0 14px}
 .hint.ok{border-color:var(--ok);background:var(--ok-bg)}
@@ -146,6 +164,8 @@ figure{margin:0 0 16px}
 figcaption{font-size:13px;color:var(--mute);margin-top:4px}
 .diagram{border:1px solid var(--line);border-radius:8px;padding:12px;background:#fff}
 .diagram svg{width:100%;height:auto;display:block}
+details.table{margin-top:8px}
+details.table .tw{margin:8px 0 4px}
 /* 인용 · 체크 · 코드 */
 .quote{border-left:3px solid var(--line);margin:0 0 12px;padding:4px 14px;color:var(--mute)}
 .quote .who{display:block;font-size:13px;margin-top:4px}
@@ -157,7 +177,7 @@ code{font-size:.92em;background:var(--side);padding:1px 5px;border-radius:4px}
 pre code{background:none;padding:0}
 /* 용어 */
 a.term{color:var(--acc);text-decoration:none;border-bottom:1px dotted var(--acc);position:relative}
-a.term:hover::after,a.term.tip::after{content:attr(data-tip);position:absolute;left:0;top:1.6em;background:var(--ink);color:#fff;font-size:12.5px;line-height:1.5;padding:6px 10px;border-radius:6px;width:max-content;max-width:min(280px,calc(100vw - 48px));z-index:30;font-weight:400}
+a.term:hover::after,a.term:focus-visible::after,a.term.tip::after{content:attr(data-tip);position:absolute;left:0;top:1.6em;background:var(--ink);color:#fff;font-size:13px;line-height:1.5;padding:6px 10px;border-radius:6px;width:max-content;max-width:min(280px,calc(100vw - 48px));z-index:30;font-weight:400}
 dl.glossary dt{font-weight:700;margin-top:10px}
 dl.glossary dd{margin:0 0 6px}
 /* 인쇄용 차례(화면에서는 숨김, 스크립트가 만든다) */
@@ -166,8 +186,9 @@ dl.glossary dd{margin:0 0 6px}
 @media (max-width:980px){.wrap{grid-template-columns:240px minmax(0,1fr)}.onpage{display:none}}
 @media (max-width:760px){
   .wrap{grid-template-columns:1fr}
-  .side{position:fixed;left:0;top:52px;width:260px;transform:translateX(-100%);transition:transform .2s;z-index:15;box-shadow:2px 0 8px rgba(0,0,0,.1)}
-  body.nav-open .side{transform:none}
+  .side{position:fixed;left:0;top:52px;width:260px;transform:translateX(-100%);visibility:hidden;transition:transform .2s,visibility 0s .2s;z-index:15;box-shadow:2px 0 8px rgba(0,0,0,.1)}
+  body.nav-open .side{transform:none;visibility:visible;transition:transform .2s}  /* 열 때는 바로 보이게(초점을 옮길 수 있게), 닫을 때는 미끄러진 뒤 숨김 */
+  .a11y-m{display:flex}
   body.nav-open .scrim{display:block}
   .top .menu-btn{display:block}
   .top .pos,.top .fs{display:none}
@@ -175,9 +196,16 @@ dl.glossary dd{margin:0 0 6px}
   main{padding:20px 16px 48px}
   h1{font-size:24px}
 }
+/* 움직임: 기기의 "동작 줄이기" 설정이나 위 띠 「움직임 끄기」면 멈춘다 */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+}
+html.still{scroll-behavior:auto}
+html.still *,html.still *::before,html.still *::after{animation:none!important;transition:none!important}
 /* 인쇄: 첫 쪽에 차례, 그 뒤 모든 쪽을 순서대로 */
 @media print{
-  .top,.side,.onpage,.pn,.menu-btn,.totop,.back,.scrim,.qform{display:none!important}
+  .top,.side,.onpage,.pn,.menu-btn,.totop,.back,.scrim,.qform,.skip{display:none!important}
   .wrap{display:block}
   main{max-width:none;padding:0}
   .print-toc{display:block;page-break-after:always}
@@ -193,13 +221,14 @@ dl.glossary dd{margin:0 0 6px}
 }
 
 /* ── 나눔터 겉옷 ── */
-:root{--bg:#FFFDF9;--side:#F4EFE4;--line:#E3DBCA;--acc:#8B5A12;--acc-bg:#F5ECDB;--mute:#6B655B;--ink:#2A2724}
+:root{--bg:#FFFDF9;--side:#F4EFE4;--line:#E3DBCA;--line-strong:#8a8378;--acc:#8B5A12;--acc-bg:#F5ECDB;--mute:#6B655B;--ink:#2A2724}
 body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif}
 h1,.top .brand{font-family:"Gowun Batang",serif}
 .top{background:var(--side)}.search input{background:var(--bg)}.side a:hover{background:#ECE5D6}
 .top .brand a{color:var(--ink);text-decoration:none}
 
 /* ── 자료 지도 전용 ── */
+.a11y-m{display:none!important} /* 깃북 틀 휴대폰 서랍 「보기 설정」: MAK 머리띠 「보기 설정」(글자 크기 등)과 겹쳐 숨김. 움직임은 기기 「동작 줄이기」 설정을 따른다 (12-05) */
 h1 small{font-size:15px;color:var(--mute);font-weight:400;font-family:inherit}
 .note{color:var(--mute);margin:0 0 10px}
 .band{margin:0 0 8px}
@@ -310,8 +339,9 @@ html { scroll-padding-top:116px; }
 <nav class="subjnav" aria-label="자료 범주"><ul><li><a href="./">전체</a></li><li><a href="쇼츠.html" class="hot">쇼츠</a></li><li><a href="조작.html">조작 연습</a></li><li><a href="국어.html">국어</a></li><li><a href="수학.html">수학</a></li><li><a href="영어.html">영어</a></li><li><a href="사회.html">사회</a></li><li><a href="과학.html">과학</a></li><li><a href="통합교과.html">통합교과</a></li><li><a href="생활.html">생활·행동</a></li></ul></nav></div>
 <button type="button" class="totop" id="toTop" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>맨 위로</span></button>
 
+<a class="skip" href="#main">본문으로 가기</a>
 <header class="top">
-  <button class="menu-btn" id="menuBtn" aria-label="메뉴">☰</button>
+  <button class="menu-btn" id="menuBtn" aria-label="메뉴" aria-expanded="false" aria-controls="side">☰</button>
   <div class="brand"><a href="index.html" title="나눔터 첫 쪽으로">자료 지도</a> <small>MAK 나눔터 · 2022 개정 성취기준</small></div>
   <div class="search">
     <input id="q" type="search" placeholder="성취기준·낱말 찾기…" autocomplete="off" aria-label="이 지도에서 찾기">
@@ -552,11 +582,25 @@ html { scroll-padding-top:116px; }
 document.documentElement.classList.remove('nojs');
   var pages=[].slice.call(document.querySelectorAll('.page'));
   var side=document.getElementById('side'), onpage=document.getElementById('onpage'), main=document.getElementById('main');
+  var mb=document.getElementById('menuBtn');
+  if(main&&!main.hasAttribute('tabindex'))main.setAttribute('tabindex','-1');  // 본문으로 가기가 초점을 옮길 수 있게(<main id="main"> 글은 책 스크립트가 찾으므로 그대로 둔다)
+  function setNav(on){document.body.classList.toggle('nav-open',on);if(mb)mb.setAttribute('aria-expanded',on);}
   // 0. 본문 글씨 크기(가⁻ 가⁺): 14~22px, 브라우저가 기억
   var fss=[14,16,18,20,22], fsi=1; try{var fv=+localStorage.getItem('gb-fs');if(fss.indexOf(fv)>=0)fsi=fss.indexOf(fv);}catch(x){}
   function fs(){document.documentElement.style.setProperty('--fs',fss[fsi]+'px');try{localStorage.setItem('gb-fs',fss[fsi])}catch(x){}}
   fs();
-  [].forEach.call(document.querySelectorAll('.fs button'),function(b){b.onclick=function(){fsi=Math.max(0,Math.min(fss.length-1,fsi+(+b.dataset.d)));fs();}});
+  //    움직임 끄기: html.still(CSS가 애니메이션·전환을 멈춤). 문서 안 스크립트는 document의 'gb-still' 사건(detail=켜짐)을 받아 제 움직임을 멈춘다
+  var still=false; try{still=localStorage.getItem('gb-still')==='1'}catch(x){}
+  var fsTop=document.querySelector('.top .fs');
+  if(fsTop&&!fsTop.querySelector('.still'))fsTop.insertAdjacentHTML('beforeend','<button type="button" class="still" aria-pressed="false">움직임 끄기</button>');
+  function setStill(on){still=on;document.documentElement.classList.toggle('still',on);try{localStorage.setItem('gb-still',on?'1':'0')}catch(x){}
+    [].forEach.call(document.querySelectorAll('button.still'),function(b){b.setAttribute('aria-pressed',on)});
+    try{document.dispatchEvent(new CustomEvent('gb-still',{detail:on}))}catch(x){}}
+  function bindView(root){
+    [].forEach.call(root.querySelectorAll('button[data-d]'),function(b){b.onclick=function(){fsi=Math.max(0,Math.min(fss.length-1,fsi+(+b.dataset.d)));fs();}});
+    [].forEach.call(root.querySelectorAll('button.still'),function(b){b.onclick=function(){setStill(!still)}});
+  }
+  if(fsTop)bindView(fsTop);
   // 1. 왼쪽 메뉴 + 인쇄용 차례
   //    길이 규칙: 쪽이 화면 3개를 넘고 h2가 2개 이상이면 ▸ 하위 항목(h2). 하위 쪽(data-parent)이 있으면 그것이 하위 항목.
   var limit=3*(window.innerHeight||800), long={};
@@ -572,13 +616,17 @@ document.documentElement.classList.remove('nojs');
     if(kids.length){kids.forEach(function(c){subs+='<a href="#'+c.id+'" data-page="'+c.id+'">'+label(c)+'</a>';});}
     else if(long[p.id]) subs=h2links(p);
     html+='<div class="item'+(kids.length?' kids':'')+'" data-p="'+p.id+'"><a href="#'+p.id+'">'+label(p)+'</a>'
-      +(subs?'<button class="tg" type="button" aria-label="하위 항목 펼치기"></button><div class="subs">'+subs+'</div>':'')+'</div>';
+      +(subs?'<button class="tg" type="button" aria-label="'+p.dataset.title+' 하위 항목" aria-expanded="false"></button><div class="subs">'+subs+'</div>':'')+'</div>';
     toc+='<li>'+p.dataset.title+(p.dataset.sub?' ('+p.dataset.sub+')':'')+(kids.length?'<ol>'+kids.map(function(c){return '<li>'+c.dataset.title+(c.dataset.sub?' ('+c.dataset.sub+')':'')+'</li>'}).join('')+'</ol>':'')+'</li>';
   });
   side.innerHTML=html+(ngrp?'</div>':'');
-  if(ngrp<2)side.classList.add('flat');
+  if(ngrp<2){side.classList.add('flat');[].forEach.call(side.querySelectorAll('.grp'),function(b){b.tabIndex=-1;b.removeAttribute('aria-expanded');b.setAttribute('aria-hidden','true');});}
+  function syncTg(){[].forEach.call(side.querySelectorAll('.tg'),function(t){t.setAttribute('aria-expanded',t.parentNode.classList.contains('open'))});}
+  var am=document.createElement('div');am.className='a11y-m';am.setAttribute('role','group');am.setAttribute('aria-label','보기 설정');
+  am.innerHTML='<b>보기 설정</b><button type="button" data-d="-1">글씨 작게</button><button type="button" data-d="1">글씨 크게</button><button type="button" class="still" aria-pressed="false">움직임 끄기</button>';
+  side.appendChild(am); bindView(am); setStill(still);
   side.addEventListener('click',function(e){
-    var t=e.target.closest('.tg'); if(t){t.parentNode.classList.toggle('open');return;}
+    var t=e.target.closest('.tg'); if(t){t.parentNode.classList.toggle('open');syncTg();return;}
     var b=e.target.closest('.grp'); if(b){var on=b.parentNode.classList.toggle('open');b.setAttribute('aria-expanded',on);}
   });
   var pt=document.createElement('div');pt.className='print-toc';pt.innerHTML=toc+'</ol>';main.insertBefore(pt,main.firstChild);
@@ -601,15 +649,18 @@ document.documentElement.classList.remove('nojs');
     [].forEach.call(side.querySelectorAll('.subs a'),function(a){var on=a.dataset.page===p.id;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
     var hs=p.querySelectorAll('h2,h3'), t='';
     if(hs.length>1){t='<div class="t">이 쪽 안</div>';[].forEach.call(hs,function(h,k){if(!h.id)h.id=p.id+'-h'+k;t+='<a class="'+h.tagName.toLowerCase()+'" href="#'+h.id+'">'+(h.firstChild&&h.firstChild.nodeType===3?h.firstChild.nodeValue:h.textContent)+'</a>';});}
-    onpage.innerHTML=t;
-    var posEl=document.getElementById('pos'); if(posEl)posEl.textContent=(pages.indexOf(p)+1)+'/'+pages.length;
+    onpage.innerHTML=t; syncTg();
+    var posEl=document.getElementById('pos'); if(posEl)posEl.innerHTML='<span class="sr">쪽 위치 </span>'+(pages.indexOf(p)+1)+'/'+pages.length;
     var cur=side.querySelector('.item.on'); if(cur){var ct=cur.offsetTop,ch=cur.offsetHeight,st=side.scrollTop,sh=side.clientHeight;if(ct<st+16||ct+ch>st+sh-16)side.scrollTop=Math.max(0,ct-sh/2);}
-    document.body.classList.remove('nav-open');
+    setNav(false);
+    [].forEach.call(p.querySelectorAll('.tw'),function(w){if(w.scrollWidth>w.clientWidth+1){w.tabIndex=0;w.setAttribute('role','region');var c=w.querySelector('caption');w.setAttribute('aria-label',(c?c.textContent:'표')+' (옆으로 밀어 보기)');}else{w.removeAttribute('tabindex');w.removeAttribute('role');w.removeAttribute('aria-label');}});
     if(sub){var el=document.getElementById(sub);if(el){window.scrollTo(0,el.getBoundingClientRect().top+window.pageYOffset-64);}}else{window.scrollTo(0,0);}
   }
   // 4. 주소: #p-쪽 또는 #쪽안id
+  //    옮긴 뒤 초점을 그 쪽 제목(또는 그 자리)으로: 화면읽기가 쪽이 바뀐 것을 알고, Tab이 거기서 이어진다
+  function focusAt(el){if(!el)return;if(!/^(A|BUTTON|INPUT|SELECT|TEXTAREA|SUMMARY)$/.test(el.tagName)&&!el.hasAttribute('tabindex'))el.setAttribute('tabindex','-1');try{el.focus({preventScroll:true})}catch(x){el.focus()}}
   function go(id){var el=document.getElementById(id);if(!el)return;try{history.pushState(null,'','#'+id);}catch(x){}
-    if(el.classList.contains('page'))show(id);else{var p=el.closest('.page');if(p)show(p.id,id);}}
+    if(el.classList.contains('page')){show(id);focusAt(el.querySelector('h1')||el);}else{var p=el.closest('.page');if(p){show(p.id,id);focusAt(el);}}}
   function route(){
     var h=decodeURIComponent(location.hash.slice(1)); if(!h){show(pages[0].id);return;}
     var el=document.getElementById(h); if(!el){show(pages[0].id);return;}
@@ -627,31 +678,33 @@ document.documentElement.classList.remove('nojs');
     var a=trail.pop(); paintBack(); if(!a)return;
     var p=a.closest('.page'); if(!p)return;
     try{history.pushState(null,'','#'+p.id);}catch(x){}
-    show(p.id); a.scrollIntoView({block:'center'}); flash(a);
+    show(p.id); a.scrollIntoView({block:'center'}); flash(a); focusAt(a);
   }
   back.onclick=goBack;
   document.addEventListener('click',function(e){
     var a=e.target.closest('a[href^="#"]'); if(!a)return;
     var h=decodeURIComponent(a.getAttribute('href').slice(1)), el=document.getElementById(h); if(!el)return;
     e.preventDefault();
+    if(a.classList.contains('skip')){var cp=document.querySelector('.page.on');focusAt(cp&&cp.querySelector('h1')||main);return;}
     var inBody=a.closest('.page')&&!a.closest('.pn');
     if(inBody){trail.push(a);paintBack();}
     go(h);
     if(inBody&&!el.classList.contains('page'))flash(el);
   });
   document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&document.body.classList.contains('nav-open')){setNav(false);if(mb)mb.focus();return;}
     if(e.key==='Escape'&&trail.length&&!/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)&&!document.body.classList.contains('nav-open')){e.preventDefault();goBack();}
   });
   // ← → 로 이전/다음 쪽 (글 상자 안에서는 안 함)
   document.addEventListener('keydown',function(e){
-    if(e.altKey||e.ctrlKey||e.metaKey||/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName))return;
+    if(e.altKey||e.ctrlKey||e.metaKey||/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)||(e.target.closest&&e.target.closest('.tw,pre,[role=slider]')))return;
     var cur=pages.indexOf(document.querySelector('.page.on')); if(cur<0)return;
     if(e.key==='ArrowRight'&&pages[cur+1])go(pages[cur+1].id);
     if(e.key==='ArrowLeft'&&pages[cur-1])go(pages[cur-1].id);
   });
   // 7. 휴대폰 메뉴(바깥을 누르면 닫힘) · 용어는 탭으로 풀이, 다시 탭하면 용어집 · ↑ 맨 위로
-  var mb=document.getElementById('menuBtn'); if(mb)mb.onclick=function(){document.body.classList.toggle('nav-open')};
-  var scrim=document.getElementById('scrim'); if(scrim)scrim.onclick=function(){document.body.classList.remove('nav-open')};
+  if(mb)mb.onclick=function(){var on=!document.body.classList.contains('nav-open');setNav(on);if(on){var f=side.querySelector('.item.on>a')||side.querySelector('a');if(f)f.focus();}};
+  var scrim=document.getElementById('scrim'); if(scrim)scrim.onclick=function(){setNav(false)};
   if(window.matchMedia&&matchMedia('(hover:none)').matches)document.addEventListener('click',function(e){
     var t=e.target.closest('a.term'), open=[].slice.call(document.querySelectorAll('a.term.tip'));
     open.forEach(function(x){x.classList.remove('tip')});
@@ -662,6 +715,7 @@ document.documentElement.classList.remove('nojs');
   window.addEventListener('scroll',function(){tt.classList.toggle('show',window.pageYOffset>400)},{passive:true});
   // 6. 검색: 2글자부터. 쪽 안의 덩이(소제목·문단·항목·줄)를 훑어 맞는 자리로 바로 간다
   var q=document.getElementById('q'), hits=document.getElementById('hits');
+  var hn=document.createElement('div');hn.className='sr';hn.setAttribute('role','status');q.parentNode.appendChild(hn);
   function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
   q.addEventListener('input',function(){
     var v=q.value.trim(); if(v.length<2){hits.style.display='none';return;}
@@ -677,6 +731,7 @@ document.documentElement.classList.remove('nojs');
         out+='<a href="#'+id+'"><b>'+p.dataset.title+'</b>…'+s+'…</a>'; n++;
       });
     });
+    hn.textContent=n?n+'곳 찾음. Tab으로 결과로 가요':'찾은 곳 없음';
     hits.innerHTML=out||'<a>없음</a>'; hits.style.display='block';
   });
   hits.addEventListener('click',function(){hits.style.display='none';q.value='';});
@@ -690,6 +745,9 @@ document.documentElement.classList.remove('nojs');
   // 9. 로고: 탭 아이콘을 위 띠 제목 앞에 붙인다(로고 그림은 파일에 한 번만)
   var ic=document.querySelector('link[rel="icon"]'), br=document.querySelector('.top .brand');
   if(ic&&br&&ic.href.indexOf('__')<0){var im=document.createElement('img');im.className='logo';im.src=ic.href;im.alt='';br.parentNode.insertBefore(im,br);}
+  // 11. 접근성 덧붙이기: 용어 풀이는 화면읽기에도 읽히게 · 새 창 링크에 "(새 창)"
+  [].forEach.call(document.querySelectorAll('a.term[data-tip]'),function(a){if(!a.querySelector('.sr'))a.insertAdjacentHTML('beforeend','<span class="sr"> (풀이: '+esc(a.dataset.tip)+')</span>');});
+  [].forEach.call(document.querySelectorAll('a[target="_blank"]'),function(a){if(a.textContent.indexOf('새 창')<0)a.insertAdjacentHTML('beforeend','<span class="sr" lang="ko"> (새 창)</span>');if(!/noopener/.test(a.rel))a.rel=(a.rel+' noopener').trim();});
   // 10. 확인 필요: pre.ask의 JSON으로 고르는 양식을 만든다. 고르면 "내 답"이 채워지고 "답 복사"로 채팅에 붙여 넣는다
   [].forEach.call(document.querySelectorAll('pre.ask'),function(pre,k){
     var qs; try{qs=JSON.parse(pre.textContent);}catch(x){return;} if(!Array.isArray(qs))return;
@@ -697,11 +755,11 @@ document.documentElement.classList.remove('nojs');
     function val(v){return Array.isArray(v)?'['+v.map(function(x){return JSON.stringify(x)}).join(', ')+']':JSON.stringify(v);}
     function render(){pre.textContent='[\n'+qs.map(function(q){return '  { '+Object.keys(q).map(function(k){return JSON.stringify(k)+': '+val(q[k])}).join(', ')+' }'}).join(',\n')+'\n]';}
     qs.forEach(function(q,i){
-      var n='q'+k+'-'+i, d=document.createElement('div');d.className='qi';
-      var o='<b>'+esc((q['번호']!=null?q['번호']+'. ':'')+(q['질문']||''))+'</b>';
+      var n='q'+k+'-'+i, d=document.createElement('fieldset');d.className='qi';
+      var o='<legend>'+esc((q['번호']!=null?q['번호']+'. ':'')+(q['질문']||''))+'</legend>';
       if(Array.isArray(q['선택지'])&&q['선택지'].length){
         q['선택지'].forEach(function(c){o+='<label><input type="radio" name="'+n+'" value="'+esc(c).replace(/"/g,'&quot;')+'"> '+esc(c)+'</label>';});
-        o+='<label><input type="radio" name="'+n+'" value="__etc__"> 기타: <input type="text" data-for="'+n+'"></label>';
+        o+='<label><input type="radio" name="'+n+'" value="__etc__"> 기타: <input type="text" data-for="'+n+'" aria-label="기타 답"></label>';
       } else o+='<textarea data-for="'+n+'" aria-label="답"></textarea>';
       d.innerHTML=o;
       d.addEventListener('input',function(e){
@@ -714,7 +772,7 @@ document.documentElement.classList.remove('nojs');
       f.appendChild(d);
     });
     var bar=document.createElement('p'), cb=document.createElement('button'), ok=document.createElement('span');
-    cb.type='button';cb.className='copy';cb.textContent='답 복사';ok.className='done';bar.appendChild(cb);bar.appendChild(ok);f.appendChild(bar);
+    cb.type='button';cb.className='copy';cb.textContent='답 복사';ok.className='done';ok.setAttribute('role','status');bar.appendChild(cb);bar.appendChild(ok);f.appendChild(bar);
     cb.onclick=function(){
       var txt=pre.textContent;
       function done(){ok.textContent='복사했어요. 채팅에 붙여 넣으세요.';setTimeout(function(){ok.textContent=''},3000);}
