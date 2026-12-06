@@ -80,6 +80,11 @@
 - [1~2학년군 1학년 8단원 「그림을 읽어 보아요」 — 주제 영상 ⑥ 동화 속 그림 (4분 40초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-8-t6-v1.html): 동화 그림을 보고 말해요. 누가 있어요? 무엇을 해요? 자막이 있어요.
 - [1~2학년군 2학년 1단원 「소리의 뜻을 찾아보아요」 — 영상 (10분 24초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-1-v1.html): 진짜 소리를 듣고 무슨 뜻인지 알아요. 집, 학교, 말소리, 몸, 동네, 탈것, 동물, 자연. 자막이 있어요.
 - [1~2학년군 2학년 1단원 「소리의 뜻을 찾아보아요」 — 쉬운 영상 (1분 45초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-1-easy-v1.html): 소리를 듣고 알맞게 해요. 삐, 에취, 삐뽀삐뽀. 짧고 천천히.
+- [1~2학년군 2학년 1단원 「소리의 뜻을 찾아보아요」 — 주제 영상 ① 집과 학교 소리 (4분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-1-t1-v1.html): 집과 학교에서 나는 소리를 들어요. 삐, 윙윙, 똑똑. 자막이 있어요.
+- [1~2학년군 2학년 1단원 「소리의 뜻을 찾아보아요」 — 주제 영상 ② 말소리를 잘 들어요 (4분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-1-t2-v1.html): 사람이 말하는 소리를 잘 들어요. 공, 곰. 웃어요, 울어요. 자막이 있어요.
+- [1~2학년군 2학년 1단원 「소리의 뜻을 찾아보아요」 — 주제 영상 ③ 우리 몸에서 나는 소리 (4분 23초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-1-t3-v1.html): 우리 몸에서 나는 소리를 들어요. 꼬르륵, 에취, 콜록콜록. 자막이 있어요.
+- [1~2학년군 2학년 1단원 「소리의 뜻을 찾아보아요」 — 주제 영상 ④ 동네에서 나는 소리 (4분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-1-t4-v1.html): 동네에서 나는 소리를 듣고 알맞게 해요. 삐뽀삐뽀, 따르릉, 빵빵. 자막이 있어요.
+- [1~2학년군 2학년 1단원 「소리의 뜻을 찾아보아요」 — 주제 영상 ⑤ 탈것 · 동물 · 자연의 소리 (4분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-1-t5-v1.html): 소리를 듣고 탈것, 동물, 자연 바구니에 나눠요. 칙칙폭폭, 야옹, 철썩철썩. 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-v1.html): 자음자와 모음자를 붙여 글자를 만들어요. 3분 영상, 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-easy-v1.html): ㄱ ㄴ ㅁ과 ㅏ ㅗ로만 글자를 만들어요. 짧고 천천히.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
