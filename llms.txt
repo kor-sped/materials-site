@@ -58,6 +58,11 @@
 - [1~2학년군 1학년 준비 단원 「재미있게 표현해요」 — 쉬운 영상 (1분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-0-easy-v2.html): 좋으면 엄지, 싫으면 도리도리! 짧고 천천히.
 - [1~2학년군 1학년 1단원 「소리에는 뜻이 있어요」 — 영상 (7분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-1-v2.html): 소리를 듣고 무슨 뜻인지 알아요. 진짜 소리가 나와요. 7분 영상, 자막이 있어요.
 - [1~2학년군 1학년 1단원 「소리에는 뜻이 있어요」 — 쉬운 영상 (1분 32초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-1-easy-v2.html): 딩동, 따르릉, 종! 소리를 듣고 어떻게 할까요? 짧고 천천히.
+- [1~2학년군 1학년 1단원 「소리에는 뜻이 있어요」 — 주제 영상 ① 여러 가지 소리 (4분 20초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-1-t1-v1.html): 여러 가지 소리를 들어요. 멍멍, 짹짹, 야옹. 자막이 있어요.
+- [1~2학년군 1학년 1단원 「소리에는 뜻이 있어요」 — 주제 영상 ② 알림 소리 (4분 22초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-1-t2-v1.html): 알림 소리를 들어요. 딩동, 따르릉, 삐삐삐. 자막이 있어요.
+- [1~2학년군 1학년 1단원 「소리에는 뜻이 있어요」 — 주제 영상 ③ 알림 소리 구별 · 약속 (4분 24초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-1-t3-v1.html): 소리마다 약속이 있어요. 종이 울리면 앉아요. 자막이 있어요.
+- [1~2학년군 1학년 1단원 「소리에는 뜻이 있어요」 — 주제 영상 ④ 알림 소리 내기 (4분 20초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-1-t4-v1.html): 나도 소리로 알려요. 짝짝, 딸랑딸랑, 띵. 자막이 있어요.
+- [1~2학년군 1학년 1단원 「소리에는 뜻이 있어요」 — 주제 영상 ⑤ 인사 · 이름 듣고 대답하기 (4분 18초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-1-t5-v1.html): 이름을 부르면 '네!' 하고 대답해요. 자막이 있어요.
 - [1~2학년군 1학년 2단원 「마음대로 쓱쓱」 — 영상 (5분 37초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-2-v1.html): 크레파스, 붓, 손가락으로 마음대로 쓱쓱! 점, 선, 면을 그려요. 자막이 있어요.
 - [1~2학년군 1학년 2단원 「마음대로 쓱쓱」 — 쉬운 영상 (1분 14초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-2-easy-v1.html): 콕콕, 쭉, 빙글빙글! 선 놀이를 해요. 짧고 천천히.
 - [1~2학년군 1학년 3단원 「몸으로 말해요」 — 영상 (6분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-1-3-v3.html): 웃는 얼굴, 찡그린 얼굴! 엄지 척, 도리도리로 마음을 말해요. 자막이 있어요.
