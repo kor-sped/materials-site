@@ -47,6 +47,8 @@
 .subjnav a:hover { background:rgba(22,50,61,.08); }
 .subjnav a.hot { color:#B5541B; }
 .subjnav a[aria-current="page"] { background:#16323D; color:#fff; }
+.subjnav a .kdot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:6px; vertical-align:1px; box-shadow:inset 0 0 0 1px rgba(22,50,61,.12); }
+.subjnav a[aria-current="page"] .kdot { box-shadow:0 0 0 2px rgba(255,255,255,.9); }
 .mak-head a:focus-visible, .mak-head button:focus-visible, .subjnav a:focus-visible, #view :focus-visible { outline:3px solid #1f5d8c; outline-offset:2px; }
 html[data-font="lg"] { font-size:112%; }
 html[data-font="xl"] { font-size:130%; }
@@ -113,7 +115,7 @@ html { scroll-padding-top:116px; }
     <button type="button" class="reset" id="viewReset">처음 설정으로</button>
   </div>
 </div></header>
-<nav class="subjnav" aria-label="자료 범주"><ul><li><a href="../">전체</a></li><li><a href="../쇼츠.html" class="hot">쇼츠</a></li><li><a href="../조작.html">조작 연습</a></li><li><a href="../국어.html">국어</a></li><li><a href="../수학.html">수학</a></li><li><a href="../영어.html">영어</a></li><li><a href="../사회.html">사회</a></li><li><a href="../과학.html">과학</a></li><li><a href="../통합교과.html" aria-current="page">통합교과</a></li><li><a href="../생활.html">생활·행동</a></li><li><a href="../선생님.html">선생님</a></li></ul></nav></div>
+<nav class="subjnav" aria-label="자료 범주"><ul><li><a href="../">전체</a></li><li><a href="../쇼츠.html" class="hot"><span class="kdot" style="background:#D47F4A" aria-hidden="true"></span>쇼츠</a></li><li><a href="../조작.html"><span class="kdot" style="background:#8FA071" aria-hidden="true"></span>조작 연습</a></li><li><a href="../국어.html"><span class="kdot" style="background:#F5A06A" aria-hidden="true"></span>국어</a></li><li><a href="../수학.html"><span class="kdot" style="background:#ADBE91" aria-hidden="true"></span>수학</a></li><li><a href="../영어.html"><span class="kdot" style="background:#FCC3A4" aria-hidden="true"></span>영어</a></li><li><a href="../사회.html"><span class="kdot" style="background:#CDDAB1" aria-hidden="true"></span>사회</a></li><li><a href="../과학.html"><span class="kdot" style="background:#D47F4A" aria-hidden="true"></span>과학</a></li><li><a href="../통합교과.html" aria-current="page"><span class="kdot" style="background:#8FA071" aria-hidden="true"></span>통합교과</a></li><li><a href="../생활.html"><span class="kdot" style="background:#F5A06A" aria-hidden="true"></span>생활·행동</a></li><li><a href="../선생님.html"><span class="kdot" style="background:#ADBE91" aria-hidden="true"></span>선생님</a></li></ul></nav></div>
 <button type="button" class="totop" id="toTop" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>맨 위로</span></button>
 
 <main class="wrap" id="main">
