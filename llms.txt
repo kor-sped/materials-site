@@ -618,6 +618,8 @@
 - [6학년 2학기 5단원 「원의 둘레와 넓이」 — 쉬운 영상 (1분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-6-2-5-easy-v1.html): 굴러가는 바퀴로 원주와 원주율을 알아봐요. 짧고 천천히.
 - [6학년 2학기 6단원 「원기둥, 원뿔, 구」 — 단원 전체 영상 (14분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-6-2-6-v1.html): 원기둥은 밑면 2개, 원뿔은 꼭짓점 1개, 구는 어디서 보아도 원. 15분 영상, 자막이 있어요.
 - [6학년 2학기 6단원 「원기둥, 원뿔, 구」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-6-2-6-easy-v1.html): 캔 · 고깔 · 공으로 원기둥 · 원뿔 · 구를 알아봐요. 짧고 천천히.
+- [교과의 말 — 같은 나눗셈식에서 4는 무엇을 뜻할까? (1분 20초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-math-division-v1.html): 같은 식이어도 4가 세는 것이 달라요. 한 명에 4자루, 4묶음! 1분 20초 영상, 화면에 자막이 있어요.
+- [교과의 말 — ‘몇십 몇’은 어떤 수일까? (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-math-tens-ones-v1.html): 십 묶음과 낱개가 함께 있으면 몇십 몇이에요. 1분 30초 영상, 화면에 자막이 있어요.
 - [가능성 1 — 가능성을 말로 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-chance-1-v1.html): 없으면 불가능 · 반씩이면 반반 · 다 있으면 확실. 약 4분, 자막이 있어요.
 - [가능성 2 — 가능성 견주기 영상 (5분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-chance-2-v1.html): 띠 위에 놓아요 · 왼쪽은 작아요 · 오른쪽은 커요. 약 5분, 자막이 있어요.
 - [가능성 3 — 가능성을 수로 영상 (5분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-chance-3-v1.html): 불가능은 0 · 반반은 1/2 · 확실은 1. 약 5분, 자막이 있어요.

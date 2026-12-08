@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="양식" content="MAK 학습지 새 양식 2026-09-16">
+<title>같은 나눗셈식에서 4는 무엇을 뜻할까? 학습지 — 교과의 말 · 수학</title>
+<style>
+  :root{--ink:#16323D;--ink2:#4A6272;--ink3:#8799A5;--rule:#C6D5DD;--rule2:#E3ECF0;--blue:#1F5D8C;--blue-tint:#E4EFF6;--amber:#BF860F;--amber-tint:#FAF0D9;--tint:#EFF4F7;--red:#B5432F;--red-tint:#FBEAE6;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:#DFE8ED;color:var(--ink);font-family:'Gothic A1','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:13pt;line-height:1.6;-webkit-font-smoothing:antialiased;padding:0 10px 60px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .bar{position:sticky;top:0;z-index:50;background:rgba(223,232,237,.95);border-bottom:1px solid var(--rule);display:flex;gap:6px;align-items:center;justify-content:center;padding:8px 10px;margin:0 -10px 20px;flex-wrap:wrap;}
+  .bar button{font-family:inherit;font-size:10pt;font-weight:500;color:var(--ink);background:#fff;border:1px solid var(--rule);border-radius:2px;padding:5px 13px;cursor:pointer;}
+  .bar button:hover{background:var(--ink);color:#fff;}
+  .bar .tag{font-size:8.5pt;letter-spacing:.14em;font-weight:800;color:var(--ink3);}
+  .page{position:relative;background:#fff;width:210mm;max-width:100%;margin:0 auto 18px;padding:11mm 13mm 9mm;border:1px solid var(--rule);box-shadow:0 2px 12px rgba(22,50,61,.10);min-height:297mm;display:flex;flex-direction:column;}
+  .head{border-bottom:2px solid var(--ink);padding-bottom:5px;margin-bottom:8px;}
+  .head .eyebrow{font-size:9pt;letter-spacing:.16em;font-weight:800;color:var(--blue);}
+  .head h1{font-family:'Gowun Batang',serif;font-weight:700;font-size:19pt;line-height:1.22;letter-spacing:-.02em;margin:4px 0 4px;}
+  .head .lede{font-size:9.5pt;color:var(--ink2);}
+  .phead{display:flex;align-items:baseline;gap:8px;border-bottom:1.5px solid var(--ink);padding-bottom:3px;margin:4px 0 6px;}
+  .phead .n{font-family:'IBM Plex Mono',monospace;font-size:8.5pt;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--blue);padding:2px 8px;flex:none;}
+  .phead.m .n{background:var(--red);}
+  .phead h2{font-family:'Gowun Batang',serif;font-weight:700;font-size:13pt;letter-spacing:-.01em;}
+  .phead small{font-size:8.5pt;color:var(--ink3);font-weight:500;}
+  .rule{background:var(--tint);border-left:4px solid var(--blue);padding:6px 12px;margin:4px 0 8px;}
+  .rule.c{text-align:center;}
+  .rule .big{font-family:'Gowun Batang',serif;font-size:14pt;font-weight:700;line-height:1.4;}
+  .rule .big .one{font-size:22pt;color:var(--blue);vertical-align:-3px;}
+  .rule .ex{font-size:11pt;margin-top:3px;color:var(--ink2);}
+  .rule b{color:var(--blue);}
+  .say{color:var(--blue);font-weight:800;}
+  .note{background:var(--amber-tint);border-left:4px solid var(--amber);padding:5px 10px;margin:4px 0 6px;font-size:10pt;line-height:1.5;}
+  .note b:first-child{color:var(--amber);}
+  .warn{background:var(--red-tint);border-left:4px solid var(--red);padding:5px 10px;margin:4px 0 6px;font-size:10pt;font-weight:700;color:#7a2d20;}
+  .steps{list-style:none;counter-reset:s;margin:4px 0 8px;}
+  .steps li{counter-increment:s;position:relative;padding-left:34px;margin:0 0 6px;font-size:12pt;line-height:1.55;}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:3px;width:24px;height:24px;border:2px solid var(--blue);color:var(--blue);border-radius:50%;font-size:10pt;font-weight:800;display:flex;align-items:center;justify-content:center;}
+  .meta{font-size:14pt;font-weight:700;color:var(--ink);margin:2px 0 8px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 28px;}
+  .meta .line{display:inline-block;border-bottom:2px solid var(--ink);min-width:80px;height:26px;vertical-align:bottom;}
+  .meta .line.name{min-width:150px;}
+  .cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:10px 0 4px;}
+  .card{border:1.5px solid var(--rule);padding:10px 8px 12px;text-align:center;}
+  .card .num{font-family:'Gowun Batang',serif;font-size:44pt;font-weight:700;line-height:1;letter-spacing:.02em;}
+  .card .num .one{color:var(--blue);font-size:54pt;}
+  .card .read{font-size:20pt;font-weight:800;margin-top:6px;}
+  .card .read b{background:var(--amber-tint);padding:0 6px;}
+  .items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 10px;}
+  .items.c1{grid-template-columns:1fr;}
+  .items.c2{grid-template-columns:repeat(2,1fr);gap:0 24px;}
+  .items.c3{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px;}
+  .items.c5{grid-template-columns:repeat(5,1fr);gap:0 8px;}
+  .item{border-bottom:1.5px solid var(--rule);padding:8px 4px 8px;}
+  .item .no{font-family:'IBM Plex Mono',monospace;font-size:10pt;color:var(--ink3);display:block;}
+  .item .num{font-family:'Gowun Batang',serif;font-size:44pt;font-weight:700;line-height:1.05;display:block;letter-spacing:.02em;}
+  .item .num.s{font-size:24pt;white-space:nowrap;letter-spacing:0;}
+  .item .num .one{color:var(--blue);}
+  .item .mk{display:block;font-size:20pt;letter-spacing:.18em;color:var(--ink2);margin-top:2px;white-space:nowrap;}
+  .item .mk.x{letter-spacing:.3em;}
+  .item .hint{display:block;font-size:10pt;color:var(--ink3);}
+  .item .sub2{display:block;font-size:12pt;color:var(--ink2);}
+  .item .work{display:grid;grid-template-columns:.55fr 1fr 1fr 1fr;grid-template-rows:repeat(3,12mm);margin-top:5px;border:1.5px solid var(--rule);}
+  .item .work i{display:block;border-right:1px solid var(--rule2);border-bottom:1px solid var(--rule2);}
+  .item .work i:nth-child(4n){border-right:0;}
+  .item .work i:nth-child(n+9){border-bottom:0;border-top:1.5px solid var(--ink2);margin-top:-1px;}
+  .item .work i:nth-child(4n+1){background:var(--bg);}
+  .item .num.s.w{letter-spacing:.03em;font-size:20pt;}
+  .items.c3 .num.s.w{font-size:24pt;}
+  .item .ans{display:block;font-size:11pt;margin-top:6px;color:var(--ink2);}
+  .item .ans u{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:38px;height:16px;text-decoration:none;}
+  .item .mul{display:block;font-size:10.5pt;margin-top:4px;color:var(--ink2);}
+  .item .mul span{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:30px;text-align:center;margin:0 2px;}
+  .item.dv{padding:12px 4px 16px;}
+  .item.dv .mul{font-size:13pt;margin-top:12px;line-height:1.6;display:flex;align-items:flex-end;gap:5px;white-space:nowrap;}
+  .item.dv .mul span{flex:1 1 0;min-width:0;height:26px;margin:0;}
+  .item.dv.nm{padding:24px 4px 28px;}
+  .item.dv .ans .chk{display:flex;align-items:flex-end;gap:4px;margin-top:10px;font-size:12.5pt;white-space:nowrap;}
+  .item.dv .ans .chk u{flex:1 1 0;min-width:0;height:24px;margin:0;}
+  .item.dv .ans{font-size:14pt;margin-top:10px;line-height:2.1;}
+  .item.dv .ans u{min-width:80px;height:26px;vertical-align:bottom;margin:0 6px 0 2px;}
+  .item .sent{font-size:20pt;font-weight:700;line-height:1.4;display:block;}
+  .item .sent u{text-decoration-color:var(--blue);text-decoration-thickness:2.5px;text-underline-offset:4px;}
+  .tbl{width:100%;border-collapse:collapse;margin:6px 0 10px;font-size:11.5pt;}
+  .tbl th,.tbl td{border:1.5px solid var(--rule);padding:6px 8px;text-align:center;vertical-align:middle;}
+  .tbl th{background:var(--tint);font-size:10pt;font-weight:800;color:var(--ink2);letter-spacing:.04em;}
+  .tbl td.l{text-align:left;}
+  .tbl td.w{font-family:'Gowun Batang',serif;font-size:26pt;font-weight:700;}
+  .tbl td.j{font-family:'Gowun Batang',serif;font-size:20pt;font-weight:700;color:var(--blue);}
+  .tbl td.mk{font-size:15pt;letter-spacing:.25em;color:var(--ink2);white-space:nowrap;}
+  .tbl td.faint{color:#DCE5EA;font-size:9pt;}
+  .tbl td.cell{height:34px;}
+  .tbl td.flash{font-family:'Gowun Batang',serif;font-size:18pt;font-weight:700;}
+  .bigcards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px;}
+  .bigcard{border:2.5px dashed var(--ink3);border-radius:6px;height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .bigcard .l{font-family:'Gowun Batang',serif;font-size:140px;font-weight:700;line-height:1;}
+  .bigcard .hint{font-size:11pt;margin-top:8px;color:var(--ink2);}
+  .cut{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .cut div{border:2.5px dashed var(--ink3);border-radius:6px;padding:16px 6px;text-align:center;}
+  .cut .g{font-family:'Gowun Batang',serif;font-size:84pt;line-height:1.05;font-weight:700;}
+  .cut .h{font-size:11pt;border-top:1px solid var(--rule);margin-top:8px;padding-top:4px;color:var(--ink2);}
+  .clocks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 14px;}
+  .clock{border:1.5px solid var(--rule);padding:8px;text-align:center;}
+  .clock svg{width:100%;max-width:150px;height:auto;}
+  .clock .ans{font-size:15pt;margin-top:4px;}
+  .clock .blank{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:56px;height:22px;}
+  .nc{display:grid;grid-template-columns:1fr;gap:8px;}
+  .nc>div{border:1.5px solid var(--rule);padding:6px 14px;display:flex;align-items:center;gap:16px;}
+  .nc .d{font-family:'Gowun Batang',serif;font-size:40pt;font-weight:700;min-width:64px;text-align:center;color:var(--blue);}
+  .nc .k{font-size:24pt;font-weight:800;min-width:110px;}
+  .nc .dots{font-size:16pt;letter-spacing:3px;min-width:150px;color:var(--ink2);}
+  .nc .t{font-size:13pt;color:var(--ink2);} .nc .t b{color:var(--ink);}
+  .check{border:2px solid var(--ink);padding:6px 12px;margin:8px 0;}
+  .check .it{font-size:13pt;font-weight:800;margin:5px 0;}
+  .check .it small{font-size:10.5pt;font-weight:400;color:var(--ink2);display:block;}
+  .sc{border:1.5px solid var(--rule);background:var(--tint);padding:6px 12px;margin-top:8px;font-size:10.5pt;}
+  /* 자유롭게 연습하기 — 장의 남는 여백을 채우는 흐릿한 가로줄(2026-09-17 사용자). 여백이 28mm보다 작으면 저절로 숨는다 */
+  .free{flex:1 1 0;min-height:0;position:relative;margin-top:6mm;container-type:size;}
+  .free .fl{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--amber-tint);border-left:4px solid var(--amber);padding:0 10px;font-size:10pt;font-weight:800;color:var(--amber);display:flex;align-items:center;}   /* 메모 상자와 같은 노란 띠 */
+  .free .lines{position:absolute;left:0;right:0;top:9mm;bottom:2mm;background:repeating-linear-gradient(to bottom,transparent 0 16mm,#D3DDE3 16mm 16.5mm);-webkit-print-color-adjust:exact;print-color-adjust:exact;}   /* 띠 아래 한 줄 띄고 시작, 줄 간격 16.5mm(아이들 큰 글씨) */
+  @container (max-height:32mm){.free .fl,.free .lines{display:none;}}
+  .foot{margin-top:auto;padding-top:6mm;border-top:1px solid var(--rule);padding-top:5px;font-size:9pt;color:var(--ink3);display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;}
+  .foot .brand{letter-spacing:.06em;}
+  .foot b{color:var(--ink2);}
+  @media print{body{background:#fff;padding:0}.bar{display:none}.page{border:none;box-shadow:none;margin:0;width:auto;min-height:276mm;padding:0;break-after:page;height:auto}   /* min-height: 종이를 채워야 '자유롭게 연습하기'가 남는 여백만큼 늘어난다 */.page:last-child{break-after:auto}
+    .item{padding:5px 4px}.item .num{font-size:40pt}.item .num.s{font-size:22pt}.item .num.s.w{font-size:19pt}.items.c3 .num.s.w{font-size:22pt}.item .mk{font-size:18pt}.card .num{font-size:40pt}.card .num .one{font-size:48pt}.card .read{font-size:18pt}.rule .big{font-size:18pt}.rule .big .one{font-size:28pt}.head h1{font-size:23pt}.bigcard{height:250px}.bigcard .l{font-size:120px}.cut .g{font-size:72pt}
+    @page{size:A4;margin:9mm 11mm}}
+
+  .tt{width:100%;border-collapse:collapse;margin:6px 0 4px;font-size:10.5pt;line-height:1.55;}
+  .tt th,.tt td{border:1.5px solid var(--rule);padding:6px 9px;text-align:left;vertical-align:top;}
+  .tt th{background:var(--tint);width:24mm;font-size:9.5pt;font-weight:800;color:var(--ink2);white-space:nowrap;}
+  .tt small{color:var(--ink3);font-size:9pt;}
+  .q{font-size:21pt;font-weight:800;line-height:1.45;margin:4px 0 6px;word-break:keep-all;}
+  .pics{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:6mm 12mm;margin:2mm 0 3mm;}
+  .pics figure{text-align:center;}
+  .pics figcaption{font-size:15pt;font-weight:800;color:var(--ink2);}
+  .hints{display:flex;gap:6px;align-items:stretch;margin:2px 0 6px;font-size:11pt;}
+  .hints b.l{flex:none;align-self:center;font-size:9.5pt;color:var(--amber);letter-spacing:.06em;}
+  .hints span{flex:1;border:1.5px dashed var(--amber);border-radius:4px;padding:3px 8px;color:var(--ink2);}
+  .hints span i{font-style:normal;font-weight:800;color:var(--amber);margin-right:4px;}
+  .k{margin:3mm 0 1mm;}
+  .k .lab{font-size:13pt;font-weight:800;color:var(--blue);margin-bottom:2mm;}
+  .k .wl{height:13mm;border-bottom:2px solid var(--ink2);}
+  .k .wl + .wl{margin-top:0;}
+  .k .draw{border:2px dashed var(--ink3);border-radius:6px;}
+  .k .ans{font-size:20pt;font-weight:800;display:flex;align-items:flex-end;gap:4mm;}
+  .k .ans u{flex:0 0 75mm;height:14mm;border-bottom:2.5px solid var(--ink);text-decoration:none;}
+  .k .fill{font-size:24pt;font-weight:800;line-height:2;}
+  .k .fill u{display:inline-block;min-width:22mm;height:13mm;border-bottom:2.5px solid var(--ink);vertical-align:bottom;text-decoration:none;margin:0 2mm;}
+  .k .pick{display:flex;flex-wrap:wrap;gap:6mm;justify-content:center;}
+  .k .pick span{min-width:30mm;padding:2mm 5mm;border:2px solid var(--ink);border-radius:6px;text-align:center;font-family:'Gowun Batang',serif;font-size:36pt;font-weight:700;line-height:1.2;}
+  .learn{display:grid;gap:5mm;margin:3mm 0;}
+  .learn>div{border:2px solid var(--rule);border-radius:6px;padding:4mm 3mm;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2mm;}
+  .tag{font-size:11pt;margin-top:1mm;}
+  .learn h4{font-size:14pt;font-weight:800;color:var(--blue);}
+  .learn .eq{font-family:'Gowun Batang',serif;font-size:24pt;font-weight:700;}
+  .learn .t{font-size:17pt;font-weight:700;}
+  .learn.n3 .t{font-size:13.5pt;word-break:keep-all;}
+  .learn .t b{background:var(--amber-tint);padding:0 4px;}
+  .rec{border:2px solid var(--ink);padding:5px 12px;margin:5mm 0 0;font-size:11pt;}
+  .rec .row{display:flex;flex-wrap:wrap;gap:3px 18px;align-items:baseline;margin:3px 0;}
+  .rec .row b{min-width:20mm;}
+  .rec small{display:block;font-size:9pt;color:var(--ink2);margin-top:2px;}
+</style>
+<!--seo-->
+<meta name="description" content="같은 식이어도 4가 세는 것이 달라요. 한 명에 4자루, 4묶음! 1분 20초 영상, 화면에 자막이 있어요. 12 ÷ 3 = 4 하나로 두 이야기를 본다. 연필 12자루를 3명에게 똑같이 나누면 4는 한 명이 받는 수(한 명에 4자루), 3자루씩 묶으면 4는 묶음의 수(4묶음). 문제…">
+<link rel="canonical" href="https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EC%88%98%ED%95%99/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EC%88%98%ED%95%99-%EB%82%98%EB%88%97%EC%85%88-%EA%B0%99%EC%9D%80-%EC%8B%9D-%EB%8B%A4%EB%A5%B8-%EB%9C%BB-%ED%95%99%EC%8A%B5%EC%A7%80-v1.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAK 나눔터">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="교과의 말 — 같은 나눗셈식에서 4는 무엇을 뜻할까? (1분 20초) — 학습지">
+<meta property="og:description" content="같은 식이어도 4가 세는 것이 달라요. 한 명에 4자루, 4묶음! 1분 20초 영상, 화면에 자막이 있어요. 12 ÷ 3 = 4 하나로 두 이야기를 본다. 연필 12자루를 3명에게 똑같이 나누면 4는 한 명이 받는 수(한 명에 4자루), 3자루씩 묶으면 4는 묶음의 수(4묶음). 문제…">
+<meta property="og:url" content="https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EC%88%98%ED%95%99/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EC%88%98%ED%95%99-%EB%82%98%EB%88%97%EC%85%88-%EA%B0%99%EC%9D%80-%EC%8B%9D-%EB%8B%A4%EB%A5%B8-%EB%9C%BB-%ED%95%99%EC%8A%B5%EC%A7%80-v1.html">
+<meta property="og:image" content="https://kor-sped.github.io/materials-site/assets/logo-full.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "교과의 말 — 같은 나눗셈식에서 4는 무엇을 뜻할까? (1분 20초) — 학습지", "description": "같은 식이어도 4가 세는 것이 달라요. 한 명에 4자루, 4묶음! 1분 20초 영상, 화면에 자막이 있어요. 12 ÷ 3 = 4 하나로 두 이야기를 본다. 연필 12자루를 3명에게 똑같이 나누면 4는 한 명이 받는 수(한 명에 4자루), 3자루씩 묶으면 4는 묶음의 수(4묶음). 문제마다 「생각할 시간」 5~6초 뒤 답이 나온다. 해 보기: 스티커 15장을 한 봉투에 5장씩 → 봉투 3개. 짝 학습지: 교사용 한 장(정답 · 관찰할 것 · 기록하는 법) → 배운 것 → 직접 해보기 3 → 테스트 2(카드 20장을 4명에게 · 4장씩 봉투에). 준비물: 바둑돌이나 연필 20개, 작은 봉투 5개. 3학년 1학기 나눗셈 단원의 두 상황(사람 수가 주어진 나눗셈 · 한 묶음의 크기가 주어진 나눗셈)을 바탕으로 문항을 새로 지었다.", "url": "https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EC%88%98%ED%95%99/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EC%88%98%ED%95%99-%EB%82%98%EB%88%97%EC%85%88-%EA%B0%99%EC%9D%80-%EC%8B%9D-%EB%8B%A4%EB%A5%B8-%EB%9C%BB-%ED%95%99%EC%8A%B5%EC%A7%80-v1.html", "inLanguage": "ko", "isAccessibleForFree": true, "learningResourceType": "학습지", "educationalLevel": "3학년 수준 · 특수학급, 나눗셈 문장제에서 답이 무엇을 세는지 헷갈리는 아이", "datePublished": "2026-12-09"}</script>
+<!--/seo-->
+</head>
+<body>
+<div class="bar"><span class="tag">교과의 말 · 같은 나눗셈식의 4</span><button onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)*1.1)+'px'">글자 크게</button><button onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)/1.1)+'px'">글자 작게</button><button onclick="window.print()">인쇄하기</button><span class="tag">A4 7장</span></div>
+<div class="page"><div class="head"><div class="eyebrow">교과의 말 · 수학 · 교사용</div><h1>같은 나눗셈식에서 4는 무엇을 뜻할까? 학습지</h1><div class="lede">7장: 교사용 1 · 배운 것 1(아이용) · 직접 해보기 3【지도용】 · 테스트 2【측정용】 · 영상 「같은 나눗셈식에서 4는 무엇을 뜻할까?」(1분 20초)과 짝</div></div><div class="note"><b>아침 요약</b> — 12 ÷ 3 = 4는 두 이야기를 나타낸다. <b>3명에게 똑같이</b> 나누면 3은 사람 수, 4는 <b>한 명이 받는 수</b>. <b>3자루씩 묶으면</b> 3은 한 묶음 안의 수, 4는 <b>묶음의 수</b>. 식보다 먼저 「3은 무엇을 세나요?」를 묻는다. <b>목표</b>: 같은 나눗셈식에서도 답이 한 사람이 받는 수인지, 묶음의 수인지 구별해요. <b>준비물</b>: 인쇄 7장(교사용 1장 빼고 아이 수만큼), 연필, 바둑돌이나 연필 20개, 작은 봉투(또는 종이컵) 5개.</div><div class="rule"><div class="big">【방법】 이 수는 무엇을 세요? → 그림으로 → <span class="say">답에 단위</span></div><div class="ex">① 문장의 수를 짚고 무엇을 세는 수인지 말해요 ② 그림이나 물건으로 나눠요 ③ 답 뒤에 단위(장 · 개 · 자루)를 붙여요</div></div><table class="tt"><tr><th>흔한 오해</th><td>「3자루씩」의 3을 사람 수(묶음 수)로 읽는다. 「똑같이」를 빼고 5 · 4 · 3자루처럼 다르게 나눈다. → 빈 곳에 연필을 직접 묶게 하고, 먼저 무엇을 정했는지 살펴본다.</td></tr><tr><th>정답</th><td>해보기 ① 한 명에 4자루 · ② 4묶음 · ③ 봉투 3개 · 측정 ① 한 명에 5장 · 측정 ② 봉투 5개</td></tr><tr><th>관찰할 것</th><td>주어진 수(4)가 사람 수인지, 한 봉투에 들어가는 카드 수인지 짚는가. 답 5가 무엇을 세는지 그림이나 말로 나타내는가. 두 문제의 답이 같아도 단위까지 본다. 가리키기 · 수 카드 · 구체물도 응답이다.</td></tr><tr><th>기록하는 법</th><td>아이가 스스로 다시 읽거나 그림을 고치면 <b>독립</b>으로 적는다. 교사가 무엇을 구하는지 알려 주거나 짚어 준 뒤 고치면 <b>첫 반응</b>과 <b>단서 뒤 반응</b>을 따로 적는다. 평소 쓰는 지원(AAC · 구체물 · 읽어 줌)은 적어 둔다 — 문장을 읽어 주었으면 그 조건도 적는다. 결론은 여러 번 본 뒤 교사가 정한다.</td></tr><tr><th>다음 수업</th><td>새 소재로 순서를 바꿔 낸다: 색종이 18장을 6장씩 봉투에 넣기 → 6명에게 똑같이 나누기. 각각 무엇을 구하는지 묻는다. (답: 봉투 3개 · 한 명에 3장)</td></tr><tr><th>참고</th><td><small>성취기준 [4수01-05] · 3-1 나눗셈 단원의 두 상황(사람 수가 주어진 나눗셈 · 한 묶음의 크기가 주어진 나눗셈)을 바탕으로 문항을 새로 지음. 교과서 본문 · 그림은 쓰지 않음. 장면표: 챗GPT 프로젝트 「교과의 말을 배우자」(12-08).</small></td></tr></table><div class="foot"><span>교과의 말 · 수학 · 같은 나눗셈식의 4</span><span class="brand">MAK · 모든 아이들과 함께</span><span>교사용</span></div></div><div class="page"><div class="phead"><span class="n">배운 것</span><h2>같은 나눗셈식에서 4는 무엇을 뜻할까?</h2><small>오늘 배운 것 한 장</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="learn" style="grid-template-columns:repeat(2,1fr)"><div><h4>3명에게 똑같이</h4><figure><svg viewBox="0 0 188 49" style="width:72mm;height:auto" role="img" aria-label="3묶음에 4개씩"><circle cx="30.0" cy="8" r="5.5" fill="#E4EFF6" stroke="#1F5D8C" stroke-width="1.5"/><path d="M21.0 22 Q30.0 10 39.0 22 Z" fill="#E4EFF6" stroke="#1F5D8C" stroke-width="1.5"/><rect x="2" y="26" width="56" height="20" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="1.8"/><circle cx="12" cy="36" r="4" fill="#BF860F"/><circle cx="24" cy="36" r="4" fill="#BF860F"/><circle cx="36" cy="36" r="4" fill="#BF860F"/><circle cx="48" cy="36" r="4" fill="#BF860F"/><circle cx="94.0" cy="8" r="5.5" fill="#E4EFF6" stroke="#1F5D8C" stroke-width="1.5"/><path d="M85.0 22 Q94.0 10 103.0 22 Z" fill="#E4EFF6" stroke="#1F5D8C" stroke-width="1.5"/><rect x="66" y="26" width="56" height="20" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="1.8"/><circle cx="76" cy="36" r="4" fill="#BF860F"/><circle cx="88" cy="36" r="4" fill="#BF860F"/><circle cx="100" cy="36" r="4" fill="#BF860F"/><circle cx="112" cy="36" r="4" fill="#BF860F"/><circle cx="158.0" cy="8" r="5.5" fill="#E4EFF6" stroke="#1F5D8C" stroke-width="1.5"/><path d="M149.0 22 Q158.0 10 167.0 22 Z" fill="#E4EFF6" stroke="#1F5D8C" stroke-width="1.5"/><rect x="130" y="26" width="56" height="20" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="1.8"/><circle cx="140" cy="36" r="4" fill="#BF860F"/><circle cx="152" cy="36" r="4" fill="#BF860F"/><circle cx="164" cy="36" r="4" fill="#BF860F"/><circle cx="176" cy="36" r="4" fill="#BF860F"/></svg></figure><div class=eq>12 ÷ 3 = 4</div><div class="t">한 명에 <b>4자루</b></div></div><div><h4>3자루씩 묶기</h4><figure><svg viewBox="0 0 204 25" style="width:72mm;height:auto" role="img" aria-label="4묶음에 3개씩"><rect x="2" y="2" width="44" height="20" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="#BF860F"/><circle cx="24" cy="12" r="4" fill="#BF860F"/><circle cx="36" cy="12" r="4" fill="#BF860F"/><rect x="54" y="2" width="44" height="20" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="1.8"/><circle cx="64" cy="12" r="4" fill="#BF860F"/><circle cx="76" cy="12" r="4" fill="#BF860F"/><circle cx="88" cy="12" r="4" fill="#BF860F"/><rect x="106" y="2" width="44" height="20" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="1.8"/><circle cx="116" cy="12" r="4" fill="#BF860F"/><circle cx="128" cy="12" r="4" fill="#BF860F"/><circle cx="140" cy="12" r="4" fill="#BF860F"/><rect x="158" y="2" width="44" height="20" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="1.8"/><circle cx="168" cy="12" r="4" fill="#BF860F"/><circle cx="180" cy="12" r="4" fill="#BF860F"/><circle cx="192" cy="12" r="4" fill="#BF860F"/></svg></figure><div class=eq>12 ÷ 3 = 4</div><div class="t"><b>4묶음</b></div></div></div><div class="rule c"><div class="big">식이 같아도 4가 세는 것이 달라요. 답에 단위를 붙여요.</div></div><div class="free"><div class="fl">자유롭게 연습하기</div><div class="lines"></div></div><div class="foot"><span>교과의 말 · 수학 · 같은 나눗셈식의 4 · 영상과 같은 내용</span><span class="brand">MAK · 모든 아이들과 함께</span><span>배운 것</span></div></div><div class="page"><div class="phead"><span class="n">1</span><h2>직접 해보기 ①</h2><small>같이 하다가 혼자 해요</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="note"><b>교사 발화</b> — 영상 첫 문제. "3은 무엇을 세요? <b>사람 수예요.</b> 한 자루씩 돌아가며 나눠 봐요." 같이 그리고, 답은 아이가 쓴다.</div><div class="q">연필 12자루를 3명에게 똑같이 나누면 한 명은 몇 자루를 받을까요?</div><div class="pics"><figure><svg viewBox="0 0 174 52" style="width:132mm;height:auto" role="img" aria-label="연필 12자루"><rect x="6" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="6" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M6 42 L9.5 49 L13 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="20" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="20" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M20 42 L23.5 49 L27 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="34" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="34" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M34 42 L37.5 49 L41 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="48" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="48" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M48 42 L51.5 49 L55 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="62" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="62" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M62 42 L65.5 49 L69 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="76" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="76" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M76 42 L79.5 49 L83 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="90" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="90" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M90 42 L93.5 49 L97 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="104" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="104" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M104 42 L107.5 49 L111 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="118" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="118" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M118 42 L121.5 49 L125 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="132" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="132" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M132 42 L135.5 49 L139 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="146" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="146" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M146 42 L149.5 49 L153 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="160" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="160" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M160 42 L163.5 49 L167 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/></svg></figure></div><div class="k"><div class="lab">무엇을 구하나요?</div><div class="wl"></div><div class="wl"></div></div><div class="k"><div class="lab">그림으로 나타내 보세요</div><div class="draw" style="height:58mm"></div></div><div class="k"><div class="lab">답을 단위와 함께 써 보세요</div><div class="ans">답 <u></u></div></div><div class="free"><div class="fl">자유롭게 연습하기</div><div class="lines"></div></div><div class="foot"><span>교과의 말 · 수학 · 같은 나눗셈식의 4</span><span class="brand">MAK · 모든 아이들과 함께</span><span>해보기 1/3</span></div></div><div class="page"><div class="phead"><span class="n">2</span><h2>직접 해보기 ②</h2><small>같이 하다가 혼자 해요</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="note"><b>교사 발화</b> — 영상 둘째 문제. "이번 3은 무엇을 세요? <b>한 묶음 안의 연필 수예요.</b>" 3자루씩 동그라미로 묶는 것을 보여 주고 아이가 이어 묶는다.</div><div class="q">연필 12자루를 3자루씩 묶으면 몇 묶음이 될까요?</div><div class="pics"><figure><svg viewBox="0 0 174 52" style="width:132mm;height:auto" role="img" aria-label="연필 12자루"><rect x="6" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="6" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M6 42 L9.5 49 L13 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="20" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="20" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M20 42 L23.5 49 L27 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="34" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="34" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M34 42 L37.5 49 L41 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="48" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="48" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M48 42 L51.5 49 L55 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="62" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="62" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M62 42 L65.5 49 L69 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="76" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="76" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M76 42 L79.5 49 L83 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="90" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="90" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M90 42 L93.5 49 L97 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="104" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="104" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M104 42 L107.5 49 L111 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="118" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="118" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M118 42 L121.5 49 L125 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="132" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="132" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M132 42 L135.5 49 L139 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="146" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="146" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M146 42 L149.5 49 L153 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/><rect x="160" y="10" width="7" height="32" rx="1.5" fill="#E9C46A" stroke="#16323D" stroke-width="1"/><rect x="160" y="4" width="7" height="6" rx="1.5" fill="#E8A0A8" stroke="#16323D" stroke-width="1"/><path d="M160 42 L163.5 49 L167 42" fill="#F3E3C3" stroke="#16323D" stroke-width="1"/></svg></figure></div><div class="k"><div class="lab">무엇을 구하나요?</div><div class="wl"></div><div class="wl"></div></div><div class="k"><div class="lab">그림으로 나타내 보세요</div><div class="draw" style="height:58mm"></div></div><div class="k"><div class="lab">답을 단위와 함께 써 보세요</div><div class="ans">답 <u></u></div></div><div class="free"><div class="fl">자유롭게 연습하기</div><div class="lines"></div></div><div class="foot"><span>교과의 말 · 수학 · 같은 나눗셈식의 4</span><span class="brand">MAK · 모든 아이들과 함께</span><span>해보기 2/3</span></div></div><div class="page"><div class="phead"><span class="n">3</span><h2>직접 해보기 ③</h2><small>혼자 해요 · 막히면 힌트를 하나씩</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="hints"><b class="l">막히면</b><span><i>1</i>5는 무엇을 세나요?</span><span><i>2</i>5장씩 동그라미로 묶어요</span><span><i>3</i>묶음을 세고 단위를 붙여요</span></div><div class="q">스티커 15장을 한 봉투에 5장씩 넣어요. 봉투가 몇 개 필요할까요?</div><div class="k"><div class="lab">무엇을 구하나요?</div><div class="wl"></div><div class="wl"></div></div><div class="k"><div class="lab">그림으로 나타내 보세요</div><div class="draw" style="height:62mm"></div></div><div class="k"><div class="lab">답을 단위와 함께 써 보세요</div><div class="ans">답 <u></u></div></div><div class="free"><div class="fl">자유롭게 연습하기</div><div class="lines"></div></div><div class="foot"><span>교과의 말 · 수학 · 같은 나눗셈식의 4</span><span class="brand">MAK · 모든 아이들과 함께</span><span>해보기 3/3</span></div></div><div class="page"><div class="phead m"><span class="n">측정 1</span><h2>혼자 해 보세요</h2><small>보기 · 힌트 없음 · 문제를 읽어 주어도 돼요(기록에 적기)</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="q">카드 20장을 4명에게 똑같이 나누면 한 명은 몇 장을 받을까요?</div><div class="k"><div class="lab">무엇을 구하나요?</div><div class="wl"></div><div class="wl"></div></div><div class="k"><div class="lab">그림으로 나타내 보세요</div><div class="draw" style="height:66mm"></div></div><div class="k"><div class="lab">답을 단위와 함께 써 보세요</div><div class="ans">답 <u></u></div></div><div class="rec"><div class="row"><b>첫 반응</b> ○ 바로 &nbsp; △ 도움 받아 &nbsp; ✕ 못함 &nbsp;&nbsp; <b>고친 때</b> □ 스스로 &nbsp; □ 단서 뒤</div><div class="row"><b>쓴 지원</b> □ 가리키기 □ 수 카드 □ 구체물 □ AAC □ 읽어 줌</div><div class="row"><b>틀린 까닭</b> □ 4를 사람 수 · 묶음 수와 바꿔 읽음 &nbsp; □ 똑같이 나누지 않음 &nbsp; □ 답에 단위가 없음 · 틀림 &nbsp; □ 셈은 맞지만 5가 무엇인지 말하지 못함</div><small>교사가 적는다. 결론은 여러 번 본 뒤 정한다.</small></div><div class="foot"><span><b>측정용</b> — 영상을 본 다음 날 한 번 더.</span><span class="brand">MAK · 모든 아이들과 함께</span><span>측정 1/2</span></div></div><div class="page"><div class="phead m"><span class="n">측정 2</span><h2>혼자 해 보세요</h2><small>보기 · 힌트 없음 · 문제를 읽어 주어도 돼요(기록에 적기)</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="q">카드 20장을 한 봉투에 4장씩 넣으면 봉투가 몇 개 필요할까요?</div><div class="k"><div class="lab">무엇을 구하나요?</div><div class="wl"></div><div class="wl"></div></div><div class="k"><div class="lab">그림으로 나타내 보세요</div><div class="draw" style="height:66mm"></div></div><div class="k"><div class="lab">답을 단위와 함께 써 보세요</div><div class="ans">답 <u></u></div></div><div class="rec"><div class="row"><b>첫 반응</b> ○ 바로 &nbsp; △ 도움 받아 &nbsp; ✕ 못함 &nbsp;&nbsp; <b>고친 때</b> □ 스스로 &nbsp; □ 단서 뒤</div><div class="row"><b>쓴 지원</b> □ 가리키기 □ 수 카드 □ 구체물 □ AAC □ 읽어 줌</div><div class="row"><b>틀린 까닭</b> □ 4를 사람 수 · 묶음 수와 바꿔 읽음 &nbsp; □ 똑같이 나누지 않음 &nbsp; □ 답에 단위가 없음 · 틀림 &nbsp; □ 셈은 맞지만 5가 무엇인지 말하지 못함</div><small>교사가 적는다. 결론은 여러 번 본 뒤 정한다.</small></div><div class="foot"><span><b>측정용</b> — 영상을 본 다음 날 한 번 더.</span><span class="brand">MAK · 모든 아이들과 함께</span><span>측정 2/2</span></div></div>
+<!--gc--><script>window.goatcounter={path:function(p){try{return decodeURIComponent(p)}catch(e){return p}}}</script><script data-goatcounter="https://mak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
