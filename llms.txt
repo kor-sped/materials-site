@@ -630,7 +630,7 @@
 - [곱셈과 나눗셈 17 — 곱셈과 나눗셈의 관계 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-muldiv-17-v1.html): 곱셈 하나, 나눗셈 둘 · 큰 수가 앞에 와요 · 수 셋이 한 가족. 약 4분, 자막이 있어요.
 - [곱셈과 나눗셈 18 — 구구로 몫 구하기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-muldiv-18-v1.html): 나누는 수의 단 · 그 단에서 찾아요 · 곱해서 확인해요. 약 4분, 자막이 있어요.
 - [곱셈과 나눗셈 19 — 1·0 나눗셈과 문장제 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-muldiv-19-v1.html): 1로 나누면 그대로 · 0을 나누면 0 · 같은 수끼리 1. 약 4분, 자막이 있어요.
-- [곱셈과 나눗셈 20 — 몇십 × 몇 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-muldiv-20-v1.html): 0을 떼고 곱해요 · 곱한 뒤 0을 붙여요 · 십 모형으로 봐요. 약 4분, 자막이 있어요.
+- [곱셈과 나눗셈 20 — 몇십 × 몇 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-muldiv-20-v2.html): 0을 떼고 곱해요 · 곱한 뒤 0을 붙여요 · 십 모형으로 봐요. 약 4분, 자막이 있어요.
 - [곱셈과 나눗셈 21 — 몇십몇 × 몇 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-muldiv-21-v3.html): 일의 자리부터 곱해요 · 십의 자리도 곱해요 · 자리를 맞춰 써요. 약 4분, 자막이 있어요.
 - [곱셈과 나눗셈 22 — 올림 있는 곱셈 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-muldiv-22-v3.html): 일의 자리 곱해요 · 10이 넘으면 올려요 · 곱한 뒤 올린 수 더해요. 약 4분, 자막이 있어요.
 - [곱셈과 나눗셈 23 — 세 자리 × 한 자리 영상 (5분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-muldiv-23-v2.html): 일 → 십 → 백 차례로 · 올린 수를 더해요 · 0 자리도 써요. 약 5분, 자막이 있어요.
