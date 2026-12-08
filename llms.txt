@@ -125,6 +125,11 @@
 - [1~2학년군 2학년 1단원 「소리의 뜻을 찾아보아요」 — 주제 영상 ⑤ 탈것 · 동물 · 자연의 소리 (4분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-1-t5-v2.html): 소리를 듣고 탈것, 동물, 자연 바구니에 나눠요. 칙칙폭폭, 야옹, 철썩철썩. 자막이 있어요.
 - [1~2학년군 2학년 2단원 「선과 모양을 표현해요」 — 영상 (8분 57초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-2-v1.html): 선은 초록 점에서 시작해서 빨간 점에서 멈춰요. 가로선, 세로선, 기울어진 선, 동그라미 세모 네모. 자막이 있어요.
 - [1~2학년군 2학년 2단원 「선과 모양을 표현해요」 — 쉬운 영상 (1분 11초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-2-easy-v1.html): 초록 점에서 시작해서 빨간 점에서 멈춰요. 짧고 천천히.
+- [1~2학년군 2학년 2단원 「선과 모양을 표현해요」 — 주제 영상 ① 여러 가지 도구로 그려요 (4분 33초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-2-t1-v1.html): 크레파스, 색연필, 사인펜, 붓. 도구마다 선이 달라요.
+- [1~2학년군 2학년 2단원 「선과 모양을 표현해요」 — 주제 영상 ② 시작점, 끝점, 방향 (4분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-2-t2-v1.html): 초록 점에서 시작해요. 빨간 점에서 멈춰요.
+- [1~2학년군 2학년 2단원 「선과 모양을 표현해요」 — 주제 영상 ③ 가로선, 세로선, 기울어진 선 (4분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-2-t3-v1.html): 누워 있는 선, 서 있는 선, 비스듬한 선.
+- [1~2학년군 2학년 2단원 「선과 모양을 표현해요」 — 주제 영상 ④ 여러 가지 모양 (4분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-2-t4-v1.html): 동그라미, 세모, 네모. 선을 이으면 모양이 돼요.
+- [1~2학년군 2학년 2단원 「선과 모양을 표현해요」 — 주제 영상 ⑤ 생활과 그림책에서 찾기 (4분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-2-t5-v1.html): 창문, 시계, 공. 둘레에 선과 모양이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-v1.html): 자음자와 모음자를 붙여 글자를 만들어요. 3분 영상, 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-easy-v1.html): ㄱ ㄴ ㅁ과 ㅏ ㅗ로만 글자를 만들어요. 짧고 천천히.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
