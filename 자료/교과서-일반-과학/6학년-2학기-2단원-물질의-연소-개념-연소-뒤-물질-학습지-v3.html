@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="양식" content="MAK 학습지 새 양식 2026-09-16">
+<title>초는 어디로 갔을까? 학습지 v3 — 과학 6-2 2단원 개념</title>
+<style>
+  :root{--ink:#16323D;--ink2:#4A6272;--ink3:#8799A5;--rule:#C6D5DD;--rule2:#E3ECF0;--blue:#1F5D8C;--blue-tint:#E4EFF6;--amber:#BF860F;--amber-tint:#FAF0D9;--tint:#EFF4F7;--red:#B5432F;--red-tint:#FBEAE6;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:#DFE8ED;color:var(--ink);font-family:'Gothic A1','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:13pt;line-height:1.6;-webkit-font-smoothing:antialiased;padding:0 10px 60px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .bar{position:sticky;top:0;z-index:50;background:rgba(223,232,237,.95);border-bottom:1px solid var(--rule);display:flex;gap:6px;align-items:center;justify-content:center;padding:8px 10px;margin:0 -10px 20px;flex-wrap:wrap;}
+  .bar button{font-family:inherit;font-size:10pt;font-weight:500;color:var(--ink);background:#fff;border:1px solid var(--rule);border-radius:2px;padding:5px 13px;cursor:pointer;}
+  .bar button:hover{background:var(--ink);color:#fff;}
+  .bar .tag{font-size:8.5pt;letter-spacing:.14em;font-weight:800;color:var(--ink3);}
+  .page{position:relative;background:#fff;width:210mm;max-width:100%;margin:0 auto 18px;padding:11mm 13mm 9mm;border:1px solid var(--rule);box-shadow:0 2px 12px rgba(22,50,61,.10);min-height:297mm;display:flex;flex-direction:column;}
+  .head{border-bottom:2px solid var(--ink);padding-bottom:5px;margin-bottom:8px;}
+  .head .eyebrow{font-size:9pt;letter-spacing:.16em;font-weight:800;color:var(--blue);}
+  .head h1{font-family:'Gowun Batang',serif;font-weight:700;font-size:19pt;line-height:1.22;letter-spacing:-.02em;margin:4px 0 4px;}
+  .head .lede{font-size:12pt;color:var(--ink2);}   /* 교사 글 12pt (자료-만들기-규칙 3-0장 2, 2026-12-09) */
+  .phead{display:flex;align-items:baseline;gap:8px;border-bottom:1.5px solid var(--ink);padding-bottom:3px;margin:4px 0 6px;}
+  .phead .n{font-family:'IBM Plex Mono',monospace;font-size:8.5pt;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--blue);padding:2px 8px;flex:none;}
+  .phead.m .n{background:var(--red);}
+  .phead h2{font-family:'Gowun Batang',serif;font-weight:700;font-size:13pt;letter-spacing:-.01em;}
+  .phead small{font-size:8.5pt;color:var(--ink3);font-weight:500;}
+  .rule{background:var(--tint);border-left:4px solid var(--blue);padding:6px 12px;margin:4px 0 8px;}
+  .rule.c{text-align:center;}
+  .rule .big{font-family:'Gowun Batang',serif;font-size:16pt;font-weight:700;line-height:1.4;}
+  .rule .big .one{font-size:22pt;color:var(--blue);vertical-align:-3px;}
+  .rule .ex{font-size:12pt;margin-top:3px;color:var(--ink2);line-height:1.6;}
+  .rule b{color:var(--blue);}
+  .say{color:var(--blue);font-weight:800;}
+  .note{background:var(--amber-tint);border-left:4px solid var(--amber);padding:5px 10px;margin:4px 0 6px;font-size:12pt;line-height:1.5;}
+  .note b:first-child{color:var(--amber);}
+  .warn{background:var(--red-tint);border-left:4px solid var(--red);padding:5px 10px;margin:4px 0 6px;font-size:12pt;font-weight:700;color:#7a2d20;}
+  .steps{list-style:none;counter-reset:s;margin:4px 0 8px;}
+  .steps li{counter-increment:s;position:relative;padding-left:34px;margin:0 0 6px;font-size:12pt;line-height:1.55;}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:3px;width:24px;height:24px;border:2px solid var(--blue);color:var(--blue);border-radius:50%;font-size:10pt;font-weight:800;display:flex;align-items:center;justify-content:center;}
+  .meta{font-size:14pt;font-weight:700;color:var(--ink);margin:2px 0 8px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 28px;}
+  .meta .line{display:inline-block;border-bottom:2px solid var(--ink);min-width:80px;height:26px;vertical-align:bottom;}
+  .meta .line.name{min-width:150px;}
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:10px 0 4px;}
+  .card{border:1.5px solid var(--rule);padding:10px 8px 12px;text-align:center;}
+  .card .num{font-family:'Gowun Batang',serif;font-size:44pt;font-weight:700;line-height:1;letter-spacing:.02em;}
+  .card .num .one{color:var(--blue);font-size:54pt;}
+  .card .read{font-size:20pt;font-weight:800;margin-top:6px;}
+  .card .read b{background:var(--amber-tint);padding:0 6px;}
+  .items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 10px;}
+  .items.c1{grid-template-columns:minmax(0,1fr);}
+  .items.c2{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;}
+  .items.c3{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px;}
+  .items.c5{grid-template-columns:repeat(5,minmax(0,1fr));gap:0 8px;}
+  .item{border-bottom:1.5px solid var(--rule);padding:8px 4px 8px;}
+  .item .no{font-family:'IBM Plex Mono',monospace;font-size:10pt;color:var(--ink3);display:block;}
+  .item .num{font-family:'Gowun Batang',serif;font-size:44pt;font-weight:700;line-height:1.05;display:block;letter-spacing:.02em;}
+  .item .num.s{font-size:24pt;white-space:nowrap;letter-spacing:0;}
+  .item .num .one{color:var(--blue);}
+  .item .sk{display:none;font-size:20pt;letter-spacing:.18em;color:var(--ink2);margin-top:2px;white-space:nowrap;}
+  .item .sk.x{letter-spacing:.3em;}
+  .item .hint{display:block;font-size:10pt;color:var(--ink3);}
+  .item .sub2{display:block;font-size:12pt;color:var(--ink2);}
+  .item .work{display:grid;grid-template-columns:.55fr 1fr 1fr 1fr;grid-template-rows:repeat(3,12mm);margin-top:5px;border:1.5px solid var(--rule);}
+  .item .work i{display:block;border-right:1px solid var(--rule2);border-bottom:1px solid var(--rule2);}
+  .item .work i:nth-child(4n){border-right:0;}
+  .item .work i:nth-child(n+9){border-bottom:0;border-top:1.5px solid var(--ink2);margin-top:-1px;}
+  .item .work i:nth-child(4n+1){background:var(--bg);}
+  .item .num.s.w{letter-spacing:.03em;font-size:20pt;}
+  .items.c3 .num.s.w{font-size:24pt;}
+  .item .ans{display:block;font-size:11pt;white-space:normal;margin-top:6px;color:var(--ink2);}
+  .item .ans u{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:38px;height:16px;text-decoration:none;}
+  .item .mul{display:block;font-size:10.5pt;margin-top:4px;color:var(--ink2);}
+  .item .mul span{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:30px;text-align:center;margin:0 2px;}
+  .item.dv{padding:12px 4px 16px;}
+  .item.dv .mul{font-size:13pt;margin-top:12px;line-height:1.6;display:flex;align-items:flex-end;gap:5px;white-space:nowrap;}
+  .item.dv .mul span{flex:1 1 0;min-width:0;height:26px;margin:0;}
+  .item.dv.nm{padding:24px 4px 28px;}
+  .item.dv .ans .chk{display:flex;align-items:flex-end;gap:4px;margin-top:10px;font-size:12.5pt;white-space:nowrap;}
+  .item.dv .ans .chk u{flex:1 1 0;min-width:0;height:24px;margin:0;}
+  .item.dv .ans{font-size:14pt;margin-top:10px;line-height:2.1;}
+  .item.dv .ans u{min-width:80px;height:26px;vertical-align:bottom;margin:0 6px 0 2px;}
+  .item .sent{font-size:20pt;font-weight:700;line-height:1.4;display:block;}
+  .item .sent u{text-decoration-color:var(--blue);text-decoration-thickness:2.5px;text-underline-offset:4px;}
+  .tbl{width:100%;border-collapse:collapse;margin:6px 0 10px;font-size:11.5pt;}
+  .tbl th,.tbl td{border:1.5px solid var(--rule);padding:6px 8px;text-align:center;vertical-align:middle;}
+  .tbl th{background:var(--tint);font-size:10pt;font-weight:800;color:var(--ink2);letter-spacing:.04em;}
+  .tbl td.l{text-align:left;}
+  .tbl td.w{font-family:'Gowun Batang',serif;font-size:26pt;font-weight:700;}
+  .tbl td.j{font-family:'Gowun Batang',serif;font-size:20pt;font-weight:700;color:var(--blue);}
+  .tbl td.omk,.tbl td.sk{font-size:15pt;letter-spacing:.25em;color:var(--ink2);white-space:nowrap;}
+  .tbl td.faint{color:#DCE5EA;font-size:9pt;}
+  .tbl td.cell{height:34px;}
+  .tbl td.flash{font-family:'Gowun Batang',serif;font-size:18pt;font-weight:700;}
+  .bigcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:10px;}
+  .bigcard{border:2.5px dashed var(--ink3);border-radius:6px;height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .bigcard .l{font-family:'Gowun Batang',serif;font-size:140px;font-weight:700;line-height:1;}
+  .bigcard .hint{font-size:11pt;margin-top:8px;color:var(--ink2);}
+  .cut{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+  .cut div{border:2.5px dashed var(--ink3);border-radius:6px;padding:16px 6px;text-align:center;}
+  .cut .g{font-family:'Gowun Batang',serif;font-size:84pt;line-height:1.05;font-weight:700;}
+  .cut .h{font-size:11pt;border-top:1px solid var(--rule);margin-top:8px;padding-top:4px;color:var(--ink2);}
+  .clocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 14px;}
+  .clock{border:1.5px solid var(--rule);padding:8px;text-align:center;}
+  .clock svg{width:100%;max-width:150px;height:auto;}
+  .clock .ans{font-size:15pt;margin-top:4px;}
+  .clock .blank{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:56px;height:22px;}
+  .nc{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;}
+  .nc>div{border:1.5px solid var(--rule);padding:6px 14px;display:flex;align-items:center;gap:16px;}
+  .nc .d{font-family:'Gowun Batang',serif;font-size:40pt;font-weight:700;min-width:64px;text-align:center;color:var(--blue);}
+  .nc .k{font-size:24pt;font-weight:800;min-width:110px;}
+  .nc .dots{font-size:16pt;letter-spacing:3px;min-width:150px;color:var(--ink2);}
+  .nc .t{font-size:13pt;color:var(--ink2);} .nc .t b{color:var(--ink);}
+  .check{border:2px solid var(--ink);padding:6px 12px;margin:8px 0;}
+  .check .it{font-size:13pt;font-weight:800;margin:5px 0;}
+  .check .it small{font-size:10.5pt;font-weight:400;color:var(--ink2);display:block;}
+  .sc{border:1.5px solid var(--rule);background:var(--tint);padding:6px 12px;margin-top:8px;font-size:10.5pt;}
+  /* 자유롭게 연습하기 — 장의 남는 여백을 채우는 흐릿한 가로줄(2026-09-17 사용자). 여백이 28mm보다 작으면 저절로 숨는다 */
+  .free{flex:1 1 0;min-height:0;position:relative;margin-top:6mm;container-type:size;}
+  .free .fl{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--amber-tint);border-left:4px solid var(--amber);padding:0 10px;font-size:10pt;font-weight:800;color:var(--amber);display:flex;align-items:center;}   /* 메모 상자와 같은 노란 띠 */
+  .free .lines{position:absolute;left:0;right:0;top:9mm;bottom:2mm;background:repeating-linear-gradient(to bottom,transparent 0 16mm,#D3DDE3 16mm 16.5mm);-webkit-print-color-adjust:exact;print-color-adjust:exact;}   /* 띠 아래 한 줄 띄고 시작, 줄 간격 16.5mm(아이들 큰 글씨) */
+  @container (max-height:32mm){.free .fl,.free .lines{display:none;}}
+  .foot{margin-top:auto;padding-top:6mm;border-top:1px solid var(--rule);padding-top:5px;font-size:9pt;color:var(--ink3);display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;}
+  .foot .brand{letter-spacing:.06em;}
+  .foot b{color:var(--ink2);}
+  /* 가로 넘침 금지 (3-0장 9): 장 안의 것이 종이 폭을 넘지 않게 */
+  .page>*{max-width:100%;} .page img,.page svg{max-width:100%;}
+  @media print{body{background:#fff;padding:0}.bar{display:none}.page{border:none;box-shadow:none;margin:0;width:auto;min-height:276mm;padding:0;break-after:page;height:auto}   /* min-height: 종이를 채워야 '자유롭게 연습하기'가 남는 여백만큼 늘어난다 */.page:last-child{break-after:auto}
+    .item{padding:5px 4px}.item .num{font-size:40pt}.item .num.s{font-size:22pt}.item .num.s.w{font-size:19pt}.items.c3 .num.s.w{font-size:22pt}.card .num{font-size:40pt}.card .num .one{font-size:48pt}.card .read{font-size:18pt}.rule .big{font-size:16pt}.rule .big .one{font-size:24pt}.head h1{font-size:23pt}.bigcard{height:250px}.bigcard .l{font-size:120px}.cut .g{font-size:72pt}
+    @page{size:A4;margin:9mm 11mm}}
+
+  .q{font-size:16pt;font-weight:800;line-height:1.45;margin:3mm 0 2mm;word-break:keep-all;flex:none;}
+  .ex1{display:flex;align-items:center;gap:4mm;flex-wrap:wrap;background:var(--blue-tint);border:1.5px solid #A9C6DE;border-radius:6px;padding:2mm 4mm;margin:1mm 0 2mm;flex:none;}
+  .ex1 .lb{font-size:12pt;font-weight:800;color:var(--blue);flex:none;}
+  .ex1 .f{font-size:16pt;font-weight:800;}
+  .ex1 .im{width:22mm;height:16mm;}
+  .im{background-size:contain;background-repeat:no-repeat;background-position:center;background-color:#fff;border:2px solid var(--ink);border-radius:3mm;}
+  .im.need{background:#fff;border:2.5px dashed var(--ink3);display:flex;align-items:center;justify-content:center;font-size:12pt;color:var(--ink3);font-weight:700;}
+  .cr{font-size:9pt;color:var(--ink2);margin:1mm 0 0;flex:none;}
+  /* 문제 격자 — 가로 넘침 금지(minmax(0,1fr)), 남는 높이를 줄 수만큼 나눠 갖는다 */
+  .qg{display:grid;gap:3.5mm;margin:1mm 0 2mm;}
+  .page>.qg{flex:1 1 auto;grid-auto-rows:1fr;}
+  .qg.c1{grid-template-columns:minmax(0,1fr);} .qg.c2{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .qg.c3{grid-template-columns:repeat(3,minmax(0,1fr));} .qg.c4{grid-template-columns:repeat(4,minmax(0,1fr));}
+  .qg.c5{grid-template-columns:repeat(5,minmax(0,1fr));} .qg.c6{grid-template-columns:repeat(6,minmax(0,1fr));}
+  .qc{position:relative;border:1.5px solid var(--rule);border-radius:6px;padding:3mm 3mm 3mm 9mm;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.5mm;min-width:0;}
+  .qc.l{align-items:stretch;}
+  .qc.row{flex-direction:row;justify-content:flex-start;}
+  .qc .no{position:absolute;left:2mm;top:2mm;min-width:6mm;height:6mm;border-radius:3px;background:var(--ink);color:#fff;font-size:10pt;font-weight:800;display:flex;align-items:center;justify-content:center;}
+  .qc .im{width:100%;max-width:48mm;min-width:35mm;height:34mm;flex:none;}
+  .qc.row .im{width:40mm;max-width:40mm;}
+  .w{font-size:22pt;font-weight:800;text-align:center;line-height:1.3;word-break:keep-all;}
+  .s{font-size:20pt;font-weight:700;line-height:1.45;word-break:keep-all;}
+  .s u{text-decoration-color:var(--blue);text-decoration-thickness:2.5px;text-underline-offset:4px;}
+  .pick{display:flex;flex-wrap:wrap;justify-content:center;gap:2mm 3mm;}
+  .pick span{display:inline-block;border:2.5px solid var(--ink2);border-radius:999px;padding:.4mm 3mm;font-size:16pt;font-weight:800;}
+  .ring{display:inline-block;width:13mm;height:13mm;border:2.5px solid var(--ink);border-radius:50%;flex:none;}
+  .wb{display:inline-block;width:14mm;height:14mm;border:2px solid var(--ink2);border-radius:2mm;vertical-align:middle;}
+  .bl{display:inline-block;border-bottom:2px solid var(--ink);min-width:36mm;height:12mm;vertical-align:bottom;}
+  .wl{width:100%;flex:none;height:14mm;border-bottom:1.8px solid var(--ink2);}
+  .wls{display:flex;flex-direction:column;width:100%;}
+  .fill{flex:1 1 auto;width:100%;min-height:20mm;border:2px dashed var(--ink3);border-radius:3mm;}
+  .grow{flex:1 1 0;min-height:40mm;position:relative;margin:1mm 0 2mm;}
+  .grow>svg,.grow>.fillim{position:absolute;inset:0;width:100%;height:100%;}
+  .fillim{background-size:contain;background-repeat:no-repeat;background-position:center;}
+  .gap3{flex:none;height:18mm;}
+  .tt{width:100%;border-collapse:collapse;margin:3mm 0;font-size:13pt;line-height:1.55;}
+  .tt th,.tt td{border:1.5px solid var(--rule);padding:4px 8px;text-align:left;vertical-align:top;}
+  .tt th{background:var(--tint);width:34mm;font-weight:800;color:var(--ink2);}
+  .lrn{border:2px solid var(--blue);border-radius:8px;padding:4mm 5mm;margin:2mm 0 3mm;}
+  .lrn h3{font-size:20pt;font-weight:900;margin:0 0 2mm;text-align:center;}
+  .lk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4mm;margin:3mm 0;}
+  .lk>div{border:1.5px solid var(--rule);border-radius:6px;padding:3mm;text-align:center;}
+  .lk h4{font-size:15pt;color:var(--blue);margin-bottom:1mm;} .lk .t{font-size:14pt;font-weight:600;line-height:1.5;}
+  .lk .im{width:100%;height:40mm;margin:1mm 0;}
+  .rec{flex:none;border:2px solid var(--ink);padding:5px 12px;margin:3mm 0 0;font-size:12pt;}
+  .rec b{font-size:13pt;} .rec small{display:block;color:var(--ink2);}
+  .obs{width:100%;border-collapse:collapse;font-size:12pt;margin:2mm 0;}
+  .obs th,.obs td{border:1.5px solid var(--ink);padding:1.6mm 2mm;vertical-align:middle;}
+  .obs th{background:#E4EFF6;}
+  .obs td.c{text-align:center;letter-spacing:.15em;color:var(--ink2);white-space:nowrap;}
+  .obs td.m{width:28mm;}
+
+  .s3{font-size:16pt;font-weight:700;line-height:1.4;word-break:keep-all;flex:1;}
+  .s3.c{text-align:center;flex:none;}
+  .pick span.ok{border-color:#3E8E5A;border-width:3px;background:#EEF5EF;}
+  .pick.nf{flex:none;flex-wrap:nowrap;}
+  .pick span{white-space:nowrap;}
+  .rw{display:flex;align-items:center;gap:3mm;width:100%;}
+  .lrn .big{display:flex;justify-content:center;margin:2mm 0;}
+  .lk svg{display:block;margin:0 auto;}
+  .note2{border:2px solid #3E8E5A;border-radius:6px;padding:2mm 4mm;font-size:14pt;font-weight:700;line-height:1.5;margin:2mm 0;word-break:keep-all;}
+  .bank{display:flex;flex-wrap:wrap;gap:2mm 3mm;justify-content:center;font-size:16pt;font-weight:800;}
+  .bank span{border:2px dashed var(--ink3);border-radius:3mm;padding:.5mm 3mm;}
+  table.bt{width:100%;border-collapse:collapse;}
+  table.bt th,table.bt td{border:2px solid var(--rule);padding:1mm 2mm;text-align:center;font-size:15pt;}
+  table.bt th{background:var(--tint);font-weight:800;}
+  table.bt td{height:15mm;font-size:16pt;font-weight:700;color:var(--ink2);}
+
+</style>
+<!--seo-->
+<meta name="description" content="초는 타면 사라지지 않고 물과 이산화 탄소가 되어 날아가요. 종이 색과 석회수로 알 수 있어요. 자막이 있어요. 초가 타서 줄어든 것은 사라진 게 아니라 물과 이산화 탄소가 되어 공기 속으로 나간 것: 녹는 것과 타는 것(촛농 · 얼음 · 타는 종이) → 물이 생겨요(차가운 유리 ·…">
+<link rel="canonical" href="https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%84%9C-%EC%9D%BC%EB%B0%98-%EA%B3%BC%ED%95%99/6%ED%95%99%EB%85%84-2%ED%95%99%EA%B8%B0-2%EB%8B%A8%EC%9B%90-%EB%AC%BC%EC%A7%88%EC%9D%98-%EC%97%B0%EC%86%8C-%EA%B0%9C%EB%85%90-%EC%97%B0%EC%86%8C-%EB%92%A4-%EB%AC%BC%EC%A7%88-%ED%95%99%EC%8A%B5%EC%A7%80-v3.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAK 나눔터">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="6학년 2학기 2단원 「물질의 연소」 — 개념 영상 · 초는 어디로 갔을까? 연소 뒤 물 · 이산화 탄소 (11분) — 학습지">
+<meta property="og:description" content="초는 타면 사라지지 않고 물과 이산화 탄소가 되어 날아가요. 종이 색과 석회수로 알 수 있어요. 자막이 있어요. 초가 타서 줄어든 것은 사라진 게 아니라 물과 이산화 탄소가 되어 공기 속으로 나간 것: 녹는 것과 타는 것(촛농 · 얼음 · 타는 종이) → 물이 생겨요(차가운 유리 ·…">
+<meta property="og:url" content="https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%84%9C-%EC%9D%BC%EB%B0%98-%EA%B3%BC%ED%95%99/6%ED%95%99%EB%85%84-2%ED%95%99%EA%B8%B0-2%EB%8B%A8%EC%9B%90-%EB%AC%BC%EC%A7%88%EC%9D%98-%EC%97%B0%EC%86%8C-%EA%B0%9C%EB%85%90-%EC%97%B0%EC%86%8C-%EB%92%A4-%EB%AC%BC%EC%A7%88-%ED%95%99%EC%8A%B5%EC%A7%80-v3.html">
+<meta property="og:image" content="https://kor-sped.github.io/materials-site/assets/logo-full.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "6학년 2학기 2단원 「물질의 연소」 — 개념 영상 · 초는 어디로 갔을까? 연소 뒤 물 · 이산화 탄소 (11분) — 학습지", "description": "초는 타면 사라지지 않고 물과 이산화 탄소가 되어 날아가요. 종이 색과 석회수로 알 수 있어요. 자막이 있어요. 초가 타서 줄어든 것은 사라진 게 아니라 물과 이산화 탄소가 되어 공기 속으로 나간 것: 녹는 것과 타는 것(촛농 · 얼음 · 타는 종이) → 물이 생겨요(차가운 유리 · 색이 바뀌는 종이 · 냄비 바닥 물방울) → 이산화 탄소가 생겨요(석회수 · 빨대로 숨 불기) → 성질이 달라지는 변화(전후 비교) → 헷갈리기 쉬운 것(사라진다? 나쁜 독?), 같이 해 봐요 9문제. 불 쓰는 장면은 선생님 시범으로만. 성취기준 [6과14-03].", "url": "https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%84%9C-%EC%9D%BC%EB%B0%98-%EA%B3%BC%ED%95%99/6%ED%95%99%EB%85%84-2%ED%95%99%EA%B8%B0-2%EB%8B%A8%EC%9B%90-%EB%AC%BC%EC%A7%88%EC%9D%98-%EC%97%B0%EC%86%8C-%EA%B0%9C%EB%85%90-%EC%97%B0%EC%86%8C-%EB%92%A4-%EB%AC%BC%EC%A7%88-%ED%95%99%EC%8A%B5%EC%A7%80-v3.html", "inLanguage": "ko", "isAccessibleForFree": true, "learningResourceType": "학습지", "educationalLevel": "6학년", "datePublished": "2026-09-28"}</script>
+<!--/seo-->
+</head>
+<body>
+<div class="bar"><span class="tag">초는 어디로 갔을까? (개념) v3</span><button onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)*1.1)+'px'">글자 크게</button><button onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)/1.1)+'px'">글자 작게</button><button onclick="window.print()">인쇄하기</button><span class="tag">A4 6장</span></div>
+<div class="page"><div class="head"><div class="eyebrow">과학 6-2 · 2. 「물질의 연소」 개념 · 초는 어디로 갔을까? · 교사용</div><h1>초는 어디로 갔을까? 학습지</h1><div class="lede">6장: 교사용 1 · 배운 것 한 장(아이용) · 직접 해보기 3장【지도용】 · 측정 1장 · 개념 영상 「초는 어디로 갔을까? 연소 뒤 물 · 이산화 탄소」와 짝</div></div><div class="rule"><div class="big">【방법】 <span class="say">"다시 처음 모습으로 돌아올까요?"</span></div><div class="ex" style="font-size:13pt">답을 바로 말하지 않고 힌트를 한 단계씩: ① 「다시 처음 모습으로 돌아오나 봐요」 → ② 「새 물질이 생겼나 봐요」 → ③ 「종이와 석회수 중 무엇이 바뀌었나 짚어요」 → ④ 영상의 그 장면을 다시 본다. 지시는 교사가 읽어 준다. 가리키기 · 말로 답하기도 받는다. <b>이산화 탄소를 「나쁜 독」으로만 알지 않게 숨 · 식물과 함께 말한다.</b> 장마다 맨 위 보기는 함께, 하루에 한두 장.</div></div><table class="tt"><tr><th>준비 · 조심</th><td>학습지에는 불 쓰는 활동이 없다. 유리컵 · 색이 바뀌는 종이 · 석회수 실험은 영상 속 선생님 시범으로만 본다. 석회수를 교실에서 다룰 때는 맛보지 않고 눈에 닿지 않게 한다. 앞 두 편 「불이 타는 세 가지 조건」 · 「불 끄기」를 먼저 보면 좋다. 색연필(파랑 · 분홍 · 회색).</td></tr><tr><th>① 녹은 것 · 탄 것</th><td>녹은 것 1 · 2 · 5 · 7 · 9 · 11 / 탄 것 3 · 4 · 6 · 8 · 10 · 12. 「다시 처음 모습으로 돌아오나?」로 가른다.</td></tr><tr><th>② 무엇이 생겼을까</th><td>1 뿌옇게 · 2 물 · 3 이산화 탄소 · 4 물과 이산화 탄소 · 5 보이지 않아요 · 6 뿌옇게 · 7 푸른색 · 8 물 · 9 꺼뜨려요 · 10 이산화 탄소. 3번 유리 안쪽의 뿌연 것은 물방울.</td></tr><tr><th>③ 타기 전 · 탄 뒤</th><td>1 표: 물 모습 흘러요 · 이산화 탄소 모습 눈에 보이지 않아요 · 불에: 초 잘 타요 · 물 타지 않아요 · 이산화 탄소 타지 않아요(같은 말 두 번 됨). 2~7: ○ 3 · 5 · 7 / ✕ 2 · 4 · 6. 힌트: 다시 처음 모습으로? → 새 물질이 생겼나? → 영상 5 · 6장면.</td></tr><tr><th>측정 1</th><td>1 녹은 것 · 2 탄 것 · 3 물 · 4 이산화 탄소 · 5 물과 이산화 탄소가 되어 날아가서 · 6 숨에도 있고, 너무 많아지면 문제예요 · 7 예: 처음에 없던 새 물질(물 · 이산화 탄소)이 생겨서(아이 말 그대로).</td></tr></table><div class="foot"><span>과학 6-2 · 2. 「물질의 연소」 개념 · 초는 어디로 갔을까?</span><span class="brand">MAK · 모든 아이들과 함께</span><span>교사용</span></div></div><div class="page"><div class="phead"><span class="n">배운 것</span><h2>초는 어디로 갔을까?</h2><small>오늘 배운 것 한 장</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="lrn"><h3>초가 타면 <span style="color:#1F5D8C">물</span>과 <span style="color:#56707E">이산화 탄소</span>가 생겨요</h3><div class="big"><svg class="sv" viewBox="0 0 620 190" style="width:160mm;height:49.0mm"><rect x="6" y="170" width="608" height="8" rx="3" fill="#C9D6DD"/><rect x="50.0" y="90" width="40" height="80" rx="5" fill="#FFF8E6" stroke="#C9B48A" stroke-width="3"/><line x1="70" y1="90" x2="70" y2="81" stroke="#16323D" stroke-width="3"/><path d="M 70 40.6 C 85.4 60.2 84.0 78.4 70 84 C 56.0 78.4 54.6 60.2 70 40.6 Z" fill="#F2C14E" stroke="#E08A1E" stroke-width="2.0999999999999996"/><path d="M 70 63.0 C 76.3 71.4 75.6 79.8 70 82.6 C 64.4 79.8 63.7 71.4 70 63.0 Z" fill="#FFF3C4"/><path d="M 120 110 L 200 110" stroke="#56707E" stroke-width="6"/><path d="M 196 98 L 212 110 L 196 122" stroke="#56707E" stroke-width="6" fill="none"/><text x="250.0" y="70.0" text-anchor="start" font-size="18" font-weight="800" fill="#BE6410" font-family="sans-serif">불꽃에서 타요</text><rect x="250" y="90" width="150" height="46" rx="10" fill="#fff" stroke="#1F5D8C" stroke-width="3"/><text x="325.0" y="121.0" text-anchor="middle" font-size="22" font-weight="800" fill="#1F5D8C" font-family="sans-serif">물</text><text x="420.0" y="121.0" text-anchor="middle" font-size="26" font-weight="800" fill="#16323D" font-family="sans-serif">+</text><rect x="440" y="90" width="170" height="46" rx="10" fill="#fff" stroke="#56707E" stroke-width="3"/><text x="525.0" y="121.0" text-anchor="middle" font-size="20" font-weight="800" fill="#56707E" font-family="sans-serif">이산화 탄소</text><text x="430.0" y="175.0" text-anchor="middle" font-size="17" font-weight="800" fill="#3E8E5A" font-family="sans-serif">→ 공기 속으로 날아가요</text></svg></div></div><div class="lk"><div><h4 style="color:#8B5A2B">녹는 것 · 타는 것</h4><svg class="sv" viewBox="0 0 160 160" style="width:20mm;height:20.0mm"><rect x="6" y="150" width="148" height="8" rx="3" fill="#C9D6DD"/><rect x="60.0" y="80" width="40" height="70" rx="5" fill="#FFF8E6" stroke="#C9B48A" stroke-width="3"/><line x1="80" y1="80" x2="80" y2="71" stroke="#16323D" stroke-width="3"/><path d="M 80 36.800000000000004 C 93.2 53.6 92.0 69.2 80 74 C 68.0 69.2 66.8 53.6 80 36.800000000000004 Z" fill="#F2C14E" stroke="#E08A1E" stroke-width="1.7999999999999998"/><path d="M 80 56.0 C 85.4 63.2 84.8 70.4 80 72.8 C 75.2 70.4 74.6 63.2 80 56.0 Z" fill="#FFF3C4"/><path d="M 62 84 q -4 20 -1 40 M 98 90 q 5 24 1 44" stroke="#E2CF9C" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="80" cy="147" rx="40" ry="7" fill="#EADBB0"/></svg><div class="t">촛농은 식으면 다시 초<br/>탄 초는 다시 초가 안 돼요</div></div><div><h4>물이 생겨요</h4><svg class="sv" viewBox="0 0 160 80" style="width:30mm;height:15.0mm"><rect x="10" y="10" width="34" height="60" rx="4" fill="#4D8FD6" stroke="#16323D" stroke-width="2"/><text x="80.0" y="50.0" text-anchor="middle" font-size="26" font-weight="800" fill="#56707E" font-family="sans-serif">→</text><rect x="116" y="10" width="34" height="60" rx="4" fill="#E58BA8" stroke="#16323D" stroke-width="2"/></svg><div class="t">푸른 종이가 <b style="color:#D0567A">붉게</b><br/>차가운 유리가 뿌예져요</div></div><div><h4 style="color:#56707E">이산화 탄소가 생겨요</h4><svg class="sv" viewBox="0 0 200 120" style="width:32mm;height:19.2mm"><path d="M 27 5 L 63 5 L 63 27 L 79 43 L 79 115 L 11 115 L 11 43 L 27 27 Z" fill="rgba(220,236,245,.7)" stroke="#6F9BB5" stroke-width="3"/><rect x="14" y="63" width="62" height="49" fill="#E9F4FA"/><text x="100.0" y="70.0" text-anchor="middle" font-size="26" font-weight="800" fill="#56707E" font-family="sans-serif">→</text><path d="M 137 5 L 173 5 L 173 27 L 189 43 L 189 115 L 121 115 L 121 43 L 137 27 Z" fill="rgba(220,236,245,.7)" stroke="#6F9BB5" stroke-width="3"/><rect x="124" y="63" width="62" height="49" fill="#CDD5D9"/></svg><div class="t">맑은 석회수가 <b>뿌옇게</b><br/>눈에 보이지 않아요</div></div></div><div class="note2">처음에 없던 <b>새 물질</b>이 생기는 변화 — 초는 사라지지 않고 물과 이산화 탄소가 되어 공기 속으로 날아가요. 이산화 탄소는 숨에도 있어요. 연료를 너무 많이 태우면 너무 많아져 지구가 더워질 수 있어요.</div><div class="cr">그림: 직접 그린 그림</div><div class="free"><div class="fl">자유롭게 연습하기</div><div class="lines"></div></div><div class="foot"><span>과학 6-2 · 2. 「물질의 연소」 개념 · 초는 어디로 갔을까?</span><span class="brand">MAK · 모든 아이들과 함께</span><span>배운 것</span></div></div><div class="page"><div class="phead"><span class="n">1</span><h2>직접 해보기 ① 녹은 것일까, 탄 것일까</h2><small>다시 처음 모습으로?</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="ex1"><span class="lb">보기</span><svg class="sv" viewBox="0 0 160 160" style="width:12mm;height:12.0mm"><rect x="6" y="150" width="148" height="8" rx="3" fill="#C9D6DD"/><rect x="60.0" y="80" width="40" height="70" rx="5" fill="#FFF8E6" stroke="#C9B48A" stroke-width="3"/><line x1="80" y1="80" x2="80" y2="71" stroke="#16323D" stroke-width="3"/><path d="M 80 36.800000000000004 C 93.2 53.6 92.0 69.2 80 74 C 68.0 69.2 66.8 53.6 80 36.800000000000004 Z" fill="#F2C14E" stroke="#E08A1E" stroke-width="1.7999999999999998"/><path d="M 80 56.0 C 85.4 63.2 84.8 70.4 80 72.8 C 75.2 70.4 74.6 63.2 80 56.0 Z" fill="#FFF3C4"/><path d="M 62 84 q -4 20 -1 40 M 98 90 q 5 24 1 44" stroke="#E2CF9C" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="80" cy="147" rx="40" ry="7" fill="#EADBB0"/></svg><span class="f">촛농이 식어 다시 굳어요 →</span><div class="pick"><span class=ok>녹은 것</span><span>탄 것</span></div></div><div class="q">녹은 것일까요, 탄 것일까요? ○ 해요.</div><div class="qg c2" style="flex-grow:6"><div class="qc "><span class=no>1</span><div class="s3 c">촛농이 흘러 굳어요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>2</span><div class="s3 c">얼음이 녹아 물이 돼요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>3</span><div class="s3 c">종이가 타서 재가 돼요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>4</span><div class="s3 c">심지에서 초가 타요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>5</span><div class="s3 c">버터가 프라이팬에서 녹아요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>6</span><div class="s3 c">장작이 타서 재가 돼요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>7</span><div class="s3 c">초콜릿이 손에서 녹아요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>8</span><div class="s3 c">가스레인지에서 가스가 타요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>9</span><div class="s3 c">아이스크림이 녹아요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>10</span><div class="s3 c">성냥 머리에 불이 붙어요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>11</span><div class="s3 c">눈사람이 녹아요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>12</span><div class="s3 c">숯불에서 숯이 타요</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div></div><div class="cr">그림: 직접 그린 그림</div><div class="gap3"></div><div class="foot"><span>과학 6-2 · 2. 「물질의 연소」 개념 · 초는 어디로 갔을까?</span><span class="brand">MAK · 모든 아이들과 함께</span><span>해보기 1/3</span></div></div><div class="page"><div class="phead"><span class="n">2</span><h2>직접 해보기 ② 무엇이 생겼을까?</h2><small>색이 바뀌는 종이 · 석회수</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="ex1"><span class="lb">보기</span><svg class="sv" viewBox="0 0 160 80" style="width:18mm;height:9.0mm"><rect x="10" y="10" width="34" height="60" rx="4" fill="#4D8FD6" stroke="#16323D" stroke-width="2"/><text x="80.0" y="50.0" text-anchor="middle" font-size="26" font-weight="800" fill="#56707E" font-family="sans-serif">→</text><rect x="116" y="10" width="34" height="60" rx="4" fill="#E58BA8" stroke="#16323D" stroke-width="2"/></svg><span class="f">푸른 종이가 붉게 →</span><div class="pick"><span class=ok>물</span><span>이산화 탄소</span></div></div><div class="q">알맞은 말에 ○ 해요.</div><div class="qg c2" style="flex-grow:5"><div class="qc "><span class=no>1</span><div class="s3 c">초가 탄 병에 석회수를 넣고 흔들면</div><div class="pick"><span>뿌옇게</span><span>맑게</span></div></div><div class="qc "><span class=no>2</span><div class="s3 c">초를 덮은 차가운 유리 안쪽이 뿌예져요</div><div class="pick"><span>물</span><span>이산화 탄소</span></div></div><div class="qc "><span class=no>3</span><div class="s3 c">맑은 석회수가 뿌옇게 흐려져요</div><div class="pick"><span>물</span><span>이산화 탄소</span></div></div><div class="qc "><span class=no>4</span><div class="s3 c">초가 탈 때 생기는 것</div><div class="pick"><span>물과 이산화 탄소</span><span>없어요</span></div></div><div class="qc "><span class=no>5</span><div class="s3 c">이산화 탄소는 눈에</div><div class="pick"><span>보이지 않아요</span><span>보여요</span></div></div><div class="qc "><span class=no>6</span><div class="s3 c">내쉬는 숨을 석회수에 불어 넣으면</div><div class="pick"><span>뿌옇게</span><span>맑게</span></div></div><div class="qc "><span class=no>7</span><div class="s3 c">염화 코발트 종이의 처음 색</div><div class="pick"><span>푸른색</span><span>붉은색</span></div></div><div class="qc "><span class=no>8</span><div class="s3 c">가스 불 위 찬 냄비 바깥에 맺힌 것</div><div class="pick"><span>물</span><span>기름</span></div></div><div class="qc "><span class=no>9</span><div class="s3 c">이산화 탄소는 불을</div><div class="pick"><span>꺼뜨려요</span><span>잘 타게 해요</span></div></div><div class="qc "><span class=no>10</span><div class="s3 c">석회수로 알 수 있는 것</div><div class="pick"><span>이산화 탄소</span><span>물</span></div></div></div><div class="gap3"></div><div class="foot"><span>과학 6-2 · 2. 「물질의 연소」 개념 · 초는 어디로 갔을까?</span><span class="brand">MAK · 모든 아이들과 함께</span><span>해보기 2/3</span></div></div><div class="page"><div class="phead"><span class="n">3</span><h2>직접 해보기 ③ 타기 전 · 탄 뒤</h2><small>성질이 달라졌어요</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="ex1"><span class="lb">보기</span><span class="f">초(타기 전)의 모습 → 단단해요</span></div><div class="q">보기에서 골라 칸에 써요. 두 번 써도 돼요.</div><div class="qg c1" style="flex-grow:2"><div class="qc l"><span class=no>1</span><div class="bank"><span>단단해요</span><span>흘러요</span><span>눈에 보이지 않아요</span><span>불에 잘 타요</span><span>불에 타지 않아요</span></div><table class="bt"><tr><th></th><th>초 (타기 전)</th><th>물 (탄 뒤)</th><th>이산화 탄소 (탄 뒤)</th></tr><tr><th>모습</th><td>단단해요</td><td></td><td></td></tr><tr><th>불에</th><td></td><td></td><td></td></tr></table></div></div><div class="q">맞으면 ○, 틀리면 ✕.</div><div class="qg c2" style="flex-grow:3"><div class="qc l"><span class=no>2</span><div class="rw"><div class="s3">초가 타면 아무것도 남지 않고 사라져요.</div><div class="pick nf"><span>○</span><span>✕</span></div></div></div><div class="qc l"><span class=no>3</span><div class="rw"><div class="s3">초가 타면 물과 이산화 탄소가 생겨요.</div><div class="pick nf"><span>○</span><span>✕</span></div></div></div><div class="qc l"><span class=no>4</span><div class="rw"><div class="s3">촛농이 식어 굳는 것은 성질이 달라지는 변화예요.</div><div class="pick nf"><span>○</span><span>✕</span></div></div></div><div class="qc l"><span class=no>5</span><div class="rw"><div class="s3">우리가 내쉬는 숨에도 이산화 탄소가 있어요.</div><div class="pick nf"><span>○</span><span>✕</span></div></div></div><div class="qc l"><span class=no>6</span><div class="rw"><div class="s3">이산화 탄소는 불을 잘 타게 해요.</div><div class="pick nf"><span>○</span><span>✕</span></div></div></div><div class="qc l"><span class=no>7</span><div class="rw"><div class="s3">연소하면 처음에 없던 새 물질이 생겨요.</div><div class="pick nf"><span>○</span><span>✕</span></div></div></div></div><div class="gap3"></div><div class="foot"><span>과학 6-2 · 2. 「물질의 연소」 개념 · 초는 어디로 갔을까?</span><span class="brand">MAK · 모든 아이들과 함께</span><span>해보기 3/3</span></div></div><div class="page"><div class="phead m"><span class="n">측정 1</span><h2>초는 어디로 갔을까?</h2><small>힌트 없이</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="q">알맞은 말에 ○ 해요.</div><div class="qg c2" style="flex-grow:2"><div class="qc "><span class=no>1</span><div class="s3 c">촛농이 흘러 굳는 것</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>2</span><div class="s3 c">종이가 타서 재가 되는 것</div><div class="pick"><span>녹은 것</span><span>탄 것</span></div></div><div class="qc "><span class=no>3</span><div class="s3 c">푸른 종이가 붉게 바뀌면 생긴 것</div><div class="pick"><span>물</span><span>이산화 탄소</span></div></div><div class="qc "><span class=no>4</span><div class="s3 c">맑은 석회수가 뿌옇게 흐려지면 생긴 것</div><div class="pick"><span>물</span><span>이산화 탄소</span></div></div></div><div class="qg c1" style="flex-grow:2"><div class="qc "><span class=no>5</span><div class="s3 c">초가 타서 줄어든 까닭</div><div class="pick"><span>사라져서</span><span>물과 이산화 탄소가 되어 날아가서</span></div></div><div class="qc "><span class=no>6</span><div class="s3 c">이산화 탄소에 대해 맞는 말</div><div class="pick"><span>나쁜 독이라 없어야 해요</span><span>숨에도 있고, 너무 많아지면 문제예요</span></div></div></div><div class="q">연소가 성질이 달라지는 변화인 까닭을 써요.</div><div class="qg c1" style="flex-grow:1"><div class="qc l"><span class=no>7</span><div class="wls"><div class="wl"></div><div class="wl"></div></div></div></div><div class="rec"><b>맞은 것 ____ / 6 &nbsp; 7번: ______________ &nbsp; 시간 ____분</b><small>교사가 읽어 준다. 보기 · 힌트 없이. 관찰: 초가 사라진다고 아는가 · 녹는 것과 타는 것을 가르는가 · 증거(종이 · 석회수)와 물질을 잇는가 — 말 · 가리키기 모두 받는다. 결론은 교사가 관찰을 모아 정한다</small></div><div class="foot"><span><b>측정용</b> — 평가기준: 연소 전후 물질을 비교해 성질이 달라짐을 설명 (6과14-03)</span><span class="brand">MAK · 모든 아이들과 함께</span><span>측정 1/1</span></div></div>
+<!--gc--><script>window.goatcounter={path:function(p){try{return decodeURIComponent(p)}catch(e){return p}}}</script><script data-goatcounter="https://mak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
