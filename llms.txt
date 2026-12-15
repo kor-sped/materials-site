@@ -178,6 +178,8 @@
 - [1~2학년군 2학년 8단원 「읽는 재미를 찾아보아요」 — 주제 영상 ⑤ 화살표 읽고 따라가기 (4분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-8-t5-v1.html): 화살표가 가리키는 쪽으로 가요.
 - [1~2학년군 2학년 8단원 「읽는 재미를 찾아보아요」 — 주제 영상 ⑥ 움직임 그림 읽기 (4분 24초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-8-t6-v1.html): 그림을 읽고 그대로 움직여요.
 - [1~2학년군 2학년 8단원 「읽는 재미를 찾아보아요」 — 주제 영상 ⑦ 그림 간판 읽기 (4분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-8-t7-v1.html): 간판을 읽으면 무슨 가게인지 알아요.
+- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 영상 (8분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-v1.html): 소리를 듣고 낱말 하나로 말해요. 짚어도 좋아요. 자막이 있어요.
+- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 쉬운 영상 (1분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-easy-v1.html): 멍멍, 강아지. 빵빵, 자동차. 짧고 천천히.
 - [5~6학년군 7단원 「글자를 만들어요」 — 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-v1.html): 자음자와 모음자를 붙여 글자를 만들어요. 3분 영상, 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-easy-v1.html): ㄱ ㄴ ㅁ과 ㅏ ㅗ로만 글자를 만들어요. 짧고 천천히.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
