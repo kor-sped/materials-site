@@ -7,12 +7,12 @@
 - [첫 화면](https://kor-sped.github.io/materials-site/): 범주·학년·단원별 자료 목록과 검색
 - [자료 지도](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C-%EC%A7%80%EB%8F%84.html): 2022 개정 교육과정 성취기준 ↔ 자료
 - [사이트맵](https://kor-sped.github.io/materials-site/sitemap.xml)
-- [수학 과목 쪽](https://kor-sped.github.io/materials-site/%EC%88%98%ED%95%99.html): 특수교육·초등 수학 자료를 교과서 단원 · 기술(성취기준) · 생활로 찾기
-- [국어 과목 쪽](https://kor-sped.github.io/materials-site/%EA%B5%AD%EC%96%B4.html): 특수교육·초등 국어 자료를 교과서 단원 · 기술(성취기준) · 생활로 찾기
-- [사회 과목 쪽](https://kor-sped.github.io/materials-site/%EC%82%AC%ED%9A%8C.html): 특수교육·초등 사회 자료를 교과서 단원 · 기술(성취기준) · 생활로 찾기
-- [과학 과목 쪽](https://kor-sped.github.io/materials-site/%EA%B3%BC%ED%95%99.html): 특수교육·초등 과학 자료를 교과서 단원 · 기술(성취기준) · 생활로 찾기
-- [통합교과 과목 쪽](https://kor-sped.github.io/materials-site/%ED%86%B5%ED%95%A9%EA%B5%90%EA%B3%BC.html): 특수교육·초등 통합교과 자료를 교과서 단원 · 기술(성취기준) · 생활로 찾기
-- [영어 과목 쪽](https://kor-sped.github.io/materials-site/%EC%98%81%EC%96%B4.html): 특수교육·초등 영어 자료를 교과서 단원 · 기술(성취기준) · 생활로 찾기
+- [수학 과목 쪽](https://kor-sped.github.io/materials-site/%EC%88%98%ED%95%99.html): 특수교육·초등 수학 자료를 교과서 단원 · 기술(성취기준)로 찾기
+- [국어 과목 쪽](https://kor-sped.github.io/materials-site/%EA%B5%AD%EC%96%B4.html): 특수교육·초등 국어 자료를 교과서 단원 · 기술(성취기준)로 찾기
+- [사회 과목 쪽](https://kor-sped.github.io/materials-site/%EC%82%AC%ED%9A%8C.html): 특수교육·초등 사회 자료를 교과서 단원 · 기술(성취기준)로 찾기
+- [과학 과목 쪽](https://kor-sped.github.io/materials-site/%EA%B3%BC%ED%95%99.html): 특수교육·초등 과학 자료를 교과서 단원 · 기술(성취기준)로 찾기
+- [통합교과 과목 쪽](https://kor-sped.github.io/materials-site/%ED%86%B5%ED%95%A9%EA%B5%90%EA%B3%BC.html): 특수교육·초등 통합교과 자료를 교과서 단원 · 기술(성취기준)로 찾기
+- [영어 과목 쪽](https://kor-sped.github.io/materials-site/%EC%98%81%EC%96%B4.html): 특수교육·초등 영어 자료를 기술(성취기준)로 찾기
 - [생활·행동 쪽](https://kor-sped.github.io/materials-site/%EC%83%9D%ED%99%9C.html): 감정 조절·안전·사회성·장애이해 자료를 「이럴 때」(쓰임)로 찾기
 - [선생님 쪽](https://kor-sped.github.io/materials-site/%EC%84%A0%EC%83%9D%EB%8B%98.html): 선생님이 쓰고 읽는 자료 — 행동 기록 양식·IEP 작성 도구·교직원 연수·연구와 조사(특수교육 연구 흐름 등)
 - [쇼츠 쪽](https://kor-sped.github.io/materials-site/%EC%87%BC%EC%B8%A0.html): 1~2분 세로 영상(마음 낱말·낱말에서 문단까지 등)을 묶음별로 보기
@@ -191,6 +191,10 @@
 - [3~4학년군 3학년 2단원 「이렇게 해 보아요」 — 주제 영상 ③ 부탁하는 말 듣고 때에 맞게 하기 (4분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-2-t3-v1.html): 친구의 부탁을 듣고 들어줘요.
 - [3~4학년군 3학년 3단원 「뚝딱뚝딱 글자 놀이」 — 영상 (8분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-3-v1.html): 글자를 찾고 뚝딱 만들어요. 짚어도 좋아요. 자막이 있어요.
 - [3~4학년군 3학년 3단원 「뚝딱뚝딱 글자 놀이」 — 쉬운 영상 (1분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-3-easy-v1.html): 고리를 놓아요. 막대를 놓아요. 짧고 천천히.
+- [3~4학년군 3학년 3단원 「뚝딱뚝딱 글자 놀이」 — 주제 영상 ① 생활 속에서 글자 찾기 (4분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-3-t1-v1.html): 물건과 간판에서 글자를 찾아요.
+- [3~4학년군 3학년 3단원 「뚝딱뚝딱 글자 놀이」 — 주제 영상 ② 글자의 기본 모양 알기 (4분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-3-t2-v1.html): 동그란 모양, 네모난 모양, 꺾인 모양, 뾰족한 모양을 봐요.
+- [3~4학년군 3학년 3단원 「뚝딱뚝딱 글자 놀이」 — 주제 영상 ③ 구체물로 글자 만들기 (4분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-3-t3-v1.html): 막대와 고리를 놓아 글자를 만들어요.
+- [3~4학년군 3학년 3단원 「뚝딱뚝딱 글자 놀이」 — 주제 영상 ④ 다양한 재료로 글자 만들기 (4분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-3-t4-v1.html): 점토, 털실, 나뭇가지로 글자를 만들어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-v1.html): 자음자와 모음자를 붙여 글자를 만들어요. 3분 영상, 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-easy-v1.html): ㄱ ㄴ ㅁ과 ㅏ ㅗ로만 글자를 만들어요. 짧고 천천히.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
