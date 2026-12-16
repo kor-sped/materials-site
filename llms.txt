@@ -206,6 +206,8 @@
 - [3~4학년군 3학년 5단원 「척척 읽어요」 — 주제 영상 ① 모양과 소리를 구별해 같은 글자 찾기 (4분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-5-t1-v1.html): 모양을 보고 소리를 들어서 똑같은 글자를 찾아요.
 - [3~4학년군 3학년 5단원 「척척 읽어요」 — 주제 영상 ② 그림에 맞는 글자 찾아 읽기 (4분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-5-t2-v1.html): 그림을 보고 앞 글자와 뒤 글자를 살펴요.
 - [3~4학년군 3학년 5단원 「척척 읽어요」 — 주제 영상 ③ 낱말의 뜻을 생각하며 읽기 (4분 57초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-5-t3-v1.html): 낱말을 읽고 무엇인지 떠올려요.
+- [3~4학년군 3학년 6단원 「내 손으로 또박또박」 — 영상 (9분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-6-v1.html): 초록 점에서 시작해요. 화살표를 따라 글자를 써요. 손가락으로 써도 좋아요. 자막이 있어요.
+- [3~4학년군 3학년 6단원 「내 손으로 또박또박」 — 쉬운 영상 (1분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-6-easy-v1.html): 장화를 봐요. 글자 니은을 써요. 짧고 천천히.
 - [5~6학년군 7단원 「글자를 만들어요」 — 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-v1.html): 자음자와 모음자를 붙여 글자를 만들어요. 3분 영상, 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-easy-v1.html): ㄱ ㄴ ㅁ과 ㅏ ㅗ로만 글자를 만들어요. 짧고 천천히.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
