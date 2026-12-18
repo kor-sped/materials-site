@@ -301,6 +301,13 @@
 - [5~6학년군 5학년 2단원 「재미있는 한글」 — 주제 영상 ⑤ 다감각 놀이로 모음자와 자음자 익히기 (4분 49초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-2-t5-v1.html): 몸으로 모음자와 자음자를 만들어요. 손가락으로 허공에, 친구 등에 쓰고, 모래에 쓰고, 점토로 만들고, 같은 글자 카드를 찾아요.
 - [5~6학년군 5학년 3단원 「뜻을 생각하며 들어요」 — 영상 (7분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-3-v1.html): 단서 낱말을 하나씩 듣고 알맞은 것을 찾고, 들은 대로 해요. 자막이 있어요.
 - [5~6학년군 5학년 3단원 「뜻을 생각하며 들어요」 — 쉬운 영상 (1분 12초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-3-easy-v1.html): 단서 듣고 찾기 · 노란 양말. 짧고 천천히.
+- [5~6학년군 5학년 3단원 「뜻을 생각하며 들어요」 — 주제 영상 ① 모양을 나타내는 말 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-3-t1-v1.html): 동그래요, 네모나요, 길어요, 짧아요, 커요, 작아요는 모양을 나타내는 말이에요. 말을 들으면 모양을 떠올려요.
+- [5~6학년군 5학년 3단원 「뜻을 생각하며 들어요」 — 주제 영상 ② 특징을 듣고 알맞은 것 찾기 (4분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-3-t2-v1.html): 빨개요, 먹을 수 있어요, 아주 작아요처럼 특징을 하나씩 들어요. 맞지 않는 것은 빼고, 남은 것을 골라요.
+- [5~6학년군 5학년 3단원 「뜻을 생각하며 들어요」 — 주제 영상 ③ 뜻을 아는 낱말로 문장 만들기 (4분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-3-t3-v1.html): 이름 낱말 다음에 모양 낱말을 이으면 문장이 돼요. 바나나 + 길어요 → 바나나가 길어요.
+- [5~6학년군 5학년 3단원 「뜻을 생각하며 들어요」 — 주제 영상 ④ 요구나 지시하는 문장을 듣고 행동하기 (4분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-3-t4-v1.html): 「큰 공을 주세요」에는 무엇을(공)과 어떤 것을(큰)이 함께 있어요. 둘 다 듣고 알맞게 해요.
+- [5~6학년군 5학년 3단원 「뜻을 생각하며 들어요」 — 주제 영상 ⑤ 인물의 표정과 동작 살펴보기 (4분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-3-t5-v1.html): 얼굴을 보면 마음을, 몸을 보면 하는 일을 알아요. 웃어요, 울어요, 화났어요, 놀랐어요. 달려요, 뛰어요, 먹어요, 자요.
+- [5~6학년군 5학년 3단원 「뜻을 생각하며 들어요」 — 주제 영상 ⑥ 내 물건 소개하기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-3-t6-v1.html): 이름, 색, 모양, 특별한 점을 차례로 말하면 친구가 듣고 내 물건을 찾을 수 있어요.
+- [5~6학년군 5학년 3단원 「뜻을 생각하며 들어요」 — 주제 영상 ⑦ 설명을 듣고 카네이션 만들기 (4분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-3-t7-v1.html): 먼저, 다음에, 그다음에, 마지막에를 잘 들으면 차례대로 만들 수 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-v1.html): 자음자와 모음자를 붙여 글자를 만들어요. 3분 영상, 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-easy-v1.html): ㄱ ㄴ ㅁ과 ㅏ ㅗ로만 글자를 만들어요. 짧고 천천히.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
