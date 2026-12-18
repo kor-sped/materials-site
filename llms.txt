@@ -326,6 +326,8 @@
 - [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ⑥ 그림 상징을 보며 질문하고 대답하기 (4분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t6-v1.html): 그림판의 그림을 차례로 누르면 질문이 돼요. 가방, 어디를 누르면 가방은 어디에 있어요? 대답도 그림판으로 할 수 있어요.
 - [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ⑦ 그림책 표지 보고 질문하기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t7-v1.html): 책을 펴기 전에 표지를 봐요. 제목을 읽고, 누가 있는지, 어디에 있는지 질문해요.
 - [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ⑧ 그림책 읽으며 묻고 대답하기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t8-v1.html): 한 쪽을 읽고 하나를 질문해요. 글과 그림을 다시 보면 대답을 찾을 수 있어요. 묻고 대답하면 책이 더 재미있어요.
+- [5~6학년군 5학년 6단원 「다양하게 읽어요」 — 영상 (9분 33초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-6-v1.html): 나에게 편한 방법으로 책을 읽어요. 자막이 있어요.
+- [5~6학년군 5학년 6단원 「다양하게 읽어요」 — 쉬운 영상 (1분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-6-easy-v1.html): 종이책 · 전자책 · 소리책으로 읽기. 짧고 천천히.
 - [5~6학년군 7단원 「글자를 만들어요」 — 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-v1.html): 자음자와 모음자를 붙여 글자를 만들어요. 3분 영상, 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-easy-v1.html): ㄱ ㄴ ㅁ과 ㅏ ㅗ로만 글자를 만들어요. 짧고 천천히.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
