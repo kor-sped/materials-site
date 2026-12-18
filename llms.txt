@@ -328,6 +328,12 @@
 - [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ⑧ 그림책 읽으며 묻고 대답하기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t8-v1.html): 한 쪽을 읽고 하나를 질문해요. 글과 그림을 다시 보면 대답을 찾을 수 있어요. 묻고 대답하면 책이 더 재미있어요.
 - [5~6학년군 5학년 6단원 「다양하게 읽어요」 — 영상 (9분 33초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-6-v1.html): 나에게 편한 방법으로 책을 읽어요. 자막이 있어요.
 - [5~6학년군 5학년 6단원 「다양하게 읽어요」 — 쉬운 영상 (1분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-6-easy-v1.html): 종이책 · 전자책 · 소리책으로 읽기. 짧고 천천히.
+- [5~6학년군 5학년 6단원 「다양하게 읽어요」 — 주제 영상 ① 바른 자세로 책 읽기 (4분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-6-t1-v1.html): 책을 읽기 전에 바르게 앉아요. 책장은 한 장씩 살살 넘기고, 다 읽은 책은 제자리에 꽂아요.
+- [5~6학년군 5학년 6단원 「다양하게 읽어요」 — 주제 영상 ② 독서 기록장 만들기 (4분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-6-t2-v1.html): 읽은 날, 책 제목, 재미있는 장면, 내 느낌을 한 칸씩 남겨요. 쓰기, 그리기, 붙이기 모두 좋은 방법이에요.
+- [5~6학년군 5학년 6단원 「다양하게 읽어요」 — 주제 영상 ③ 여러 가지 책의 종류 알기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-6-t3-v1.html): 책을 펴서 안을 봐요. 이름과 설명이 있으면 도감, 만드는 차례가 있으면 요리책, 칸과 말풍선이 있으면 만화책이에요.
+- [5~6학년군 5학년 6단원 「다양하게 읽어요」 — 주제 영상 ④ 여러 가지 매체로 읽기 (4분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-6-t4-v1.html): 전자책은 화면으로, 소리책은 귀로, 점자책은 손가락으로 읽어요. 나에게 편한 방법으로 읽으면 돼요.
+- [5~6학년군 5학년 6단원 「다양하게 읽어요」 — 주제 영상 ⑤ 등장인물로 입체책 만들기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-6-t5-v1.html): 이야기에서 등장인물을 찾아 그리고 오려요. 종이를 접고 잘라 안으로 밀면 받침이 생겨요. 받침에 붙이면 등장인물이 서 있어요.
+- [5~6학년군 5학년 6단원 「다양하게 읽어요」 — 주제 영상 ⑥ 다양한 매체로 책 읽은 경험 나누기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-6-t6-v1.html): 무엇으로 읽었는지, 책 제목, 재미있는 장면. 세 가지를 차례로 말해요. 기록장을 보여 주거나 그림을 짚어도 좋아요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-v1.html): 자음자와 모음자를 붙여 글자를 만들어요. 3분 영상, 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-easy-v1.html): ㄱ ㄴ ㅁ과 ㅏ ㅗ로만 글자를 만들어요. 짧고 천천히.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
