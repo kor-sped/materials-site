@@ -285,6 +285,8 @@
 - [3~4학년군 4학년 10단원 「이야기 속으로 풍덩」 — 주제 영상 ① 다양한 책의 종류 알고 읽기 (4분 59초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-10-t1-v1.html): 책에는 여러 가지가 있어요. 표지만 보지 말고 책 안을 펼쳐 봐요. 그림이 크면 그림책, 글이 많으면 이야기책, 짧은 줄이면 동시집, 진짜 사진이면 도감이에요.
 - [3~4학년군 4학년 10단원 「이야기 속으로 풍덩」 — 주제 영상 ② 다양한 읽기 방법 이해하고 알맞게 읽기 (5분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-10-t2-v1.html): 읽는 방법에는 소리 내어 · 눈으로 · 짚으며 · 함께가 있어요. 다른 사람이 있으면 눈으로, 들려줄 때는 소리 내어, 놓치면 안 될 때는 짚으며 읽어요.
 - [3~4학년군 4학년 10단원 「이야기 속으로 풍덩」 — 주제 영상 ③ 책을 선택해 읽고 내용 파악하기 (5분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-10-t3-v1.html): 무엇이 궁금한지, 무엇이 좋은지 생각하고 책을 골라요. 제목을 읽고, 표지를 보고, 넘겨 봐요. 다 읽으면 누가, 어디, 무엇을, 어떻게 되었는지 말해요.
+- [5~6학년군 5학년 1단원 「바르고 고운 말」 — 영상 (7분 4초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-1-v1.html): 누구에게, 어디에서 말하는지 생각하고 고운 말로 말해요. 자막이 있어요.
+- [5~6학년군 5학년 1단원 「바르고 고운 말」 — 쉬운 영상 (1분 18초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-1-easy-v1.html): 고마워 · 높임말 · 고운 말로 바꾸기. 짧고 천천히.
 - [5~6학년군 7단원 「글자를 만들어요」 — 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-v1.html): 자음자와 모음자를 붙여 글자를 만들어요. 3분 영상, 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-easy-v1.html): ㄱ ㄴ ㅁ과 ㅏ ㅗ로만 글자를 만들어요. 짧고 천천히.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
