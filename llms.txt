@@ -318,6 +318,14 @@
 - [5~6학년군 5학년 4단원 「그림 보고 내용을 알아요」 — 주제 영상 ⑥ 인물의 표정을 보고 마음 짐작하기 (4분 45초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-4-t6-v1.html): 눈을 보고, 입을 보고, 있었던 일을 봐요. 그러면 인물의 마음을 알 수 있어요.
 - [5~6학년군 5학년 5단원 「질문해 보아요」 — 영상 (10분 23초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-v1.html): 생각하고, 질문하고, 대답을 들어요. 자막이 있어요.
 - [5~6학년군 5학년 5단원 「질문해 보아요」 — 쉬운 영상 (1분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-easy-v1.html): 어디 · 무엇 · 누구로 질문하기. 짧고 천천히.
+- [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ① 예, 아니요로 대답하기 (4분 49초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t1-v1.html): 질문을 끝까지 듣고 그림과 비교해요. 같으면 예, 다르면 아니요. 아니요 하고 바른 말을 이으면 더 좋아요.
+- [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ② 여러 가지 방법으로 대답하기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t2-v1.html): 말로도, 몸짓으로도, 카드로도, 그림판으로도 대답할 수 있어요. 방법은 달라도 모두 좋은 대답이에요.
+- [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ③ 물건의 이름, 누구인지 묻기 (4분 45초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t3-v1.html): 물건이 궁금하면 이것은 무엇이에요, 사람이 궁금하면 이분은 누구예요 하고 물어요. 질문하면 이름을 알 수 있어요.
+- [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ④ 하는 일 묻기 (4분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t4-v1.html): 무엇을 하고 있어요? 하고 물으면 하는 일을 알 수 있어요. 손과 몸을 보면 대답을 찾을 수 있어요.
+- [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ⑤ 위치를 묻고 대답하기 (4분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t5-v1.html): 어디에 있어요? 하고 물어요. 상자 위, 책상 아래, 상자 옆, 상자 안처럼 물건 이름에 위치를 붙여 대답해요.
+- [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ⑥ 그림 상징을 보며 질문하고 대답하기 (4분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t6-v1.html): 그림판의 그림을 차례로 누르면 질문이 돼요. 가방, 어디를 누르면 가방은 어디에 있어요? 대답도 그림판으로 할 수 있어요.
+- [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ⑦ 그림책 표지 보고 질문하기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t7-v1.html): 책을 펴기 전에 표지를 봐요. 제목을 읽고, 누가 있는지, 어디에 있는지 질문해요.
+- [5~6학년군 5학년 5단원 「질문해 보아요」 — 주제 영상 ⑧ 그림책 읽으며 묻고 대답하기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-5-t8-v1.html): 한 쪽을 읽고 하나를 질문해요. 글과 그림을 다시 보면 대답을 찾을 수 있어요. 묻고 대답하면 책이 더 재미있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-v1.html): 자음자와 모음자를 붙여 글자를 만들어요. 3분 영상, 자막이 있어요.
 - [5~6학년군 7단원 「글자를 만들어요」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-5-7-easy-v1.html): ㄱ ㄴ ㅁ과 ㅏ ㅗ로만 글자를 만들어요. 짧고 천천히.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
