@@ -396,6 +396,15 @@
 - [5~6학년군 6학년 2단원 「여러 가지 자음자와 모음자를 만나요」 — 주제 영상 ⑩ 생활 속 글자 읽고 쓰기 (4분 54초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-2-t10-v1.html): 표지, 간판, 물건에는 글자가 있어요. 읽으면 할 일을 알 수 있고, 쓰면 찾기 쉬워요.
 - [5~6학년군 6학년 3단원 「묻고 대답해요」 — 영상 (11분 9초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-3-v1.html): 궁금한 것을 알맞은 말로 묻고, 잘 듣고 대답해요. 자막이 있어요.
 - [5~6학년군 6학년 3단원 「묻고 대답해요」 — 쉬운 영상 (1분 2초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-3-easy-v1.html): 어디와 언제, 묻는 말 두 가지를 천천히 알아요.
+- [5~6학년군 6학년 3단원 「묻고 대답해요」 — 주제 영상 ① 묻는 말 살펴보기 (4분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-3-t1-v1.html): 묻는 말을 들으면 무엇이 궁금한지 알 수 있어요. 장소는 어디, 시간은 언제, 방법은 어떻게, 까닭은 왜예요.
+- [5~6학년군 6학년 3단원 「묻고 대답해요」 — 주제 영상 ② '어디'로 묻고 답하기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-3-t2-v1.html): 어디는 장소가 궁금할 때 쓰는 말이에요. 둘레에 무엇이 있는지 보면 대답할 수 있어요.
+- [5~6학년군 6학년 3단원 「묻고 대답해요」 — 주제 영상 ③ '언제'로 묻고 답하기 (4분 49초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-3-t3-v1.html): 언제는 시간이 궁금할 때 쓰는 말이에요. 아침이나 밤, 요일, 비가 올 때처럼 대답해요.
+- [5~6학년군 6학년 3단원 「묻고 대답해요」 — 주제 영상 ④ '어떻게'로 묻고 답하기 (4분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-3-t4-v1.html): 어떻게는 방법이 궁금할 때 쓰는 말이에요. 손으로 무엇을 하는지, 무엇을 타는지 보면 알 수 있어요.
+- [5~6학년군 6학년 3단원 「묻고 대답해요」 — 주제 영상 ⑤ '왜'로 묻고 답하기 (4분 49초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-3-t5-v1.html): 왜는 까닭이 궁금할 때 쓰는 말이에요. 무슨 일이 있었는지 보면 까닭을 알 수 있어요.
+- [5~6학년군 6학년 3단원 「묻고 대답해요」 — 주제 영상 ⑥ 그림 상징으로 묻고 답하기 (4분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-3-t6-v1.html): 그림을 눌러서 묻고 대답할 수 있어요. 궁금한 것을 누르고, 묻는 말을 눌러요.
+- [5~6학년군 6학년 3단원 「묻고 대답해요」 — 주제 영상 ⑦ 등장인물의 움직임 살펴보기 (4분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-3-t7-v1.html): 누가 나왔는지 보고, 다리와 몸을 봐요. 어떻게 움직이는지 묻고 대답해요.
+- [5~6학년군 6학년 3단원 「묻고 대답해요」 — 주제 영상 ⑧ 등장인물에게 일어난 일 이야기하기 (4분 49초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-3-t8-v1.html): 이야기를 듣고 언제, 어디, 어떻게, 왜로 물어봐요. 대답을 이으면 일어난 일을 이야기할 수 있어요.
+- [5~6학년군 6학년 3단원 「묻고 대답해요」 — 주제 영상 ⑨ 인상 깊은 장면 발표하기 (4분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-6-3-t9-v1.html): 마음에 오래 남는 장면을 고르고, 왜 골랐는지 함께 말해요.
 - [문장 쓰기 — 가을이 왔어요 (10문장, 3단계)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0/%EB%AC%B8%EC%9E%A5-%EC%93%B0%EA%B8%B0-%EA%B0%80%EC%9D%84-v1.html): 가을에 하는 일을 보고 문장을 써요. 보고 쓰기부터 혼자 쓰기까지 3단계.
 - [5학년 2학기 1단원 「작품에 대한 의견을 나누어요」 — 단원 전체 영상 (12분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-5-2-1-v4.html): 시와 이야기에서 마음에 남는 곳에 별을 붙이고, 친구와 의견을 나누고, 서평을 만들어요. 12분 영상, 자막이 있어요.
 - [5학년 2학기 1단원 「작품에 대한 의견을 나누어요」 — 쉬운 영상 (1분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-5-2-1-easy-v4.html): 친구 말을 끝까지 듣고 따라 말해요. 달라도 괜찮아요. 짧고 천천히.
