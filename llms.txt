@@ -829,6 +829,8 @@
 - [수가 같아도 묻는 말이 달라요 — 쉬운 영상: 몇 개 더 많아요? 짝을 지어요 (1분 33초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-qa-gen-2-easy-v1.html): 몇 개 더 많아요? 두 줄로 놓고 짝을 지어요. 짧은 영상.
 - [10개면 0 붙이기 — 머리로 푸는 곱셈 영상 (9분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-v1.html): 10개면 0을 붙여요! 머리로 곱셈까지 풀어요. 9분 영상, 자막이 있어요.
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
+- [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 단원 전체 영상 (11분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-v1.html): 상자와 공과 통을 만지고, 쌓고, 굴려요. 짚거나 바라봐도 좋아요. 자막이 있어요.
+- [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 쉬운 영상 (1분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-easy-v1.html): 상자와 공을 만나요. 짧고 천천히.
 - [3~4학년군 3학년 2단원 「5까지의 수」 — 단원 전체 영상 (10분 27초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-2-v1.html): 하나부터 다섯까지 세고 숫자를 써요. 말하거나 짚거나 바라봐요. 자막이 있어요.
 - [3~4학년군 3학년 2단원 「5까지의 수」 — 쉬운 영상 (1분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-2-easy-v1.html): 하나, 둘, 셋. 사과를 세어요. 짧고 천천히.
 - [3~4학년군 3학년 2단원 「5까지의 수」 — 주제 영상 ① 1 알기 (4분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-2-t1-v1.html): 물건을 하나씩 놓으며 하나를 세어요. 하나는, 숫자 1이에요.
