@@ -831,6 +831,15 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 단원 전체 영상 (11분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-v1.html): 상자와 공과 통을 만지고, 쌓고, 굴려요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 쉬운 영상 (1분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-easy-v1.html): 상자와 공을 만나요. 짧고 천천히.
+- [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 주제 영상 ① 상자 모양 알아보기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-t1-v1.html): 상자를 만져요. 평평하고, 뾰족한 곳이 있어요. 상자 모양이에요.
+- [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 주제 영상 ② 상자 모양 물건 찾기 (5분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-t2-v1.html): 택배 상자, 지우개, 선물 상자. 모두 상자 모양이에요.
+- [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 주제 영상 ③ 공 모양 알아보기 (4분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-t3-v1.html): 공을 만져요. 어디를 만져도 둥글어요. 공 모양이에요.
+- [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 주제 영상 ④ 공 모양 물건 찾기 (5분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-t4-v1.html): 테니스공, 탁구공, 비치볼. 모두 공 모양이에요.
+- [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 주제 영상 ⑤ 둥근기둥 모양 알아보기 (4분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-t5-v1.html): 통을 만져요. 위와 아래는 평평하고, 옆은 둥글어요. 둥근기둥 모양이에요.
+- [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 주제 영상 ⑥ 둥근기둥 모양 물건 찾기 (5분 2초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-t6-v1.html): 양초, 풀, 통나무. 모두 둥근기둥 모양이에요.
+- [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 주제 영상 ⑦ 만지며 특성 알아보기 (5분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-t7-v1.html): 상자와 공과 통을 만져요. 평평한지, 뾰족한지, 둥근지 알아봐요.
+- [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 주제 영상 ⑧ 쌓으며 특성 알아보기 (5분 23초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-t8-v1.html): 상자와 공과 통을 쌓아요. 무엇이 잘 쌓일까요?
+- [3~4학년군 3학년 3단원 「여러 가지 모양(1)」 — 주제 영상 ⑨ 굴리며 특성 알아보기 (5분 22초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-3-t9-v1.html): 공과 상자와 통을 살살 밀어요. 무엇이 잘 구를까요?
 - [3~4학년군 3학년 2단원 「5까지의 수」 — 단원 전체 영상 (10분 27초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-2-v1.html): 하나부터 다섯까지 세고 숫자를 써요. 말하거나 짚거나 바라봐요. 자막이 있어요.
 - [3~4학년군 3학년 2단원 「5까지의 수」 — 쉬운 영상 (1분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-2-easy-v1.html): 하나, 둘, 셋. 사과를 세어요. 짧고 천천히.
 - [3~4학년군 3학년 2단원 「5까지의 수」 — 주제 영상 ① 1 알기 (4분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-2-t1-v1.html): 물건을 하나씩 놓으며 하나를 세어요. 하나는, 숫자 1이에요.
