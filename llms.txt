@@ -831,6 +831,13 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [3~4학년군 4학년 2단원 「열까지의 수」 — 단원 전체 영상 (15분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-v1.html): 하나부터 열까지 세고, 차례대로 놓고, 첫째 · 둘째 · 셋째를 알아봐요. 자막이 있어요.
 - [3~4학년군 4학년 2단원 「열까지의 수」 — 쉬운 영상 (1분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-easy-v1.html): 열까지 세고, 맨 앞 첫째를 찾아요. 짧고 천천히.
+- [3~4학년군 4학년 2단원 「열까지의 수」 — 주제 영상 ① 열까지 수 세는 말 알기 (5분 5초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-t1-v1.html): 하나부터 열까지 세는 말을 천천히 들어요. 북을 치며 세고, 손가락을 하나씩 펴며 세어요.
+- [3~4학년군 4학년 2단원 「열까지의 수」 — 주제 영상 ② 열 세기 (5분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-t2-v1.html): 귤이 아홉 개 있어요. 하나 더 오면 열이에요. 빈칸 열 개도 블록으로 채워요.
+- [3~4학년군 4학년 2단원 「열까지의 수」 — 주제 영상 ③ 열까지 수 세기 (4분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-t3-v1.html): 자동차를 하나씩 옮기며 세어요. 나뭇잎을 하나씩 짚으며 세어요. 카드를 보고 그만큼 놓아요.
+- [3~4학년군 4학년 2단원 「열까지의 수」 — 주제 영상 ④ 다섯까지 수 차례대로 배열하기 (4분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-t4-v1.html): 블록을 쌓으면 하나씩 많아져요. 섞인 수 카드를 하나부터 다섯까지 차례대로 놓아요.
+- [3~4학년군 4학년 2단원 「열까지의 수」 — 주제 영상 ⑤ 열까지 수 차례대로 배열하기 (5분 2초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-t5-v1.html): 다섯까지 놓은 다음, 여섯부터 이어서 놓아요. 하나부터 열까지 차례대로예요.
+- [3~4학년군 4학년 2단원 「열까지의 수」 — 주제 영상 ⑥ 순서를 수로 나타내기 (4분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-t6-v1.html): 병아리들이 물그릇 앞에 줄을 섰어요. 맨 앞이 첫째예요. 넷은 넷 모두, 넷째는 하나만 말해요.
+- [3~4학년군 4학년 2단원 「열까지의 수」 — 주제 영상 ⑦ 생활에서 순서수 활용하기 (4분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-t7-v1.html): 버스를 탈 때도, 손을 씻을 때도 순서가 있어요. 콩이는 몇째일까요?
 - [3~4학년군 4학년 1단원 「위치와 방향」 — 단원 전체 영상 (15분 14초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-1-v1.html): 공이 어디에 있는지 찾고, 옮기고, 화살표를 따라 움직여요. 자막이 있어요.
 - [3~4학년군 4학년 1단원 「위치와 방향」 — 쉬운 영상 (1분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-1-easy-v1.html): 위와 아래, 안과 밖을 찾아요. 짧고 천천히.
 - [3~4학년군 4학년 1단원 「위치와 방향」 — 주제 영상 ① 위와 아래 알기 (4분 33초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-1-t1-v1.html): 곰이 식탁 위에 있어요. 곰이 식탁 아래에 있어요. 곰은 그대로이고 자리만 바뀌어요.
