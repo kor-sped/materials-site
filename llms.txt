@@ -831,6 +831,13 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 단원 전체 영상 (17분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-v1.html): 더하고 빼요. 하나도 없으면 0이에요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 쉬운 영상 (1분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-easy-v1.html): 5 더하기 1과 2 빼기 2만 해요. 짧고 천천히.
+- [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 주제 영상 ① 모으기와 가르기 (5분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-t1-v1.html): 도토리를 한 접시에 모아요. 두 접시로 갈라요. 다시 모으면 언제나 같아요.
+- [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 주제 영상 ② 더하는 상황, 빼는 상황 (4분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-t2-v1.html): 토끼가 더 와요. 늘어났어요. 비행기가 날아가요. 줄어들었어요.
+- [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 주제 영상 ③ 덧셈하기 (4분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-t3-v1.html): 토끼가 다섯 있어요. 넷이 더 와요. 5 더하기 4는 9예요.
+- [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 주제 영상 ④ 뺄셈하기 (4분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-t4-v1.html): 비행기가 아홉 있어요. 넷이 날아가요. 9 빼기 4는 5예요.
+- [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 주제 영상 ⑤ 0이 있는 덧셈과 뺄셈 (4분 54초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-t5-v1.html): 하나도 없으면 0이에요. 0을 더하거나 빼면 그대로예요. 모두 빼면 하나도 없어요.
+- [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 주제 영상 ⑥ 덧셈과 뺄셈 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-t6-v1.html): 늘어나면 더하기, 줄어들면 빼기예요. 이야기를 보고 표시를 골라요.
+- [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 주제 영상 ⑦ 계산기로 덧셈과 뺄셈 (4분 32초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-t7-v1.html): 계산기는 지우기 단추부터 눌러요. 마지막은 같다예요.
 - [3~4학년군 4학년 3단원 「나의 하루(2)」 — 단원 전체 영상 (13분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-3-v1.html): 하루에 할 일을 일과표에 놓아요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [3~4학년군 4학년 3단원 「나의 하루(2)」 — 쉬운 영상 (1분 40초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-3-easy-v1.html): 누리의 하루를 일과표에 놓아요. 짧고 천천히.
 - [3~4학년군 4학년 3단원 「나의 하루(2)」 — 주제 영상 ① 나의 하루 알기 (4분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-3-t1-v1.html): 서아의 하루를 봐요. 아침, 점심, 저녁에 하는 일이 있어요.
