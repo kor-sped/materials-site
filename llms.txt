@@ -831,6 +831,12 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [3~4학년군 3학년 6단원 「덧셈과 뺄셈(1)」 — 단원 전체 영상 (13분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-6-v1.html): 더 오면 더하기, 가면 빼기예요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [3~4학년군 3학년 6단원 「덧셈과 뺄셈(1)」 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-6-easy-v1.html): 오리로 더하기와 빼기를 만나요. 짧고 천천히.
+- [3~4학년군 3학년 6단원 「덧셈과 뺄셈(1)」 — 주제 영상 ① 수의 가르기와 모으기 (4분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-6-t1-v1.html): 귤과 조개를 모아요. 달걀을 갈라요. 다시 모으면 언제나 같아요.
+- [3~4학년군 3학년 6단원 「덧셈과 뺄셈(1)」 — 주제 영상 ② 어떻게 되었나요 (4분 45초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-6-t2-v1.html): 병아리가 더 와요. 늘어났어요. 참새가 날아가요. 줄어들었어요.
+- [3~4학년군 3학년 6단원 「덧셈과 뺄셈(1)」 — 주제 영상 ③ 덧셈하기 (4분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-6-t3-v1.html): 더 오면, 더하기예요. 병아리 하나에 하나가 더 와요. 1 더하기 1은 2.
+- [3~4학년군 3학년 6단원 「덧셈과 뺄셈(1)」 — 주제 영상 ④ 뺄셈하기 (4분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-6-t4-v1.html): 가면, 빼기예요. 참새 둘에서 하나가 날아가요. 2 빼기 1은 1.
+- [3~4학년군 3학년 6단원 「덧셈과 뺄셈(1)」 — 주제 영상 ⑤ 덧셈과 뺄셈 (4분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-6-t5-v1.html): 늘어나면 더하기, 줄어들면 빼기예요. 이야기를 보고 표시를 골라요.
+- [3~4학년군 3학년 6단원 「덧셈과 뺄셈(1)」 — 주제 영상 ⑥ 계산기 (4분 40초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-6-t6-v1.html): 계산기를 눌러요. 먼저 지우기, 마지막은 같다예요.
 - [3~4학년군 3학년 5단원 「나의 하루(1)」 — 단원 전체 영상 (12분 37초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-5-v1.html): 아침, 점심, 저녁을 알고 한 일을 차례대로 놓아요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [3~4학년군 3학년 5단원 「나의 하루(1)」 — 쉬운 영상 (1분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-5-easy-v1.html): 아침, 점심, 저녁을 만나요. 짧고 천천히.
 - [3~4학년군 3학년 5단원 「나의 하루(1)」 — 주제 영상 ① 아침 알기 (4분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-3-5-t1-v1.html): 해가 떠요. 하늘이 밝아져요. 아침이에요.
