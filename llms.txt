@@ -831,6 +831,12 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [3~4학년군 4학년 3단원 「나의 하루(2)」 — 단원 전체 영상 (13분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-3-v1.html): 하루에 할 일을 일과표에 놓아요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [3~4학년군 4학년 3단원 「나의 하루(2)」 — 쉬운 영상 (1분 40초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-3-easy-v1.html): 누리의 하루를 일과표에 놓아요. 짧고 천천히.
+- [3~4학년군 4학년 3단원 「나의 하루(2)」 — 주제 영상 ① 나의 하루 알기 (4분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-3-t1-v1.html): 서아의 하루를 봐요. 아침, 점심, 저녁에 하는 일이 있어요.
+- [3~4학년군 4학년 3단원 「나의 하루(2)」 — 주제 영상 ② 하늘과 글자 잇기 (4분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-3-t2-v1.html): 하늘을 보면 언제인지 알 수 있어요. 하늘과 글자를 줄로 이어요.
+- [3~4학년군 4학년 3단원 「나의 하루(2)」 — 주제 영상 ③ 가족의 하루 알기 (4분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-3-t3-v1.html): 유나 할아버지와 하람이 엄마의 하루를 봐요. 때는 같아도 하는 일은 달라요.
+- [3~4학년군 4학년 3단원 「나의 하루(2)」 — 주제 영상 ④ 주말의 하루 알기 (4분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-3-t4-v1.html): 주말에는 학교에 가지 않아요. 다온이가 집에서 하루를 보내요.
+- [3~4학년군 4학년 3단원 「나의 하루(2)」 — 주제 영상 ⑤ 일과표 만들기 (4분 45초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-3-t5-v1.html): 빈 세 칸에 할 일 카드를 하나씩 놓아요. 일과표가 돼요.
+- [3~4학년군 4학년 3단원 「나의 하루(2)」 — 주제 영상 ⑥ 일과표 보고 하루 보내기 (5분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-3-t6-v1.html): 일과표를 봐요. 할 일을 하나 해요. 다 하면 카드를 뒤집어요.
 - [3~4학년군 4학년 2단원 「열까지의 수」 — 단원 전체 영상 (15분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-v1.html): 하나부터 열까지 세고, 차례대로 놓고, 첫째 · 둘째 · 셋째를 알아봐요. 자막이 있어요.
 - [3~4학년군 4학년 2단원 「열까지의 수」 — 쉬운 영상 (1분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-easy-v1.html): 열까지 세고, 맨 앞 첫째를 찾아요. 짧고 천천히.
 - [3~4학년군 4학년 2단원 「열까지의 수」 — 주제 영상 ① 열까지 수 세는 말 알기 (5분 5초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-2-t1-v1.html): 하나부터 열까지 세는 말을 천천히 들어요. 북을 치며 세고, 손가락을 하나씩 펴며 세어요.
