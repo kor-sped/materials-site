@@ -829,6 +829,8 @@
 - [수가 같아도 묻는 말이 달라요 — 쉬운 영상: 몇 개 더 많아요? 짝을 지어요 (1분 33초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-qa-gen-2-easy-v1.html): 몇 개 더 많아요? 두 줄로 놓고 짝을 지어요. 짧은 영상.
 - [10개면 0 붙이기 — 머리로 푸는 곱셈 영상 (9분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-v1.html): 10개면 0을 붙여요! 머리로 곱셈까지 풀어요. 9분 영상, 자막이 있어요.
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
+- [5~6학년군 5학년 7단원 「길이」 — 단원 전체 영상 (16분 33초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-7-v1.html): 한쪽 끝을 영에 맞추고, 다른 쪽 끝의 숫자를 읽으면 길이를 알 수 있어요. 클립으로도 재고, 자로도 재고, 먼저 생각해 보기도 해요. 짚거나 바라봐도 좋아요. 자막이 있어요.
+- [5~6학년군 5학년 7단원 「길이」 — 쉬운 영상 (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-7-easy-v1.html): 다른 쪽 끝의 숫자를 읽으면 몇 센티미터인지 알아요. 짧고 천천히.
 - [5~6학년군 5학년 6단원 「시계」 — 단원 전체 영상 (17분 33초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-v1.html): 긴바늘이 십이에 있으면 몇 시, 육에 있으면 몇 시 삼십 분이에요. 바늘 시계와 숫자 시계를 읽고, 만들고, 하루 계획도 짜요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 5학년 6단원 「시계」 — 쉬운 영상 (1분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-easy-v1.html): 짧은바늘을 보면 몇 시인지 알아요. 짧고 천천히.
 - [5~6학년군 5학년 6단원 「시계」 — 주제 영상 ① 바늘 시계와 숫자 시계 (5분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-t1-v1.html): 바늘이 있으면 바늘 시계. 숫자만 나오면 숫자 시계.
