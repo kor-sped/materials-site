@@ -831,6 +831,13 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [5~6학년군 5학년 8단원 「표로 나타내기」 — 단원 전체 영상 (18분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-8-v1.html): 물건을 나누고, 하나씩 세고, 표에 옮겨요. 표에서 이름을 짚고 아래로 내려가면 몇 개인지 바로 알아요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 5학년 8단원 「표로 나타내기」 — 쉬운 영상 (1분 59초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-8-easy-v1.html): 표에서 이름을 짚고 아래로 내려가면 몇 개인지 알아요. 짧고 천천히.
+- [5~6학년군 5학년 8단원 「표로 나타내기」 — 주제 영상 ① 무엇으로 나누었을까요 (5분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-8-t1-v1.html): 세 바구니는 무엇이 다를까요? 색, 모양, 크기를 봐요.
+- [5~6학년군 5학년 8단원 「표로 나타내기」 — 주제 영상 ② 종류로 나누기 (4분 59초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-8-t2-v1.html): 타는 것, 먹는 것, 동물. 같은 종류끼리 모아요.
+- [5~6학년군 5학년 8단원 「표로 나타내기」 — 주제 영상 ③ 기준을 바꿔 다시 나누기 (5분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-8-t3-v1.html): 색으로 나눈 하트를 다시 모아서, 크기로 나누어요.
+- [5~6학년군 5학년 8단원 「표로 나타내기」 — 주제 영상 ④ 바구니 셋에 나누기 (5분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-8-t4-v1.html): 기준 카드를 보고, 하나씩 알맞은 바구니에 넣어요.
+- [5~6학년군 5학년 8단원 「표로 나타내기」 — 주제 영상 ⑤ 표시하며 세기 (4분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-8-t5-v1.html): 하나 세고, 하나 표시해요. 그러면 또 세지 않아요.
+- [5~6학년군 5학년 8단원 「표로 나타내기」 — 주제 영상 ⑥ 표로 옮기기 (4분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-8-t6-v1.html): 이름은 위에, 수는 아래에. 바구니를 표로 옮겨요.
+- [5~6학년군 5학년 8단원 「표로 나타내기」 — 주제 영상 ⑦ 표 읽기 (5분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-8-t7-v1.html): 이름을 짚고, 그대로 아래로 내려가면 몇 개인지 알아요.
 - [5~6학년군 5학년 7단원 「길이」 — 단원 전체 영상 (16분 33초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-7-v1.html): 한쪽 끝을 영에 맞추고, 다른 쪽 끝의 숫자를 읽으면 길이를 알 수 있어요. 클립으로도 재고, 자로도 재고, 먼저 생각해 보기도 해요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 5학년 7단원 「길이」 — 쉬운 영상 (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-7-easy-v1.html): 다른 쪽 끝의 숫자를 읽으면 몇 센티미터인지 알아요. 짧고 천천히.
 - [5~6학년군 5학년 7단원 「길이」 — 주제 영상 ① 클립으로 길이 재기 (4분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-7-t1-v1.html): 클립을 틈 없이 이어 놓아요. 몇 개인지 세요.
