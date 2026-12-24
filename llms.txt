@@ -831,6 +831,13 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [3~4학년군 4학년 6단원 「분류하기」 — 단원 전체 영상 (15분 7초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-6-v1.html): 색이나 모양이나 크기를 보고 나누어요. 나눈 다음에 세어요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [3~4학년군 4학년 6단원 「분류하기」 — 쉬운 영상 (1분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-6-easy-v1.html): 색만 보고 나누어요. 짧고 천천히.
+- [3~4학년군 4학년 6단원 「분류하기」 — 주제 영상 ① 색으로 나눈 것 (4분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-6-t1-v1.html): 두 바구니를 비교해요. 무엇이 다를까요? 색이 달라요. 기준은, 색이에요.
+- [3~4학년군 4학년 6단원 「분류하기」 — 주제 영상 ② 모양으로 나눈 것 (4분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-6-t2-v1.html): 두 바구니를 비교해요. 무엇이 다를까요? 모양이 달라요. 기준은, 모양이에요.
+- [3~4학년군 4학년 6단원 「분류하기」 — 주제 영상 ③ 크기로 나눈 것 (4분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-6-t3-v1.html): 두 바구니를 비교해요. 무엇이 다를까요? 크기가 달라요. 기준은, 크기예요.
+- [3~4학년군 4학년 6단원 「분류하기」 — 주제 영상 ④ 색으로 분류하기 (4분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-6-t4-v1.html): 기준을, 먼저 정해요. 기준은, 색이에요. 하나씩, 색을 보고 넣어요.
+- [3~4학년군 4학년 6단원 「분류하기」 — 주제 영상 ⑤ 모양으로 분류하기 (4분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-6-t5-v1.html): 기준을, 먼저 정해요. 기준은, 모양이에요. 하나씩, 모양을 보고 넣어요.
+- [3~4학년군 4학년 6단원 「분류하기」 — 주제 영상 ⑥ 크기로 분류하기 (4분 54초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-6-t6-v1.html): 기준을, 먼저 정해요. 기준은, 크기예요. 하나씩, 크기를 보고 넣어요.
+- [3~4학년군 4학년 6단원 「분류하기」 — 주제 영상 ⑦ 나누고 세어 봐요 (5분 27초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-6-t7-v1.html): 나눈 다음에는, 하나씩 세어요. 바구니가 바뀌면, 다시 하나부터 세어요.
 - [3~4학년군 4학년 5단원 「비교하기」 — 단원 전체 영상 (14분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-v1.html): 물건을 비교해요. 둘은 더, 셋은 가장이에요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [3~4학년군 4학년 5단원 「비교하기」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-easy-v1.html): 크기와 길이만, 둘만 비교해요. 짧고 천천히.
 - [3~4학년군 4학년 5단원 「비교하기」 — 주제 영상 ① 크기 비교하기 (4분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-t1-v1.html): 토끼 인형 둘을 나란히 놓아요. 이 토끼가, 더 커요. 이 토끼는, 더 작아요.
