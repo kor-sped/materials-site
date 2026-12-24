@@ -831,6 +831,13 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [5~6학년군 5학년 6단원 「시계」 — 단원 전체 영상 (17분 33초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-v1.html): 긴바늘이 십이에 있으면 몇 시, 육에 있으면 몇 시 삼십 분이에요. 바늘 시계와 숫자 시계를 읽고, 만들고, 하루 계획도 짜요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 5학년 6단원 「시계」 — 쉬운 영상 (1분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-easy-v1.html): 짧은바늘을 보면 몇 시인지 알아요. 짧고 천천히.
+- [5~6학년군 5학년 6단원 「시계」 — 주제 영상 ① 바늘 시계와 숫자 시계 (5분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-t1-v1.html): 바늘이 있으면 바늘 시계. 숫자만 나오면 숫자 시계.
+- [5~6학년군 5학년 6단원 「시계」 — 주제 영상 ② 몇 시 읽기 (4분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-t2-v1.html): 긴바늘이 십이에 있으면, 몇 시. 짧은바늘을 읽어요.
+- [5~6학년군 5학년 6단원 「시계」 — 주제 영상 ③ 몇 시 나타내기 (5분 23초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-t3-v1.html): 먼저 긴바늘을 십이에. 다음은 짧은바늘을 놓아요.
+- [5~6학년군 5학년 6단원 「시계」 — 주제 영상 ④ 몇 시 30분 읽기 (5분 6초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-t4-v1.html): 긴바늘이 육에 있으면, 삼십 분. 지나온 수를 읽어요.
+- [5~6학년군 5학년 6단원 「시계」 — 주제 영상 ⑤ 몇 시 30분 나타내기 (5분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-t5-v1.html): 먼저 몇 시를 만들어요. 긴바늘을 육까지 돌려요.
+- [5~6학년군 5학년 6단원 「시계」 — 주제 영상 ⑥ 숫자 시계와 바늘 시계 짝짓기 (4분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-t6-v1.html): 모양은 달라도, 똑같은 시계예요.
+- [5~6학년군 5학년 6단원 「시계」 — 주제 영상 ⑦ 하루 계획 짜기 (5분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-6-t7-v1.html): 할 일을 고르고, 시계를 맞춰요. 내 계획에는 정답이 없어요.
 - [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 단원 전체 영상 (19분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-v1.html): 빈칸을 보고, 이어 세고, 계산기를 눌러요. 어떻게 해도 답은 같아요. 내가 하기 쉬운 방법을 골라요. 더 왔으면 더하기, 갔으면 빼기예요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 쉬운 영상 (1분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-easy-v1.html): 여덟에서 한 칸, 또 한 칸 가면 열. 짧고 천천히.
 - [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 주제 영상 ① 모으기와 가르기로 10 (4분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-t1-v1.html): 갈라도, 다시 모으면 열 개예요.
