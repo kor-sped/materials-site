@@ -831,6 +831,13 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [3~4학년군 4학년 5단원 「비교하기」 — 단원 전체 영상 (14분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-v1.html): 물건을 비교해요. 둘은 더, 셋은 가장이에요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [3~4학년군 4학년 5단원 「비교하기」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-easy-v1.html): 크기와 길이만, 둘만 비교해요. 짧고 천천히.
+- [3~4학년군 4학년 5단원 「비교하기」 — 주제 영상 ① 크기 비교하기 (4분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-t1-v1.html): 토끼 인형 둘을 나란히 놓아요. 이 토끼가, 더 커요. 이 토끼는, 더 작아요.
+- [3~4학년군 4학년 5단원 「비교하기」 — 주제 영상 ② 셋의 크기 (4분 54초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-t2-v1.html): 셋을 비교할 때는, 가장이라고 말해요. 가장 커요. 가장 작아요.
+- [3~4학년군 4학년 5단원 「비교하기」 — 주제 영상 ③ 길이 비교하기 (4분 32초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-t3-v1.html): 한쪽 끝을 똑같이 맞춰요. 반대쪽 끝을 봐요. 더 길어요. 더 짧아요.
+- [3~4학년군 4학년 5단원 「비교하기」 — 주제 영상 ④ 셋의 길이 (4분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-t4-v1.html): 셋 모두, 한쪽 끝을 맞춰요. 가장 길어요. 가장 짧아요.
+- [3~4학년군 4학년 5단원 「비교하기」 — 주제 영상 ⑤ 무게 비교하기 (4분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-t5-v1.html): 무게는 보기만 해서는 몰라요. 두 손에 하나씩 들어 봐요. 힘이 더 드는 쪽이, 더 무거워요.
+- [3~4학년군 4학년 5단원 「비교하기」 — 주제 영상 ⑥ 저울로 비교하기 (4분 45초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-t6-v1.html): 저울이 내려간 쪽이, 더 무거워요. 크다고, 언제나 무거운 것은 아니에요.
+- [3~4학년군 4학년 5단원 「비교하기」 — 주제 영상 ⑦ 셋의 무게 (4분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-5-t7-v1.html): 둘씩, 저울에 올려 봐요. 가장 무거워요. 가장 가벼워요.
 - [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 단원 전체 영상 (17분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-v1.html): 더하고 빼요. 하나도 없으면 0이에요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 쉬운 영상 (1분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-easy-v1.html): 5 더하기 1과 2 빼기 2만 해요. 짧고 천천히.
 - [3~4학년군 4학년 4단원 「덧셈과 뺄셈(2)」 — 주제 영상 ① 모으기와 가르기 (5분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-4-4-t1-v1.html): 도토리를 한 접시에 모아요. 두 접시로 갈라요. 다시 모으면 언제나 같아요.
