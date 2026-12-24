@@ -831,6 +831,13 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [5~6학년군 5학년 2단원 「덧셈과 뺄셈(1)」 — 단원 전체 영상 (16분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-2-v1.html): 열 칸 판의 빈칸을 세면, 함께 열이 되는 짝꿍을 알아요. 더 오면 더하기, 가면 빼기예요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 5학년 2단원 「덧셈과 뺄셈(1)」 — 쉬운 영상 (1분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-2-easy-v1.html): 빈칸에 하나를 놓으면 열 개예요. 짧고 천천히.
+- [5~6학년군 5학년 2단원 「덧셈과 뺄셈(1)」 — 주제 영상 ① 모아서 10 만들기 (4분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-2-t1-v1.html): 한곳에 모으면, 판이 다 차요. 일곱 개와 세 개를 모으면, 열 개예요.
+- [5~6학년군 5학년 2단원 「덧셈과 뺄셈(1)」 — 주제 영상 ② 10을 가르기 (4분 37초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-2-t2-v1.html): 열 개를, 둘로 갈라요. 어떻게 갈라도, 다시 모으면 열 개예요.
+- [5~6학년군 5학년 2단원 「덧셈과 뺄셈(1)」 — 주제 영상 ③ 빈칸을 채워 10 만들기 (4분 37초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-2-t3-v1.html): 빈칸이 몇 개인지, 봐요. 빈칸을 채우면, 열 개예요.
+- [5~6학년군 5학년 2단원 「덧셈과 뺄셈(1)」 — 주제 영상 ④ 10이 되는 짝꿍 수 (4분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-2-t4-v1.html): 함께 열이 되는 두 수가, 짝꿍이에요. 빈칸을 세면, 짝꿍을 알아요.
+- [5~6학년군 5학년 2단원 「덧셈과 뺄셈(1)」 — 주제 영상 ⑤ 합이 10인 덧셈 (4분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-2-t5-v1.html): 더 오면, 더하기. 한곳에 모아도, 더하기예요. 6 더하기 4는, 10.
+- [5~6학년군 5학년 2단원 「덧셈과 뺄셈(1)」 — 주제 영상 ⑥ 10에서 빼는 뺄셈 (4분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-2-t6-v1.html): 가면, 빼기. 남은 것만 세어요. 10 빼기 4는, 6.
+- [5~6학년군 5학년 2단원 「덧셈과 뺄셈(1)」 — 주제 영상 ⑦ 짝꿍 하나로 더하기와 빼기 (4분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-2-t7-v1.html): 짝꿍을 알면, 더하기도 빼기도 해요. 모으면 더하기, 가면 빼기예요.
 - [5~6학년군 5학년 1단원 「50까지의 수」 — 단원 전체 영상 (16분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-1-v1.html): 블록 열 개를 이으면 한 묶음, 십이에요. 묶음부터 보고 낱개를 봐요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 5학년 1단원 「50까지의 수」 — 쉬운 영상 (1분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-1-easy-v1.html): 열 개를 이으면 한 묶음, 십이에요. 짧고 천천히.
 - [5~6학년군 5학년 1단원 「50까지의 수」 — 주제 영상 ① 9보다 1 큰 수, 10 (4분 32초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-1-t1-v1.html): 아홉에 하나 더, 열이에요. 숫자로는, 십이에요.
