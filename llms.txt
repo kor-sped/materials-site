@@ -831,6 +831,14 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 단원 전체 영상 (19분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-v1.html): 빈칸을 보고, 이어 세고, 계산기를 눌러요. 어떻게 해도 답은 같아요. 내가 하기 쉬운 방법을 골라요. 더 왔으면 더하기, 갔으면 빼기예요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 쉬운 영상 (1분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-easy-v1.html): 여덟에서 한 칸, 또 한 칸 가면 열. 짧고 천천히.
+- [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 주제 영상 ① 모으기와 가르기로 10 (4분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-t1-v1.html): 갈라도, 다시 모으면 열 개예요.
+- [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 주제 영상 ② 빈칸 보기와 이어 세기로 더하기 (5분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-t2-v1.html): 빈칸을 채우면 열. 이어 세도 열.
+- [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 주제 영상 ③ 계산기로 더하기 (4분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-t3-v1.html): 먼저, 지우기를 눌러요. 단추를 차례대로 눌러요.
+- [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 주제 영상 ④ 남은 것 보기와 거꾸로 세기로 빼기 (5분 6초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-t4-v1.html): 빼고, 남은 것만 세어요. 뒤로 한 칸씩, 거꾸로 세어요.
+- [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 주제 영상 ⑤ 계산기로 빼기 (4분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-t5-v1.html): 십은, 단추를 두 번 눌러요. 먼저 일, 다음은 영.
+- [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 주제 영상 ⑥ 여러 가지 방법으로 더하고 빼기 (5분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-t6-v1.html): 어떻게 해도, 답은 같아요. 내가 하기 쉬운 방법을 골라요.
+- [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 주제 영상 ⑦ 더하는 이야기 문제 (4분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-t7-v1.html): 더 왔나요, 갔나요? 더 왔으면, 더하기예요.
+- [5~6학년군 5학년 5단원 「덧셈과 뺄셈(2)」 — 주제 영상 ⑧ 빼는 이야기 문제 (4분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-5-t8-v1.html): 더 왔나요, 갔나요? 갔으면, 빼기예요.
 - [5~6학년군 5학년 4단원 「규칙 찾기(1)」 — 단원 전체 영상 (20분 19초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-4-v1.html): 똑같이 되풀이되면 규칙이에요. 규칙을 알면 다음 것을 알아요. 규칙대로 꿰고, 매달고, 칠하고, 찍어요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 5학년 4단원 「규칙 찾기(1)」 — 쉬운 영상 (1분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-4-easy-v1.html): 빨강, 빨강, 노랑. 다음 구슬을 찾아요. 짧고 천천히.
 - [5~6학년군 5학년 4단원 「규칙 찾기(1)」 — 주제 영상 ① 물체에서 규칙 찾기 (4분 49초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-5-4-t1-v1.html): 똑같이 되풀이되면, 규칙이에요. 처음부터, 하나씩 짚어 봐요.
