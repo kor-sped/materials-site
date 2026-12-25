@@ -178,12 +178,12 @@
 - [1~2학년군 2학년 8단원 「읽는 재미를 찾아보아요」 — 주제 영상 ⑤ 화살표 읽고 따라가기 (4분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-8-t5-v1.html): 화살표가 가리키는 쪽으로 가요.
 - [1~2학년군 2학년 8단원 「읽는 재미를 찾아보아요」 — 주제 영상 ⑥ 움직임 그림 읽기 (4분 24초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-8-t6-v1.html): 그림을 읽고 그대로 움직여요.
 - [1~2학년군 2학년 8단원 「읽는 재미를 찾아보아요」 — 주제 영상 ⑦ 그림 간판 읽기 (4분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-2-8-t7-v1.html): 간판을 읽으면 무슨 가게인지 알아요.
-- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 영상 (8분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-v1.html): 소리를 듣고 낱말 하나로 말해요. 짚어도 좋아요. 자막이 있어요.
+- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 영상 (8분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-v2.html): 소리를 듣고 낱말 하나로 말해요. 짚어도 좋아요. 자막이 있어요.
 - [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 쉬운 영상 (1분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-easy-v1.html): 멍멍, 강아지. 빵빵, 자동차. 짧고 천천히.
-- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 주제 영상 ① 소리 흉내 내고 낱말 말하기 (4분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-t1-v1.html): 소리를 흉내 내고 낱말로 말해요.
-- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 주제 영상 ② 소리 듣고 물건 이름 말하기 (5분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-t2-v1.html): 소리를 듣고 물건 이름을 말해요.
-- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 주제 영상 ③ 이름 듣고 대답하기 (4분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-t3-v1.html): 내 이름을 들으면 대답해요.
-- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 주제 영상 ④ 좋아하는 것과 마음 말하기 (4분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-t4-v1.html): 좋아하는 것과 마음을 낱말로 말해요.
+- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 주제 영상 ① 소리 흉내 내고 낱말 말하기 (4분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-t1-v2.html): 소리를 흉내 내고 낱말로 말해요.
+- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 주제 영상 ② 소리 듣고 물건 이름 말하기 (5분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-t2-v2.html): 소리를 듣고 물건 이름을 말해요.
+- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 주제 영상 ③ 이름 듣고 대답하기 (4분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-t3-v2.html): 내 이름을 들으면 대답해요.
+- [3~4학년군 3학년 1단원 「소리로 여는 하루」 — 주제 영상 ④ 좋아하는 것과 마음 말하기 (4분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-1-t4-v2.html): 좋아하는 것과 마음을 낱말로 말해요.
 - [3~4학년군 3학년 2단원 「이렇게 해 보아요」 — 영상 (8분 19초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-2-v1.html): 말을 잘 듣고 들은 대로 해요. 짚어도 좋아요. 자막이 있어요.
 - [3~4학년군 3학년 2단원 「이렇게 해 보아요」 — 쉬운 영상 (1분 24초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-2-easy-v1.html): 앉아요. 손을 들어요. 짧고 천천히.
 - [3~4학년군 3학년 2단원 「이렇게 해 보아요」 — 주제 영상 ① 낱말 듣고 물건이나 사람 찾기 (4분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-2-t1-v1.html): 낱말을 듣고 물건과 사람을 찾아요.
