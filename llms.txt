@@ -831,6 +831,15 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [5~6학년군 6학년 9단원 「공간」 — 단원 전체 영상 (19분 59초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-9-v1.html): 교실과 동네에서 어디에 있는지 찾아요. 칸을 세고, 화살표를 따라가요. 자막이 있어요.
 - [5~6학년군 6학년 9단원 「공간」 — 쉬운 영상 (2분 15초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-9-easy-v1.html): 손이 닿으면 가까워요. 안 닿으면 멀어요. 짧고 천천히.
+- [5~6학년군 6학년 9단원 「공간」 — 주제 영상 ① 교실에서 어디에 있을까요 (5분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-9-t1-v1.html): 큰 곳을 먼저, 작은 곳을 이어서 말해요.
+- [5~6학년군 6학년 9단원 「공간」 — 주제 영상 ② 가까워요, 멀어요 (5분 23초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-9-t2-v1.html): 칸이 적으면 가까워요. 칸이 많으면 멀어요.
+- [5~6학년군 6학년 9단원 「공간」 — 주제 영상 ③ 교실이 지도가 돼요 (5분 7초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-9-t3-v1.html): 위에서 본 것을 작게 그리면, 지도예요.
+- [5~6학년군 6학년 9단원 「공간」 — 주제 영상 ④ 지도에서 친구 집과 우체국 찾기 (5분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-9-t4-v1.html): 화살표를, 하나씩 따라가요.
+- [5~6학년군 6학년 9단원 「공간」 — 주제 영상 ⑤ 소방서 · 카페 · 영화관 찾기 (5분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-9-t5-v1.html): 화살표가 셋이어도, 하나씩 가요.
+- [5~6학년군 6학년 9단원 「공간」 — 주제 영상 ⑥ 영화관에서 자리 찾기 (5분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-9-t6-v1.html): 줄을 먼저, 번호는 다음에 찾아요.
+- [5~6학년군 6학년 9단원 「공간」 — 주제 영상 ⑦ 물건 배달하기 · 옮기기 (5분 12초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-9-t7-v1.html): 갈 곳을 먼저 보고, 칸을 세며 옮겨요.
+- [5~6학년군 6학년 9단원 「공간」 — 주제 영상 ⑧ 카페의 물건 옮기기 (5분 15초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-9-t8-v1.html): 놓여 있는 것을 먼저 보고, 그 옆에 놓아요.
+- [5~6학년군 6학년 9단원 「공간」 — 주제 영상 ⑨ 여행 지도 만들기 (5분 7초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-9-t9-v1.html): 고르고, 놓고, 화살표로 이어요.
 - [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 단원 전체 영상 (22분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-v1.html): 묶음을 놓고, 숫자판을 뛰고, 계산기를 눌러요. 내가 하기 쉬운 방법을 골라요. 자막이 있어요.
 - [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 쉬운 영상 (2분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-easy-v1.html): 두 상자에 한 상자를 더 가져와요. 삼십이에요. 짧고 천천히.
 - [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 주제 영상 ① 상자를 더 가져와요, 모두 얼마일까요 (5분 27초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-t1-v1.html): 더 가져오면, 더하기. 십, 이십, 삼십. 모두 세어요.
