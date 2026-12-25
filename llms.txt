@@ -514,6 +514,10 @@
 - [1학년 1학기 2단원 「받침이 있는 글자를 읽어요」 — 쉬운 영상 (2분 5초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-2-easy-v1.html): 글자 아래를 봐요! 입술을 닫는 받침, 코로 울리는 받침. 짧고 천천히.
 - [1학년 2학기 2단원 「낱말을 정확하게 읽어요」 — 단원 전체 영상 (15분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-2-v1.html): 닭이는 '달기'로 읽어요! 받침 뒤에 이응이 오면 받침이 이사 가요. 쓸 때는 글자대로. 15분 영상, 자막이 있어요.
 - [1학년 2학기 2단원 「낱말을 정확하게 읽어요」 — 쉬운 영상 (2분 5초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-2-easy-v1.html): 받침 뒤에 이응이 오면 받침이 이사 가요! 닭이 → 달기. 짧고 천천히.
+- [1학년 2학기 2단원 「낱말을 정확하게 읽어요」 — 주제 영상 ① 받침 자리에 둘이 와요 (5분 40초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-2-t1-v1.html): 받침 칸에 둘이 올 수 있어요. 서로 다른 둘은, 겹받침이에요.
+- [1학년 2학기 2단원 「낱말을 정확하게 읽어요」 — 주제 영상 ② 겹받침, 하나만 소리 나요 (5분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-2-t2-v1.html): 받침은 둘, 소리는 하나! 닭은 [닥]으로 읽어요.
+- [1학년 2학기 2단원 「낱말을 정확하게 읽어요」 — 주제 영상 ③ 뒤에 이응이 오면 이사 가요 (5분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-2-t3-v1.html): 닭이는 [달기]로 읽어요. 오른쪽 받침이 이사 가요!
+- [1학년 2학기 2단원 「낱말을 정확하게 읽어요」 — 주제 영상 ④ 많아요, 싫어요 (5분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-2-t4-v1.html): 히읗은 숨고, 왼쪽 받침이 이사 가요. 많아요는 [마나요]!
 - [1학년 1학기 한글 놀이 「한글 놀이마당」 — 단원 전체 영상 (14분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-0-v1.html): 선을 긋고, 손뼉을 치고, 몸으로 글자를 만들어요! 모음자 · 자음자의 이름과 소리. 자막이 있어요.
 - [1학년 1학기 한글 놀이 「한글 놀이마당」 — 쉬운 영상 (1분 49초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-0-easy-v1.html): 아 · 오, 기역 · 니은 · 미음! 합쳐서 가 · 나 · 모를 읽어요. 짧고 천천히.
 - [1학년 1학기 1단원 「글자를 만들어요」 — 단원 전체 영상 (12분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-1-v1.html): 자음자와 모음자가 짝을 지으면 글자가 돼요! 그, 아, 가! 12분 영상, 자막이 있어요.
@@ -772,6 +776,7 @@
 - [AI, 바르게 써요 학습지 — 해보기 12 · 배운 것 · 측정 2(AI 답 확인하기 · 괜찮아요/안 돼요) · 부록 종이 AI 답 카드 (16장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%84%9C-%EC%A3%BC%EC%A0%9C-%EA%B5%AD%EC%96%B4/AI-%EB%B0%94%EB%A5%B4%EA%B2%8C-%EC%8D%A8%EC%9A%94-%ED%95%99%EC%8A%B5%EC%A7%80-v3.html): AI 답이 맞는지 물음 넷으로 확인하고, 괜찮은 쓰기와 안 되는 쓰기를 골라요. 실제 AI 대신 종이 AI 답 카드로도 할 수 있어요.
 - [받침이 옆 칸으로 넘어가요 — 낱말에서 글까지 영상 (10분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-sound-over-v1.html): 받침이 옆 칸으로 넘어가요! 낱말부터 글까지 이어서 읽어요. 10분 영상, 자막이 있어요.
 - [받침이 넘어가요 — 쉬운 영상 (1분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-sound-over-easy-v1.html): 받침이 옆 칸으로 넘어가요! 짧고 천천히.
+- [교과의 말 — ‘겹받침’은 어떤 받침일까? (1분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-double-batchim-v1.html): 서로 다른 둘이 온 받침을, 겹받침이라고 해요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
