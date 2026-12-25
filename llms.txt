@@ -249,11 +249,11 @@
 - [3~4학년군 4학년 3단원 「이리저리 글자 여행」 — 주제 영상 ① 자음자와 모음자 찾기 (4분 54초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-3-t1-v1.html): 긴 막대를 먼저 찾아요. 긴 막대는 주황 모음자, 나머지는 파란 자음자예요.
 - [3~4학년군 4학년 3단원 「이리저리 글자 여행」 — 주제 영상 ② 여러 가지 재료로 글자 만들기 (4분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-3-t2-v1.html): 만들 모양을 보고 알맞은 재료를 골라 글자를 만들어요.
 - [3~4학년군 4학년 3단원 「이리저리 글자 여행」 — 주제 영상 ③ 같은 글자 따라 만들기 (4분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-3-t3-v1.html): 본보기를 보고, 똑같이 놓고, 나란히 두고 비교해요. 다르면 고쳐요.
-- [3~4학년군 4학년 4단원 「소리 내어 읽어요」 — 영상 (9분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-4-v1.html): 있는 곳과 마음에 맞는 목소리로 읽어요. 빈칸에 알맞은 낱말을 찾아 읽어요. 생활 속 낱말의 뜻을 알아요. 자막이 있어요.
-- [3~4학년군 4학년 4단원 「소리 내어 읽어요」 — 쉬운 영상 (1분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-4-easy-v1.html): 기쁘게, 슬프게, 작게! 마음에 맞는 목소리로 읽어요. 짧고 천천히.
-- [3~4학년군 4학년 4단원 「소리 내어 읽어요」 — 주제 영상 ① 알맞은 목소리로 실감 나게 읽기 (4분 54초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-4-t1-v1.html): 글을 봐요. 그림 속 마음을 생각해요. 마음에 맞는 목소리로 읽어요.
-- [3~4학년군 4학년 4단원 「소리 내어 읽어요」 — 주제 영상 ② 이야기에서 알맞은 낱말 찾아 읽기 (4분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-4-t2-v1.html): 빈칸 앞뒤 말을 읽어요. 그림을 봐요. 낱말을 넣고 다시 읽어요.
-- [3~4학년군 4학년 4단원 「소리 내어 읽어요」 — 주제 영상 ③ 생활 속 낱말 읽고 뜻 알기 (4분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-4-t3-v1.html): 낱말을 읽어요. 무엇을 할지 말해요. 바르게 해요.
+- [3~4학년군 4학년 4단원 「소리 내어 읽어요」 — 영상 (9분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-4-v2.html): 있는 곳과 마음에 맞는 목소리로 읽어요. 빈칸에 알맞은 낱말을 찾아 읽어요. 생활 속 낱말의 뜻을 알아요. 자막이 있어요.
+- [3~4학년군 4학년 4단원 「소리 내어 읽어요」 — 쉬운 영상 (1분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-4-easy-v2.html): 기쁘게, 슬프게, 작게! 마음에 맞는 목소리로 읽어요. 짧고 천천히.
+- [3~4학년군 4학년 4단원 「소리 내어 읽어요」 — 주제 영상 ① 알맞은 목소리로 실감 나게 읽기 (4분 54초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-4-t1-v2.html): 글을 봐요. 그림 속 마음을 생각해요. 마음에 맞는 목소리로 읽어요.
+- [3~4학년군 4학년 4단원 「소리 내어 읽어요」 — 주제 영상 ② 이야기에서 알맞은 낱말 찾아 읽기 (4분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-4-t2-v2.html): 빈칸 앞뒤 말을 읽어요. 그림을 봐요. 낱말을 넣고 다시 읽어요.
+- [3~4학년군 4학년 4단원 「소리 내어 읽어요」 — 주제 영상 ③ 생활 속 낱말 읽고 뜻 알기 (4분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-4-t3-v2.html): 낱말을 읽어요. 무엇을 할지 말해요. 바르게 해요.
 - [3~4학년군 4학년 5단원 「숨은 뜻을 찾아요」 — 영상 (8분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-5-v1.html): 사진에서 상징을 만들어요. 생활 속 상징의 숨은 뜻을 찾아요. 그림 낱말을 만들어요. 자막이 있어요.
 - [3~4학년군 4학년 5단원 「숨은 뜻을 찾아요」 — 쉬운 영상 (1분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-5-easy-v1.html): 빨간 빗금은 하지 마세요. 노란 세모는 조심해요. 초록 네모는 안전한 곳. 짧고 천천히.
 - [3~4학년군 4학년 5단원 「숨은 뜻을 찾아요」 — 주제 영상 ① 사진을 그림으로 나타내며 상징의 뜻 알기 (4분 45초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-5-t1-v1.html): 사진을 봐요. 중요한 모양만 남겨요. 간단하게 그리면 상징이 돼요.
