@@ -831,6 +831,14 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 단원 전체 영상 (22분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-v1.html): 묶음을 놓고, 숫자판을 뛰고, 계산기를 눌러요. 내가 하기 쉬운 방법을 골라요. 자막이 있어요.
 - [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 쉬운 영상 (2분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-easy-v1.html): 두 상자에 한 상자를 더 가져와요. 삼십이에요. 짧고 천천히.
+- [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 주제 영상 ① 상자를 더 가져와요, 모두 얼마일까요 (5분 27초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-t1-v1.html): 더 가져오면, 더하기. 십, 이십, 삼십. 모두 세어요.
+- [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 주제 영상 ② 묶음을 놓고, 숫자판을 뛰어 더하기 (5분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-t2-v1.html): 한 줄은, 한 묶음. 아래로 뛰어요.
+- [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 주제 영상 ③ 계산기로 몇십 더하기 (5분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-t3-v1.html): 지우기부터. 몇십은, 영까지 눌러요.
+- [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 주제 영상 ④ 나누어 줘요, 남은 것은 얼마일까요 (5분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-t4-v1.html): 나누어 주면, 빼기. 남은 것만 세어요.
+- [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 주제 영상 ⑤ 묶음을 덜고, 숫자판을 거꾸로 뛰어 빼기 (5분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-t5-v1.html): 한 줄은, 한 묶음. 위로 뛰어요.
+- [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 주제 영상 ⑥ 계산기로 몇십 빼기 (5분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-t6-v1.html): 빼면, 처음보다 적어져요.
+- [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 주제 영상 ⑦ 하기 쉬운 방법을 골라 더하고 빼기 (5분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-t7-v1.html): 쉬운 방법은, 사람마다 달라요. 답은 같아요.
+- [5~6학년군 6학년 8단원 「몇십의 덧셈과 뺄셈(2)」 — 주제 영상 ⑧ 생활 속 더하기 · 빼기 문제 (5분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-8-t8-v1.html): 더 왔나요, 갔나요? 먼저 봐요.
 - [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 단원 전체 영상 (20분 15초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-v1.html): 세 가지가 되풀이돼요. 규칙을 찾고, 규칙대로 놓고 꾸며요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 쉬운 영상 (1분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-easy-v1.html): 빨강, 노랑, 파랑. 풍선이 되풀이돼요. 다음 풍선을 찾아요. 짧고 천천히.
 - [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 주제 영상 ① 세 가지 색 규칙으로 물건 놓기 (5분 11초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-t1-v1.html): 파랑, 빨강, 노랑. 다 나오면, 처음으로 돌아가요.
