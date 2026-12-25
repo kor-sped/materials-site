@@ -831,6 +831,14 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 단원 전체 영상 (21분 8초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-v2.html): 가격표를 읽어요. 지폐를 내고 물건을 사요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 쉬운 영상 (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-easy-v2.html): 가격표를 봐요. 같은 지폐를 내요. 짧고 천천히.
+- [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 주제 영상 ① 구천 원까지 세어요 (5분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-t1-v1.html): 오천부터, 이어서 세어요.
+- [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 주제 영상 ② 만 원과 만 오천 원 (5분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-t2-v1.html): 만을 먼저 읽고, 뒤를 이어서 읽어요.
+- [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 주제 영상 ③ 만 구천 원까지 세어요 (5분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-t3-v1.html): 큰돈부터 놓고, 만부터 세어요.
+- [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 주제 영상 ④ 가격표를 읽어요 (5분 8초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-t4-v1.html): 숫자를 찾고, 쉼표는 읽지 않아요.
+- [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 주제 영상 ⑤ 같으면 살 수 있어요 (5분 24초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-t5-v1.html): 가격과 돈이 같으면, 살 수 있어요.
+- [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 주제 영상 ⑥ 몇천 원으로 물건과 음식 사기 (5분 40초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-t6-v1.html): 읽어요, 놓아요, 다시 세어 보고 내요.
+- [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 주제 영상 ⑦ 만 몇천 원으로 기념품과 옷 사기 (5분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-t7-v1.html): 만 원부터 놓고, 이어서 세어요.
+- [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 주제 영상 ⑧ 가게에서 스스로 사요 (5분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-t8-v1.html): 정해요, 알려요, 내요, 인사해요.
 - [5~6학년군 6학년 5단원 「들이」 — 단원 전체 영상 (19분 15초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-v1.html): 통에 물을 가득 부어요. 1 L로 재어 봐요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 6학년 5단원 「들이」 — 쉬운 영상 (1분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-easy-v1.html): 물을 부어요. 가득 찼어요. 짧고 천천히.
 - [5~6학년군 6학년 5단원 「들이」 — 주제 영상 ① 가득 부어요 (5분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-t1-v1.html): 맨 위까지 차면, 가득이에요.
