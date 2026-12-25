@@ -831,6 +831,15 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [5~6학년군 6학년 2단원 「몇십의 덧셈과 뺄셈(1)」 — 단원 전체 영상 (19분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-2-v1.html): 묶음끼리 더하고, 묶음끼리 빼요. 블록을 놓고, 위아래로 써요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 6학년 2단원 「몇십의 덧셈과 뺄셈(1)」 — 쉬운 영상 (2분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-2-easy-v1.html): 한 묶음에 한 묶음을 더 놓아요. 이십이에요. 짧고 천천히.
+- [5~6학년군 6학년 2단원 「몇십의 덧셈과 뺄셈(1)」 — 주제 영상 ① 모으고 더 오면, 더하기 (4분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-2-t1-v1.html): 모으면, 더하기. 더 가져오면, 더하기.
+- [5~6학년군 6학년 2단원 「몇십의 덧셈과 뺄셈(1)」 — 주제 영상 ② 블록으로 몇십 더하기 (4분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-2-t2-v1.html): 묶음을 놓고, 더 놓고, 모두 세어요.
+- [5~6학년군 6학년 2단원 「몇십의 덧셈과 뺄셈(1)」 — 주제 영상 ③ 묶음 수로 더하기 (4분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-2-t3-v1.html): 다섯에 셋은 여덟. 묶음도, 여덟.
+- [5~6학년군 6학년 2단원 「몇십의 덧셈과 뺄셈(1)」 — 주제 영상 ④ 위아래로 써서 더하기 (4분 40초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-2-t4-v1.html): 낱개는, 없어요. 영을 써요.
+- [5~6학년군 6학년 2단원 「몇십의 덧셈과 뺄셈(1)」 — 주제 영상 ⑤ 주고 가면, 빼기 (4분 32초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-2-t5-v1.html): 나누어 주면, 빼기. 빌려주면, 빼기.
+- [5~6학년군 6학년 2단원 「몇십의 덧셈과 뺄셈(1)」 — 주제 영상 ⑥ 블록으로 몇십 빼기 (4분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-2-t6-v1.html): 묶음을 놓고, 덜어 내고, 남은 것만 세어요.
+- [5~6학년군 6학년 2단원 「몇십의 덧셈과 뺄셈(1)」 — 주제 영상 ⑦ 묶음 수로 빼기 (4분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-2-t7-v1.html): 아홉에서 다섯을 빼면 넷. 묶음도, 넷.
+- [5~6학년군 6학년 2단원 「몇십의 덧셈과 뺄셈(1)」 — 주제 영상 ⑧ 위아래로 써서 빼기 (4분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-2-t8-v1.html): 처음 묶음에서, 덜어 내요.
+- [5~6학년군 6학년 2단원 「몇십의 덧셈과 뺄셈(1)」 — 주제 영상 ⑨ 더하기와 빼기 이야기 문제 (5분 6초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-2-t9-v1.html): 더 왔으면, 더하기. 갔으면, 빼기.
 - [5~6학년군 6학년 1단원 「99까지의 수」 — 단원 전체 영상 (20분 9초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-1-v1.html): 묶음과 낱개를 세어 99까지의 수를 알아요. 어느 수가 더 큰지 비교하고, 차례대로 읽어요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 6학년 1단원 「99까지의 수」 — 쉬운 영상 (1분 57초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-1-easy-v1.html): 오십에 한 묶음을 더 놓아요. 육십이에요. 짧고 천천히.
 - [5~6학년군 6학년 1단원 「99까지의 수」 — 주제 영상 ① 60과 70을 알아봐요 (4분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-1-t1-v1.html): 앞의 다섯 묶음은 오십, 한 묶음 더 놓으면 육십이에요.
