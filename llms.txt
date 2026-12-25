@@ -831,6 +831,14 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [5~6학년군 6학년 5단원 「들이」 — 단원 전체 영상 (19분 15초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-v1.html): 통에 물을 가득 부어요. 1 L로 재어 봐요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 6학년 5단원 「들이」 — 쉬운 영상 (1분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-easy-v1.html): 물을 부어요. 가득 찼어요. 짧고 천천히.
+- [5~6학년군 6학년 5단원 「들이」 — 주제 영상 ① 가득 부어요 (5분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-t1-v1.html): 맨 위까지 차면, 가득이에요.
+- [5~6학년군 6학년 5단원 「들이」 — 주제 영상 ② 어디에 더 많이 들어갈까요 (5분 24초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-t2-v1.html): 키가 아니라, 컵을 세어 봐요.
+- [5~6학년군 6학년 5단원 「들이」 — 주제 영상 ③ 컵으로 재어요 (5분 23초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-t3-v1.html): 컵에 가득 담아, 하나씩 세어요.
+- [5~6학년군 6학년 5단원 「들이」 — 주제 영상 ④ 1 L를 알아봐요 (5분 19초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-t4-v1.html): 선까지 담으면, 일 리터예요.
+- [5~6학년군 6학년 5단원 「들이」 — 주제 영상 ⑤ 재는 세 걸음 (5분 11초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-t5-v1.html): 놓아요, 부어요, 봐요.
+- [5~6학년군 6학년 5단원 「들이」 — 주제 영상 ⑥ 몇 리터일까요 (5분 22초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-t6-v1.html): 1 L를 몇 번 부었는지 세어요.
+- [5~6학년군 6학년 5단원 「들이」 — 주제 영상 ⑦ 들이 어림하기 (5분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-t7-v1.html): 먼저 생각하고, 재어서 확인해요.
+- [5~6학년군 6학년 5단원 「들이」 — 주제 영상 ⑧ 들이를 어디에 쓸까요 (5분 23초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-5-t8-v1.html): 들이를 알면, 알맞게 담을 수 있어요.
 - [5~6학년군 6학년 4단원 「날짜와 요일」 — 단원 전체 영상 (18분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-4-v1.html): 달력을 봐요. 며칠, 무슨 요일인지 알아요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 6학년 4단원 「날짜와 요일」 — 쉬운 영상 (2분 4초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-4-easy-v1.html): 자고 일어나면, 하루가 지났어요. 짧고 천천히.
 - [5~6학년군 6학년 4단원 「날짜와 요일」 — 주제 영상 ① 하루가 지나요 (5분 4초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-4-t1-v1.html): 아침부터, 다시 아침이 올 때까지, 하루예요.
