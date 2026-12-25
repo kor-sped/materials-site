@@ -831,6 +831,14 @@
 - [10개면 0 붙이기 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-add-zero-easy-v1.html): 10개면 한 칸 가요! 짧고 천천히.
 - [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 단원 전체 영상 (20분 15초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-v1.html): 세 가지가 되풀이돼요. 규칙을 찾고, 규칙대로 놓고 꾸며요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 쉬운 영상 (1분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-easy-v1.html): 빨강, 노랑, 파랑. 풍선이 되풀이돼요. 다음 풍선을 찾아요. 짧고 천천히.
+- [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 주제 영상 ① 세 가지 색 규칙으로 물건 놓기 (5분 11초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-t1-v1.html): 파랑, 빨강, 노랑. 다 나오면, 처음으로 돌아가요.
+- [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 주제 영상 ② 세 가지 색 규칙으로 무늬 꾸미기 (5분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-t2-v1.html): 칠하기 전에, 규칙을 봐요. 초록, 노랑, 주황.
+- [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 주제 영상 ③ 작은 것, 중간 것, 큰 것 (5분 18초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-t3-v1.html): 나란히 놓고, 중간 것을 찾아요.
+- [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 주제 영상 ④ 세 가지 크기 규칙으로 물건 놓기 (5분 14초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-t4-v1.html): 큰 것 다음은, 다시 작은 것이에요.
+- [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 주제 영상 ⑤ 세 가지 크기 규칙으로 무늬 꾸미기 (5분 22초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-t5-v1.html): 색은 같고, 크기가 달라요. 작은 것, 중간 것, 큰 것.
+- [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 주제 영상 ⑥ 세 가지 모양 규칙으로 물건 놓기 (5분 16초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-t6-v1.html): 색은 같고, 모양이 달라요. 네모, 동그라미, 세모.
+- [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 주제 영상 ⑦ 세 가지 모양 규칙으로 무늬 꾸미기 (5분 23초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-t7-v1.html): 별, 달, 구름. 구름 다음은, 다시 별이에요.
+- [5~6학년군 6학년 7단원 「규칙 찾기(2)」 — 주제 영상 ⑧ 생활 속에서 규칙 찾기 (5분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-7-t8-v1.html): 생활 속에도, 규칙이 있어요. 똑같이 되풀이되면, 규칙이에요.
 - [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 단원 전체 영상 (21분 8초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-v2.html): 가격표를 읽어요. 지폐를 내고 물건을 사요. 짚거나 바라봐도 좋아요. 자막이 있어요.
 - [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 쉬운 영상 (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-easy-v2.html): 가격표를 봐요. 같은 지폐를 내요. 짧고 천천히.
 - [5~6학년군 6학년 6단원 「지폐로 물건 사기」 — 주제 영상 ① 구천 원까지 세어요 (5분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-math-6-6-t1-v1.html): 오천부터, 이어서 세어요.
