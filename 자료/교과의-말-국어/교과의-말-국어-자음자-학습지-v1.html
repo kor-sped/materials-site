@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="양식" content="MAK 학습지 새 양식 2026-09-16">
+<title>‘자음자’는 무엇일까? 학습지 — 교과의 말 · 국어</title>
+<style>
+  :root{--ink:#16323D;--ink2:#4A6272;--ink3:#8799A5;--rule:#C6D5DD;--rule2:#E3ECF0;--blue:#1F5D8C;--blue-tint:#E4EFF6;--amber:#BF860F;--amber-tint:#FAF0D9;--tint:#EFF4F7;--red:#B5432F;--red-tint:#FBEAE6;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:#DFE8ED;color:var(--ink);font-family:'Gothic A1','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:13pt;line-height:1.6;-webkit-font-smoothing:antialiased;padding:0 10px 60px;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .bar{position:sticky;top:0;z-index:50;background:rgba(223,232,237,.95);border-bottom:1px solid var(--rule);display:flex;gap:6px;align-items:center;justify-content:center;padding:8px 10px;margin:0 -10px 20px;flex-wrap:wrap;}
+  .bar button{font-family:inherit;font-size:10pt;font-weight:500;color:var(--ink);background:#fff;border:1px solid var(--rule);border-radius:2px;padding:5px 13px;cursor:pointer;}
+  .bar button:hover{background:var(--ink);color:#fff;}
+  .bar .tag{font-size:8.5pt;letter-spacing:.14em;font-weight:800;color:var(--ink3);}
+  .page{position:relative;background:#fff;width:210mm;max-width:100%;margin:0 auto 18px;padding:11mm 13mm 9mm;border:1px solid var(--rule);box-shadow:0 2px 12px rgba(22,50,61,.10);min-height:297mm;display:flex;flex-direction:column;}
+  .head{border-bottom:2px solid var(--ink);padding-bottom:5px;margin-bottom:8px;}
+  .head .eyebrow{font-size:9pt;letter-spacing:.16em;font-weight:800;color:var(--blue);}
+  .head h1{font-family:'Gowun Batang',serif;font-weight:700;font-size:19pt;line-height:1.22;letter-spacing:-.02em;margin:4px 0 4px;}
+  .head .lede{font-size:9.5pt;color:var(--ink2);}
+  .phead{display:flex;align-items:baseline;gap:8px;border-bottom:1.5px solid var(--ink);padding-bottom:3px;margin:4px 0 6px;}
+  .phead .n{font-family:'IBM Plex Mono',monospace;font-size:8.5pt;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--blue);padding:2px 8px;flex:none;}
+  .phead.m .n{background:var(--red);}
+  .phead h2{font-family:'Gowun Batang',serif;font-weight:700;font-size:13pt;letter-spacing:-.01em;}
+  .phead small{font-size:8.5pt;color:var(--ink3);font-weight:500;}
+  .rule{background:var(--tint);border-left:4px solid var(--blue);padding:6px 12px;margin:4px 0 8px;}
+  .rule.c{text-align:center;}
+  .rule .big{font-family:'Gowun Batang',serif;font-size:14pt;font-weight:700;line-height:1.4;}
+  .rule .big .one{font-size:22pt;color:var(--blue);vertical-align:-3px;}
+  .rule .ex{font-size:11pt;margin-top:3px;color:var(--ink2);}
+  .rule b{color:var(--blue);}
+  .say{color:var(--blue);font-weight:800;}
+  .note{background:var(--amber-tint);border-left:4px solid var(--amber);padding:5px 10px;margin:4px 0 6px;font-size:10pt;line-height:1.5;}
+  .note b:first-child{color:var(--amber);}
+  .warn{background:var(--red-tint);border-left:4px solid var(--red);padding:5px 10px;margin:4px 0 6px;font-size:10pt;font-weight:700;color:#7a2d20;}
+  .steps{list-style:none;counter-reset:s;margin:4px 0 8px;}
+  .steps li{counter-increment:s;position:relative;padding-left:34px;margin:0 0 6px;font-size:12pt;line-height:1.55;}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:3px;width:24px;height:24px;border:2px solid var(--blue);color:var(--blue);border-radius:50%;font-size:10pt;font-weight:800;display:flex;align-items:center;justify-content:center;}
+  .meta{font-size:14pt;font-weight:700;color:var(--ink);margin:2px 0 8px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 28px;}
+  .meta .line{display:inline-block;border-bottom:2px solid var(--ink);min-width:80px;height:26px;vertical-align:bottom;}
+  .meta .line.name{min-width:150px;}
+  .cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:10px 0 4px;}
+  .card{border:1.5px solid var(--rule);padding:10px 8px 12px;text-align:center;}
+  .card .num{font-family:'Gowun Batang',serif;font-size:44pt;font-weight:700;line-height:1;letter-spacing:.02em;}
+  .card .num .one{color:var(--blue);font-size:54pt;}
+  .card .read{font-size:20pt;font-weight:800;margin-top:6px;}
+  .card .read b{background:var(--amber-tint);padding:0 6px;}
+  .items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 10px;}
+  .items.c1{grid-template-columns:1fr;}
+  .items.c2{grid-template-columns:repeat(2,1fr);gap:0 24px;}
+  .items.c3{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px;}
+  .items.c5{grid-template-columns:repeat(5,1fr);gap:0 8px;}
+  .item{border-bottom:1.5px solid var(--rule);padding:8px 4px 8px;}
+  .item .no{font-family:'IBM Plex Mono',monospace;font-size:10pt;color:var(--ink3);display:block;}
+  .item .num{font-family:'Gowun Batang',serif;font-size:44pt;font-weight:700;line-height:1.05;display:block;letter-spacing:.02em;}
+  .item .num.s{font-size:24pt;white-space:nowrap;letter-spacing:0;}
+  .item .num .one{color:var(--blue);}
+  .item .mk{display:block;font-size:20pt;letter-spacing:.18em;color:var(--ink2);margin-top:2px;white-space:nowrap;}
+  .item .mk.x{letter-spacing:.3em;}
+  .item .hint{display:block;font-size:10pt;color:var(--ink3);}
+  .item .sub2{display:block;font-size:12pt;color:var(--ink2);}
+  .item .work{display:grid;grid-template-columns:.55fr 1fr 1fr 1fr;grid-template-rows:repeat(3,12mm);margin-top:5px;border:1.5px solid var(--rule);}
+  .item .work i{display:block;border-right:1px solid var(--rule2);border-bottom:1px solid var(--rule2);}
+  .item .work i:nth-child(4n){border-right:0;}
+  .item .work i:nth-child(n+9){border-bottom:0;border-top:1.5px solid var(--ink2);margin-top:-1px;}
+  .item .work i:nth-child(4n+1){background:var(--bg);}
+  .item .num.s.w{letter-spacing:.03em;font-size:20pt;}
+  .items.c3 .num.s.w{font-size:24pt;}
+  .item .ans{display:block;font-size:11pt;margin-top:6px;color:var(--ink2);}
+  .item .ans u{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:38px;height:16px;text-decoration:none;}
+  .item .mul{display:block;font-size:10.5pt;margin-top:4px;color:var(--ink2);}
+  .item .mul span{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:30px;text-align:center;margin:0 2px;}
+  .item.dv{padding:12px 4px 16px;}
+  .item.dv .mul{font-size:13pt;margin-top:12px;line-height:1.6;display:flex;align-items:flex-end;gap:5px;white-space:nowrap;}
+  .item.dv .mul span{flex:1 1 0;min-width:0;height:26px;margin:0;}
+  .item.dv.nm{padding:24px 4px 28px;}
+  .item.dv .ans .chk{display:flex;align-items:flex-end;gap:4px;margin-top:10px;font-size:12.5pt;white-space:nowrap;}
+  .item.dv .ans .chk u{flex:1 1 0;min-width:0;height:24px;margin:0;}
+  .item.dv .ans{font-size:14pt;margin-top:10px;line-height:2.1;}
+  .item.dv .ans u{min-width:80px;height:26px;vertical-align:bottom;margin:0 6px 0 2px;}
+  .item .sent{font-size:20pt;font-weight:700;line-height:1.4;display:block;}
+  .item .sent u{text-decoration-color:var(--blue);text-decoration-thickness:2.5px;text-underline-offset:4px;}
+  .tbl{width:100%;border-collapse:collapse;margin:6px 0 10px;font-size:11.5pt;}
+  .tbl th,.tbl td{border:1.5px solid var(--rule);padding:6px 8px;text-align:center;vertical-align:middle;}
+  .tbl th{background:var(--tint);font-size:10pt;font-weight:800;color:var(--ink2);letter-spacing:.04em;}
+  .tbl td.l{text-align:left;}
+  .tbl td.w{font-family:'Gowun Batang',serif;font-size:26pt;font-weight:700;}
+  .tbl td.j{font-family:'Gowun Batang',serif;font-size:20pt;font-weight:700;color:var(--blue);}
+  .tbl td.mk{font-size:15pt;letter-spacing:.25em;color:var(--ink2);white-space:nowrap;}
+  .tbl td.faint{color:#DCE5EA;font-size:9pt;}
+  .tbl td.cell{height:34px;}
+  .tbl td.flash{font-family:'Gowun Batang',serif;font-size:18pt;font-weight:700;}
+  .bigcards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px;}
+  .bigcard{border:2.5px dashed var(--ink3);border-radius:6px;height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .bigcard .l{font-family:'Gowun Batang',serif;font-size:140px;font-weight:700;line-height:1;}
+  .bigcard .hint{font-size:11pt;margin-top:8px;color:var(--ink2);}
+  .cut{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .cut div{border:2.5px dashed var(--ink3);border-radius:6px;padding:16px 6px;text-align:center;}
+  .cut .g{font-family:'Gowun Batang',serif;font-size:84pt;line-height:1.05;font-weight:700;}
+  .cut .h{font-size:11pt;border-top:1px solid var(--rule);margin-top:8px;padding-top:4px;color:var(--ink2);}
+  .clocks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 14px;}
+  .clock{border:1.5px solid var(--rule);padding:8px;text-align:center;}
+  .clock svg{width:100%;max-width:150px;height:auto;}
+  .clock .ans{font-size:15pt;margin-top:4px;}
+  .clock .blank{display:inline-block;border-bottom:1.5px solid var(--ink);min-width:56px;height:22px;}
+  .nc{display:grid;grid-template-columns:1fr;gap:8px;}
+  .nc>div{border:1.5px solid var(--rule);padding:6px 14px;display:flex;align-items:center;gap:16px;}
+  .nc .d{font-family:'Gowun Batang',serif;font-size:40pt;font-weight:700;min-width:64px;text-align:center;color:var(--blue);}
+  .nc .k{font-size:24pt;font-weight:800;min-width:110px;}
+  .nc .dots{font-size:16pt;letter-spacing:3px;min-width:150px;color:var(--ink2);}
+  .nc .t{font-size:13pt;color:var(--ink2);} .nc .t b{color:var(--ink);}
+  .check{border:2px solid var(--ink);padding:6px 12px;margin:8px 0;}
+  .check .it{font-size:13pt;font-weight:800;margin:5px 0;}
+  .check .it small{font-size:10.5pt;font-weight:400;color:var(--ink2);display:block;}
+  .sc{border:1.5px solid var(--rule);background:var(--tint);padding:6px 12px;margin-top:8px;font-size:10.5pt;}
+  /* 자유롭게 연습하기 — 장의 남는 여백을 채우는 흐릿한 가로줄(2026-09-17 사용자). 여백이 28mm보다 작으면 저절로 숨는다 */
+  .free{flex:1 1 0;min-height:0;position:relative;margin-top:6mm;container-type:size;}
+  .free .fl{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--amber-tint);border-left:4px solid var(--amber);padding:0 10px;font-size:10pt;font-weight:800;color:var(--amber);display:flex;align-items:center;}   /* 메모 상자와 같은 노란 띠 */
+  .free .lines{position:absolute;left:0;right:0;top:9mm;bottom:2mm;background:repeating-linear-gradient(to bottom,transparent 0 16mm,#D3DDE3 16mm 16.5mm);-webkit-print-color-adjust:exact;print-color-adjust:exact;}   /* 띠 아래 한 줄 띄고 시작, 줄 간격 16.5mm(아이들 큰 글씨) */
+  @container (max-height:32mm){.free .fl,.free .lines{display:none;}}
+  .foot{margin-top:auto;padding-top:6mm;border-top:1px solid var(--rule);padding-top:5px;font-size:9pt;color:var(--ink3);display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;}
+  .foot .brand{letter-spacing:.06em;}
+  .foot b{color:var(--ink2);}
+  @media print{body{background:#fff;padding:0}.bar{display:none}.page{border:none;box-shadow:none;margin:0;width:auto;min-height:276mm;padding:0;break-after:page;height:auto}   /* min-height: 종이를 채워야 '자유롭게 연습하기'가 남는 여백만큼 늘어난다 */.page:last-child{break-after:auto}
+    .item{padding:5px 4px}.item .num{font-size:40pt}.item .num.s{font-size:22pt}.item .num.s.w{font-size:19pt}.items.c3 .num.s.w{font-size:22pt}.item .mk{font-size:18pt}.card .num{font-size:40pt}.card .num .one{font-size:48pt}.card .read{font-size:18pt}.rule .big{font-size:18pt}.rule .big .one{font-size:28pt}.head h1{font-size:23pt}.bigcard{height:250px}.bigcard .l{font-size:120px}.cut .g{font-size:72pt}
+    @page{size:A4;margin:9mm 11mm}}
+
+  .tt{width:100%;border-collapse:collapse;margin:6px 0 4px;font-size:13pt;line-height:1.55;}   /* 교사용 장 따로 한 장 → 13pt (3-0장 2) */
+  .tt th,.tt td{border:1.5px solid var(--rule);padding:6px 9px;text-align:left;vertical-align:top;}
+  .tt th{background:var(--tint);width:28mm;font-size:12pt;font-weight:800;color:var(--ink2);white-space:nowrap;}
+  .tt small{color:var(--ink3);font-size:11pt;}
+  .head .lede{font-size:12pt;} .rule .ex{font-size:13pt;} .rule .big{font-size:17pt;}
+  .q{font-size:21pt;font-weight:800;line-height:1.45;margin:4px 0 6px;word-break:keep-all;}
+  .pics{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:6mm 12mm;margin:2mm 0 3mm;}
+  .pics figure{text-align:center;}
+  .pics figcaption{font-size:15pt;font-weight:800;color:var(--ink2);}
+  .hints{display:flex;gap:6px;align-items:stretch;margin:2px 0 6px;font-size:11pt;}
+  .hints b.l{flex:none;align-self:center;font-size:9.5pt;color:var(--amber);letter-spacing:.06em;}
+  .hints span{flex:1;border:1.5px dashed var(--amber);border-radius:4px;padding:3px 8px;color:var(--ink2);}
+  .hints span i{font-style:normal;font-weight:800;color:var(--amber);margin-right:4px;}
+  .k{margin:3mm 0 1mm;}
+  .k .lab{font-size:13pt;font-weight:800;color:var(--blue);margin-bottom:2mm;}
+  .k .wl{height:13mm;border-bottom:2px solid var(--ink2);}
+  .k .wl + .wl{margin-top:0;}
+  .k .draw{border:2px dashed var(--ink3);border-radius:6px;}
+  .k .ans{font-size:20pt;font-weight:800;display:flex;align-items:flex-end;gap:4mm;}
+  .k .ans u{flex:0 0 75mm;height:14mm;border-bottom:2.5px solid var(--ink);text-decoration:none;}
+  .k .fill{font-size:24pt;font-weight:800;line-height:2;}
+  .k .fill u{display:inline-block;min-width:22mm;height:13mm;border-bottom:2.5px solid var(--ink);vertical-align:bottom;text-decoration:none;margin:0 2mm;}
+  .k .pick{display:flex;flex-wrap:wrap;gap:6mm;justify-content:center;}
+  .k .pick span{min-width:30mm;padding:2mm 5mm;border:2px solid var(--ink);border-radius:6px;text-align:center;font-family:'Gowun Batang',serif;font-size:36pt;font-weight:700;line-height:1.2;}
+  .learn{display:grid;gap:5mm;margin:3mm 0;}
+  .learn>div{border:2px solid var(--rule);border-radius:6px;padding:4mm 3mm;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2mm;}
+  .tag{font-size:11pt;margin-top:1mm;}
+  .learn h4{font-size:14pt;font-weight:800;color:var(--blue);}
+  .learn .eq{font-family:'Gowun Batang',serif;font-size:24pt;font-weight:700;}
+  .learn .t{font-size:17pt;font-weight:700;}
+  .learn.n3 .t{font-size:13.5pt;word-break:keep-all;}
+  .learn .t b{background:var(--amber-tint);padding:0 4px;}
+  /* 한 장에 여러 문제 (자료-만들기-규칙 3-0장, 2026-12-09) */
+  .ex1{display:flex;align-items:center;gap:5mm;flex-wrap:wrap;background:var(--blue-tint);border:1.5px solid #A9C6DE;border-radius:6px;padding:2mm 4mm;margin:1mm 0 3mm;}
+  .ex1 .lb{font-size:12pt;font-weight:800;color:var(--blue);flex:none;}
+  .ex1 .fill2{font-size:16pt;font-weight:800;}
+  .ex1 .fill2 b{color:var(--blue);border-bottom:2px solid var(--blue);padding:0 2mm;}
+  .qg{display:grid;gap:4mm;margin:1mm 0 2mm;}
+  .qc{position:relative;border:1.5px solid var(--rule);border-radius:6px;padding:3mm 3mm 3mm 10mm;display:flex;flex-direction:column;align-items:center;gap:2mm;min-width:0;}
+  .qc .no{position:absolute;left:2mm;top:2mm;min-width:6mm;height:6mm;border-radius:3px;background:var(--ink);color:#fff;font-size:10pt;font-weight:800;display:flex;align-items:center;justify-content:center;}
+  .qc .fill2{font-size:20pt;font-weight:800;line-height:1.5;text-align:center;}
+  .qc .fill2 u{display:inline-block;min-width:16mm;height:12mm;border-bottom:2.5px solid var(--ink);vertical-align:bottom;text-decoration:none;margin:0 1.5mm;}
+  .qc .nums{display:flex;gap:5mm;justify-content:center;}
+  .qc .nums span{min-width:24mm;padding:1mm 4mm;border:2px solid var(--ink);border-radius:6px;text-align:center;font-family:'Gowun Batang',serif;font-size:32pt;font-weight:700;line-height:1.2;}
+  .qc .yn{font-size:16pt;font-weight:800;color:var(--ink2);}
+  .qc .yn span{display:inline-block;border:2px solid var(--ink3);border-radius:999px;padding:0 4mm;margin-left:2mm;color:var(--ink);}
+  .qc .big{font-family:'Gowun Batang',serif;font-size:34pt;font-weight:700;line-height:1;}
+  .qc .draw{align-self:stretch;border:2px dashed var(--ink3);border-radius:6px;}
+  .qc .side{display:flex;align-items:center;justify-content:center;gap:5mm;align-self:stretch;}
+  .qc .fill2.l{text-align:left;font-size:18pt;line-height:1.75;white-space:nowrap;}
+  .qc .fill2.l .yn{font-size:14pt;line-height:1.9;}
+  .qc .fill2.l u{min-width:13mm;height:10mm;}
+  .qg.c5 .qc{padding:7mm 2mm 2mm;}
+  .qg.c5 .nums span{min-width:0;padding:1mm 3mm;font-size:30pt;}
+  .rec{border:2px solid var(--ink);padding:5px 12px;margin:5mm 0 0;font-size:11pt;}
+  .rec .row{display:flex;flex-wrap:wrap;gap:3px 18px;align-items:baseline;margin:3px 0;}
+  .rec .row b{min-width:20mm;}
+  .rec small{display:block;font-size:9pt;color:var(--ink2);margin-top:2px;}
+</style>
+<!--seo-->
+<meta name="description" content="글자에서 맨 먼저 쓰는 것을, 자음자라고 해요. 글자 소를 쓸 때 맨 먼저 쓰는 ㅅ이 자음자예요. 나중에 쓰는 ㅗ와 글자 소는 자음자가 아니에요. 문제에서 자음자를 찾아 모두 동그라미 해요. 같이 해 봐요: 자음자 고르기 → 자음자에 모두 동그라미 하기. 성취기준 [2국04-01].…">
+<link rel="canonical" href="https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EA%B5%AD%EC%96%B4/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EA%B5%AD%EC%96%B4-%EC%9E%90%EC%9D%8C%EC%9E%90-%ED%95%99%EC%8A%B5%EC%A7%80-v1.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAK 나눔터">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="교과의 말 — ‘자음자’는 무엇일까? (1분 57초) — 학습지">
+<meta property="og:description" content="글자에서 맨 먼저 쓰는 것을, 자음자라고 해요. 글자 소를 쓸 때 맨 먼저 쓰는 ㅅ이 자음자예요. 나중에 쓰는 ㅗ와 글자 소는 자음자가 아니에요. 문제에서 자음자를 찾아 모두 동그라미 해요. 같이 해 봐요: 자음자 고르기 → 자음자에 모두 동그라미 하기. 성취기준 [2국04-01].…">
+<meta property="og:url" content="https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EA%B5%AD%EC%96%B4/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EA%B5%AD%EC%96%B4-%EC%9E%90%EC%9D%8C%EC%9E%90-%ED%95%99%EC%8A%B5%EC%A7%80-v1.html">
+<meta property="og:image" content="https://kor-sped.github.io/materials-site/assets/logo-full.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "교과의 말 — ‘자음자’는 무엇일까? (1분 57초) — 학습지", "description": "글자에서 맨 먼저 쓰는 것을, 자음자라고 해요. 글자 소를 쓸 때 맨 먼저 쓰는 ㅅ이 자음자예요. 나중에 쓰는 ㅗ와 글자 소는 자음자가 아니에요. 문제에서 자음자를 찾아 모두 동그라미 해요. 같이 해 봐요: 자음자 고르기 → 자음자에 모두 동그라미 하기. 성취기준 [2국04-01]. 짝 학습지 7장: 교사용 → 배운 것 → 직접 해보기 3 → 테스트 2.", "url": "https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EA%B5%AD%EC%96%B4/%EA%B5%90%EA%B3%BC%EC%9D%98-%EB%A7%90-%EA%B5%AD%EC%96%B4-%EC%9E%90%EC%9D%8C%EC%9E%90-%ED%95%99%EC%8A%B5%EC%A7%80-v1.html", "inLanguage": "ko", "isAccessibleForFree": true, "learningResourceType": "학습지", "educationalLevel": "1~2학년 수준 · 특수학급, 문제에 나오는 「자음자」라는 말에서 멈추는 아이", "datePublished": "2026-12-27"}</script>
+<!--/seo-->
+</head>
+<body>
+<div class="bar"><span class="tag">교과의 말 · 자음자</span><button onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)*1.1)+'px'">글자 크게</button><button onclick="document.body.style.fontSize=(parseFloat(getComputedStyle(document.body).fontSize)/1.1)+'px'">글자 작게</button><button onclick="window.print()">인쇄하기</button><span class="tag">A4 7장</span></div>
+<div class="page"><div class="head"><div class="eyebrow">교과의 말 · 국어 · 교사용</div><h1>‘자음자’는 무엇일까? 학습지</h1><div class="lede">7장: 교사용 1 · 배운 것 1(아이용) · 직접 해보기 3【지도용】 · 테스트 2【측정용】 · 영상 「‘자음자’는 무엇일까?」(1분 57초)과 짝</div></div><div class="rule"><div class="big">【방법】 "글자에서 맨 먼저 쓰는 것을 짚어요."</div><div class="ex">① 글자를 본다 ② 왼쪽이나 위쪽을 짚는다 ③ 그것이 자음자</div></div><table class="tt"><tr><th>목표</th><td>글자에서 맨 먼저 쓰는 것을 자음자로 고르고, 모음자 · 글자와 가른다.</td></tr><tr><th>흔한 오해</th><td>글자(소) 전체를 자음자라고 고르기 쉽다. 「맨 먼저 쓰는 것 하나만 짚어 봐요.」로 되묻는다. 이름(시옷)을 몰라도 모양을 짚으면 맞은 것이다.</td></tr><tr><th>정답</th><td>해보기 ① ㅁ · ㅅ · ㄱ · ㅈ · ㅎ · ㄷ · ㅍ · ㅇ. ② 나 ㄴ · 소 ㅅ · 비 ㅂ · 무 ㅁ · 차 ㅊ · 코 ㅋ. ③ 자음자 · 모음자 · 글자 · 자음자 · 글자 · 모음자. 측정 1 ○: ㄹ · ㅂ · ㅌ · ㅅ · ㅋ · ㅎ. 측정 2 거 ㄱ · 두 ㄷ · 파 ㅍ · 모 ㅁ · 지 ㅈ · 호 ㅎ.</td></tr><tr><th>관찰할 것</th><td>글자 전체를 고르는가. 이응(ㅇ)도 자음자로 고르는가. 모음자를 함께 고르는가.</td></tr><tr><th>기록하는 법</th><td>아이가 글자의 왼쪽이나 위쪽를 다시 보고 스스로 고치면 <b>독립</b>으로 적는다. 교사가 짚어 준 뒤 고치면 <b>첫 반응</b>과 <b>단서 뒤 반응</b>을 따로 적는다. 말하기 · 짚기 · 바라보기 · 카드 놓기는 모두 같은 답이다. 결론은 여러 번 본 뒤 교사가 정한다.</td></tr><tr><th>해보기 지도</th><td>① 보기는 함께 하고, 1번부터는 「어느 것이 자음자예요?」만 묻는다. ② 쓰기가 어려우면 낱글자 카드를 골라 칸에 놓게 한다. ③ 글자(가 · 노)에서 멈춰 「둘이 만났어요?」를 묻는다.</td></tr><tr><th>다음 수업</th><td>내 이름이나 친구가 고른 낱말에서 자음자를 하나 찾아 짚어 본다.</td></tr><tr><th>참고</th><td><small>성취기준 [2국04-01] · 뜻과 문항은 새로 지었다.</small></td></tr></table><div class="foot"><span>교과의 말 · 국어 · 자음자</span><span class="brand">MAK · 모든 아이들과 함께</span><span>교사용</span></div></div><div class="page"><div class="phead"><span class="n">배운 것</span><h2>‘자음자’는 무엇일까?</h2><small>오늘 배운 것 한 장</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="learn n3" style="grid-template-columns:repeat(3,1fr)"><div><h4>자음자예요</h4><figure><svg viewBox="0 0 100 56" style="width:40mm;height:auto" role="img" aria-label="소의 짜임"><rect x="2" y="2" width="96" height="25" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2"/><text x="50.0" y="23.5" text-anchor="middle" font-size="26" font-weight="800" fill="#1F5D8C">ㅅ</text><rect x="2" y="29" width="96" height="25" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2" stroke-dasharray="5 4"/></svg></figure><div class=eq>ㅅ</div><div class="t">맨 <b>먼저</b> 써요</div></div><div><h4>자음자가 아니에요</h4><figure><svg viewBox="0 0 100 56" style="width:40mm;height:auto" role="img" aria-label="소의 짜임"><rect x="2" y="2" width="96" height="25" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="2" y="29" width="96" height="25" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="50.0" y="50.5" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅗ</text></svg></figure><div class=eq>ㅗ</div><div class="t">나중에 써요. 모음자예요</div></div><div><h4>자음자가 아니에요</h4><figure><svg viewBox="0 0 100 56" style="width:40mm;height:auto" role="img" aria-label="소의 짜임"><rect x="2" y="2" width="96" height="25" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2"/><text x="50.0" y="23.5" text-anchor="middle" font-size="26" font-weight="800" fill="#1F5D8C">ㅅ</text><rect x="2" y="29" width="96" height="25" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="50.0" y="50.5" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅗ</text></svg></figure><div class=eq>소</div><div class="t">둘이 만난 글자예요</div></div></div><div class="rule c"><div class="big">글자에서 맨 먼저 쓰는 것을, 자음자라고 해요.</div></div><div class="free"><div class="fl">자유롭게 연습하기</div><div class="lines"></div></div><div class="foot"><span>교과의 말 · 국어 · 자음자 · 영상과 같은 내용</span><span class="brand">MAK · 모든 아이들과 함께</span><span>배운 것</span></div></div><div class="page"><div class="phead"><span class="n">1</span><h2>직접 해보기 ①</h2><small>같이 하다가 혼자 해요</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="hints"><b class="l">막히면</b><span><i>1</i>긴 줄에 짧은 줄이 붙었나 봐요</span><span><i>2</i>붙은 것은 모음자예요</span></div><div class="q">자음자에 ○ 해요.</div><div class="ex1"><span class="lb">보기</span><span class="fill2">ㄴ &nbsp; ㅏ → <b>ㄴ</b>에 ○</span></div><div class="qg c2" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="qc"><span class="no">1</span><div class="nums"><span>ㅁ</span><span>ㅓ</span></div></div><div class="qc"><span class="no">2</span><div class="nums"><span>ㅗ</span><span>ㅅ</span></div></div><div class="qc"><span class="no">3</span><div class="nums"><span>ㄱ</span><span>ㅣ</span></div></div><div class="qc"><span class="no">4</span><div class="nums"><span>ㅜ</span><span>ㅈ</span></div></div><div class="qc"><span class="no">5</span><div class="nums"><span>ㅎ</span><span>ㅛ</span></div></div><div class="qc"><span class="no">6</span><div class="nums"><span>ㅏ</span><span>ㄷ</span></div></div><div class="qc"><span class="no">7</span><div class="nums"><span>ㅍ</span><span>ㅕ</span></div></div><div class="qc"><span class="no">8</span><div class="nums"><span>ㅑ</span><span>ㅇ</span></div></div></div><div class="free"><div class="fl">자유롭게 연습하기</div><div class="lines"></div></div><div class="foot"><span>교과의 말 · 국어 · 자음자</span><span class="brand">MAK · 모든 아이들과 함께</span><span>해보기 1/3</span></div></div><div class="page"><div class="phead"><span class="n">2</span><h2>직접 해보기 ②</h2><small>같이 하다가 혼자 해요</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="hints"><b class="l">막히면</b><span><i>1</i>맨 먼저 쓰는 것을 짚어요</span><span><i>2</i>왼쪽이나 위쪽이에요</span></div><div class="q">빈칸에 자음자를 써요.</div><div class="ex1"><span class="lb">보기</span><span class="fill2">가 → 맨 먼저 <b>ㄱ</b></span></div><div class="qg c2" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="qc"><span class="no">1</span><div class="side"><div class="big">나</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="나의 짜임"><rect x="2" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="51" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="74.5" y="37.0" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅏ</text></svg></div></div><div class="qc"><span class="no">2</span><div class="side"><div class="big">소</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="소의 짜임"><rect x="2" y="2" width="96" height="25" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="2" y="29" width="96" height="25" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="50.0" y="50.5" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅗ</text></svg></div></div><div class="qc"><span class="no">3</span><div class="side"><div class="big">비</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="비의 짜임"><rect x="2" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="51" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="74.5" y="37.0" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅣ</text></svg></div></div><div class="qc"><span class="no">4</span><div class="side"><div class="big">무</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="무의 짜임"><rect x="2" y="2" width="96" height="25" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="2" y="29" width="96" height="25" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="50.0" y="50.5" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅜ</text></svg></div></div><div class="qc"><span class="no">5</span><div class="side"><div class="big">차</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="차의 짜임"><rect x="2" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="51" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="74.5" y="37.0" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅏ</text></svg></div></div><div class="qc"><span class="no">6</span><div class="side"><div class="big">코</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="코의 짜임"><rect x="2" y="2" width="96" height="25" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="2" y="29" width="96" height="25" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="50.0" y="50.5" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅗ</text></svg></div></div></div><div class="free"><div class="fl">자유롭게 연습하기</div><div class="lines"></div></div><div class="foot"><span>교과의 말 · 국어 · 자음자</span><span class="brand">MAK · 모든 아이들과 함께</span><span>해보기 2/3</span></div></div><div class="page"><div class="phead"><span class="n">3</span><h2>직접 해보기 ③</h2><small>같이 하다가 혼자 해요</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="hints"><b class="l">막히면</b><span><i>1</i>하나인지, 둘이 만났는지 봐요</span><span><i>2</i>하나면 긴 줄을 찾아요</span></div><div class="q">무엇일까요? 골라 ○ 해요.</div><div class="ex1"><span class="lb">보기</span><span class="fill2">ㅁ → <b>자음자</b> &nbsp; 머 → <b>글자</b></span></div><div class="qg c2" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="qc"><span class="no">1</span><div class="fill2" style="font-size:17pt;word-break:keep-all"><span style="font-size:34pt;font-weight:800">ㄷ</span></div><div class="yn"><span>자음자</span><span>모음자</span><span>글자</span></div></div><div class="qc"><span class="no">2</span><div class="fill2" style="font-size:17pt;word-break:keep-all"><span style="font-size:34pt;font-weight:800">ㅏ</span></div><div class="yn"><span>자음자</span><span>모음자</span><span>글자</span></div></div><div class="qc"><span class="no">3</span><div class="fill2" style="font-size:17pt;word-break:keep-all"><span style="font-size:34pt;font-weight:800">가</span></div><div class="yn"><span>자음자</span><span>모음자</span><span>글자</span></div></div><div class="qc"><span class="no">4</span><div class="fill2" style="font-size:17pt;word-break:keep-all"><span style="font-size:34pt;font-weight:800">ㅊ</span></div><div class="yn"><span>자음자</span><span>모음자</span><span>글자</span></div></div><div class="qc"><span class="no">5</span><div class="fill2" style="font-size:17pt;word-break:keep-all"><span style="font-size:34pt;font-weight:800">노</span></div><div class="yn"><span>자음자</span><span>모음자</span><span>글자</span></div></div><div class="qc"><span class="no">6</span><div class="fill2" style="font-size:17pt;word-break:keep-all"><span style="font-size:34pt;font-weight:800">ㅜ</span></div><div class="yn"><span>자음자</span><span>모음자</span><span>글자</span></div></div></div><div class="free"><div class="fl">자유롭게 연습하기</div><div class="lines"></div></div><div class="foot"><span>교과의 말 · 국어 · 자음자</span><span class="brand">MAK · 모든 아이들과 함께</span><span>해보기 3/3</span></div></div><div class="page"><div class="phead m"><span class="n">측정 1</span><h2>혼자 해 보세요</h2><small>보기 · 힌트 없음 · 문제를 읽어 주어도 돼요(기록에 적기)</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="q">자음자에 모두 ○ 해요.</div><div class="qg c3" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="qc"><span class="no">1</span><div class="fill2" style="font-size:24pt">ㄹ</div></div><div class="qc"><span class="no">2</span><div class="fill2" style="font-size:24pt">ㅓ</div></div><div class="qc"><span class="no">3</span><div class="fill2" style="font-size:24pt">ㅂ</div></div><div class="qc"><span class="no">4</span><div class="fill2" style="font-size:24pt">고</div></div><div class="qc"><span class="no">5</span><div class="fill2" style="font-size:24pt">ㅌ</div></div><div class="qc"><span class="no">6</span><div class="fill2" style="font-size:24pt">ㅣ</div></div><div class="qc"><span class="no">7</span><div class="fill2" style="font-size:24pt">ㅅ</div></div><div class="qc"><span class="no">8</span><div class="fill2" style="font-size:24pt">ㅛ</div></div><div class="qc"><span class="no">9</span><div class="fill2" style="font-size:24pt">나</div></div><div class="qc"><span class="no">10</span><div class="fill2" style="font-size:24pt">ㅋ</div></div><div class="qc"><span class="no">11</span><div class="fill2" style="font-size:24pt">ㅗ</div></div><div class="qc"><span class="no">12</span><div class="fill2" style="font-size:24pt">ㅎ</div></div></div><div class="rec"><div class="row"><b>첫 반응</b> ○ 바로 &nbsp; △ 도움 받아 &nbsp; ✕ 못함 &nbsp;&nbsp; <b>고친 때</b> □ 스스로 &nbsp; □ 단서 뒤</div><div class="row"><b>쓴 지원</b> □ 가리키기 □ 낱글자 카드 □ 구체물 □ AAC □ 읽어 줌</div><div class="row"><b>틀린 까닭</b> □ 모음자를 고름 &nbsp; □ 글자를 고름 &nbsp; □ 하나만 고름 &nbsp; □ 모양을 바꿔 씀</div><small>교사가 적는다. 결론은 여러 번 본 뒤 정한다.</small></div><div class="foot"><span><b>측정용</b> — 영상을 본 다음 날 한 번 더.</span><span class="brand">MAK · 모든 아이들과 함께</span><span>측정 1/2</span></div></div><div class="page"><div class="phead m"><span class="n">측정 2</span><h2>혼자 해 보세요</h2><small>보기 · 힌트 없음 · 문제를 읽어 주어도 돼요(기록에 적기)</small></div><div class="meta"><span>날짜 <span class="line"></span> 월 <span class="line"></span> 일</span><span>이름 <span class="line name"></span></span></div><div class="q">빈칸에 자음자를 써요.</div><div class="qg c2" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="qc"><span class="no">1</span><div class="side"><div class="big">거</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="거의 짜임"><rect x="2" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="51" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="74.5" y="37.0" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅓ</text></svg></div></div><div class="qc"><span class="no">2</span><div class="side"><div class="big">두</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="두의 짜임"><rect x="2" y="2" width="96" height="25" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="2" y="29" width="96" height="25" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="50.0" y="50.5" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅜ</text></svg></div></div><div class="qc"><span class="no">3</span><div class="side"><div class="big">파</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="파의 짜임"><rect x="2" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="51" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="74.5" y="37.0" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅏ</text></svg></div></div><div class="qc"><span class="no">4</span><div class="side"><div class="big">모</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="모의 짜임"><rect x="2" y="2" width="96" height="25" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="2" y="29" width="96" height="25" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="50.0" y="50.5" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅗ</text></svg></div></div><div class="qc"><span class="no">5</span><div class="side"><div class="big">지</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="지의 짜임"><rect x="2" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="51" y="2" width="47" height="52" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="74.5" y="37.0" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅣ</text></svg></div></div><div class="qc"><span class="no">6</span><div class="side"><div class="big">호</div><svg viewBox="0 0 100 56" style="width:38mm;height:auto" role="img" aria-label="호의 짜임"><rect x="2" y="2" width="96" height="25" rx="4" fill="#fff" stroke="#1F5D8C" stroke-width="2" stroke-dasharray="5 4"/><rect x="2" y="29" width="96" height="25" rx="4" fill="#fff" stroke="#BE6410" stroke-width="2"/><text x="50.0" y="50.5" text-anchor="middle" font-size="26" font-weight="800" fill="#BE6410">ㅗ</text></svg></div></div></div><div class="rec"><div class="row"><b>첫 반응</b> ○ 바로 &nbsp; △ 도움 받아 &nbsp; ✕ 못함 &nbsp;&nbsp; <b>고친 때</b> □ 스스로 &nbsp; □ 단서 뒤</div><div class="row"><b>쓴 지원</b> □ 가리키기 □ 낱글자 카드 □ 구체물 □ AAC □ 읽어 줌</div><div class="row"><b>틀린 까닭</b> □ 모음자를 고름 &nbsp; □ 글자를 고름 &nbsp; □ 하나만 고름 &nbsp; □ 모양을 바꿔 씀</div><small>교사가 적는다. 결론은 여러 번 본 뒤 정한다.</small></div><div class="foot"><span><b>측정용</b> — 영상을 본 다음 날 한 번 더.</span><span class="brand">MAK · 모든 아이들과 함께</span><span>측정 2/2</span></div></div>
+<!--gc--><script>window.goatcounter={path:function(p){try{return decodeURIComponent(p)}catch(e){return p}}}</script><script data-goatcounter="https://mak.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
