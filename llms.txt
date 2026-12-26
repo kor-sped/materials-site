@@ -234,16 +234,16 @@
 - [3~4학년군 3학년 10단원 「그림으로 읽어요」 — 주제 영상 ② 흉내 내는 말 따라 읽기 (4분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-10-t2-v2.html): 그림을 보고 소리나 모습을 떠올리며 흉내 내는 말을 따라 읽어요.
 - [3~4학년군 3학년 10단원 「그림으로 읽어요」 — 주제 영상 ③ 읽고 싶은 그림책 찾기 (4분 37초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-10-t3-v2.html): 표지를 보고, 넘겨 보고, 읽고 싶은 그림책을 정해요.
 - [3~4학년군 3학년 10단원 「그림으로 읽어요」 — 주제 영상 ④ 날씨, 미세 먼지 정보 찾아 읽기 (5분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-10-t4-v2.html): 언제인지 먼저 찾고, 그 칸의 그림으로 날씨와 미세 먼지를 읽어요.
-- [3~4학년군 4학년 1단원 「생각을 말해요」 — 영상 (10분 8초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-1-v1.html): 이름을 말해요. 떠오른 생각을 낱말로 말해요. 필요한 것을 부탁해요. 자막이 있어요.
-- [3~4학년군 4학년 1단원 「생각을 말해요」 — 쉬운 영상 (1분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-1-easy-v1.html): 토끼, 해바라기, 버스. 따라 말해요. 물 주세요, 하고 말해요. 짧고 천천히.
-- [3~4학년군 4학년 1단원 「생각을 말해요」 — 주제 영상 ① 동물, 식물, 탈것의 이름 말하기 (5분 16초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-1-t1-v1.html): 눈에 띄는 곳을 먼저 보고, 동물 · 식물 · 탈것의 이름을 떠올려 말해요.
-- [3~4학년군 4학년 1단원 「생각을 말해요」 — 주제 영상 ② 낱말로 생각 표현하기 (5분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-1-t2-v1.html): 보고, 떠올리고, 떠오른 생각을 낱말 하나로 말해요.
-- [3~4학년군 4학년 1단원 「생각을 말해요」 — 주제 영상 ③ 상황에 알맞게 자신의 요구 표현하기 (4분 57초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-1-t3-v1.html): 부르고, 필요한 것을 떠올리고, 때에 맞는 말로 부탁해요.
-- [3~4학년군 4학년 2단원 「잘 듣고 척척」 — 영상 (8분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-2-v1.html): 잘 듣고 찾아요. 부탁을 듣고 해요. 다 하면 다 했어요, 하고 말해요. 자막이 있어요.
-- [3~4학년군 4학년 2단원 「잘 듣고 척척」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-2-easy-v1.html): 수건, 마트. 듣고 찾아요. 수건 좀 가져다줄래? 듣고 해요. 짧고 천천히.
-- [3~4학년군 4학년 2단원 「잘 듣고 척척」 — 주제 영상 ① 가정, 지역사회의 사물과 장소 낱말 듣고 찾기 (5분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-2-t1-v1.html): 낱말을 끝까지 듣고, 떠올리고, 그림에서 찾아 짚어요.
-- [3~4학년군 4학년 2단원 「잘 듣고 척척」 — 주제 영상 ② 가정에서 자주 듣는 요청하는 말에 알맞은 행동 하기 (4분 49초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-2-t2-v1.html): 부탁을 끝까지 듣고, 무엇을 · 누구에게를 떠올려 하고, 다 했어요 하고 알려요.
-- [3~4학년군 4학년 2단원 「잘 듣고 척척」 — 주제 영상 ③ 요청하는 말 듣고 상황에 맞게 행동하기 (4분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-2-t3-v1.html): 가리키는 손과 지금 있는 곳을 보고, 때와 곳에 맞게 부탁을 들어줘요.
+- [3~4학년군 4학년 1단원 「생각을 말해요」 — 영상 (10분 6초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-1-v2.html): 이름을 말해요. 떠오른 생각을 낱말로 말해요. 필요한 것을 부탁해요. 자막이 있어요.
+- [3~4학년군 4학년 1단원 「생각을 말해요」 — 쉬운 영상 (1분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-1-easy-v2.html): 토끼, 해바라기, 버스. 따라 말해요. 물 주세요, 하고 말해요. 짧고 천천히.
+- [3~4학년군 4학년 1단원 「생각을 말해요」 — 주제 영상 ① 동물, 식물, 탈것의 이름 말하기 (5분 15초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-1-t1-v2.html): 눈에 띄는 곳을 먼저 보고, 동물 · 식물 · 탈것의 이름을 떠올려 말해요.
+- [3~4학년군 4학년 1단원 「생각을 말해요」 — 주제 영상 ② 낱말로 생각 표현하기 (5분 11초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-1-t2-v2.html): 보고, 떠올리고, 떠오른 생각을 낱말 하나로 말해요.
+- [3~4학년군 4학년 1단원 「생각을 말해요」 — 주제 영상 ③ 상황에 알맞게 자신의 요구 표현하기 (4분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-1-t3-v2.html): 부르고, 필요한 것을 떠올리고, 때에 맞는 말로 부탁해요.
+- [3~4학년군 4학년 2단원 「잘 듣고 척척」 — 영상 (8분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-2-v2.html): 잘 듣고 찾아요. 부탁을 듣고 해요. 다 하면 다 했어요, 하고 말해요. 자막이 있어요.
+- [3~4학년군 4학년 2단원 「잘 듣고 척척」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-2-easy-v2.html): 수건, 마트. 듣고 찾아요. 수건 좀 가져다줄래? 듣고 해요. 짧고 천천히.
+- [3~4학년군 4학년 2단원 「잘 듣고 척척」 — 주제 영상 ① 가정, 지역사회의 사물과 장소 낱말 듣고 찾기 (4분 59초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-2-t1-v2.html): 낱말을 끝까지 듣고, 떠올리고, 그림에서 찾아 짚어요.
+- [3~4학년군 4학년 2단원 「잘 듣고 척척」 — 주제 영상 ② 가정에서 자주 듣는 요청하는 말에 알맞은 행동 하기 (4분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-2-t2-v2.html): 부탁을 끝까지 듣고, 무엇을 · 누구에게를 떠올려 하고, 다 했어요 하고 알려요.
+- [3~4학년군 4학년 2단원 「잘 듣고 척척」 — 주제 영상 ③ 요청하는 말 듣고 상황에 맞게 행동하기 (4분 49초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-2-t3-v2.html): 가리키는 손과 지금 있는 곳을 보고, 때와 곳에 맞게 부탁을 들어줘요.
 - [3~4학년군 4학년 3단원 「이리저리 글자 여행」 — 영상 (8분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-3-v1.html): 글자에서 자음자와 모음자를 찾아요. 막대 · 점토 · 모루 · 단추로 글자를 만들어요. 본보기와 비교해요. 자막이 있어요.
 - [3~4학년군 4학년 3단원 「이리저리 글자 여행」 — 쉬운 영상 (1분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-3-easy-v1.html): 나! 자음자와 모음자를 찾아요. 막대로 똑같이 만들어요. 짧고 천천히.
 - [3~4학년군 4학년 3단원 「이리저리 글자 여행」 — 주제 영상 ① 자음자와 모음자 찾기 (4분 54초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-4-3-t1-v1.html): 긴 막대를 먼저 찾아요. 긴 막대는 주황 모음자, 나머지는 파란 자음자예요.
