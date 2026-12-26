@@ -212,16 +212,16 @@
 - [3~4학년군 3학년 6단원 「내 손으로 또박또박」 — 주제 영상 ② 쓰기 도구 바르게 잡고 사용하기 (4분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-6-t2-v2.html): 내 손이 편한 방법으로 도구를 잡고 선을 그어요.
 - [3~4학년군 3학년 6단원 「내 손으로 또박또박」 — 주제 영상 ③ 그림과 글자 연결하고 그림으로 글자 쓰기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-6-t3-v2.html): 그림을 따라 그리면 글자가 나타나요.
 - [3~4학년군 3학년 6단원 「내 손으로 또박또박」 — 주제 영상 ④ 자음자와 모음자 따라 쓰기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-6-t4-v2.html): 초록 점에서 시작해 글자를 또박또박 따라 써요.
-- [3~4학년군 3학년 7단원 「내 생각을 표현해요」 — 영상 (9분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-7-v1.html): 질문을 잘 들어요. 내 방법으로 대답해요. 고개로, 카드로, 말로 대답해도 좋아요. 자막이 있어요.
-- [3~4학년군 3학년 7단원 「내 생각을 표현해요」 — 쉬운 영상 (1분 24초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-7-easy-v1.html): 질문을 들어요. 무엇은 물건, 누구는 사람. 짧고 천천히.
-- [3~4학년군 3학년 7단원 「내 생각을 표현해요」 — 주제 영상 ① 다양한 방법으로 예, 아니요 대답하기 (5분 6초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-7-t1-v1.html): 고개로, 카드로, 두 팔로, 단추로 예, 아니요 대답해요.
-- [3~4학년군 3학년 7단원 「내 생각을 표현해요」 — 주제 영상 ② 무엇, 누구, 어디를 묻는 물음에 대답하기 (4분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-7-t2-v1.html): 무엇은 물건, 누구는 사람, 어디는 장소를 찾아 대답해요.
-- [3~4학년군 3학년 7단원 「내 생각을 표현해요」 — 주제 영상 ③ 경험을 떠올려 대답하기 (4분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-7-t3-v1.html): 사진과 물건을 보며 내가 겪은 일을 떠올려 대답해요.
-- [3~4학년군 3학년 8단원 「쏙쏙 듣고 끄덕끄덕」 — 영상 (11분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-8-v1.html): 말을 끝까지 들어요. 내 마음을 얼굴로, 몸짓으로, 카드로, 말로 나타내요. 자막이 있어요.
-- [3~4학년군 3학년 8단원 「쏙쏙 듣고 끄덕끄덕」 — 쉬운 영상 (1분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-8-easy-v1.html): 기쁜 마음을 나타내요. 웃어요. 손뼉을 쳐요. 짧고 천천히.
-- [3~4학년군 3학년 8단원 「쏙쏙 듣고 끄덕끄덕」 — 주제 영상 ① 귀 기울여 듣고 지시에 알맞게 행동하기 (5분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-8-t1-v1.html): 선생님 말을 끝까지 듣고, 할 일 두 가지를 차례대로 해요.
-- [3~4학년군 3학년 8단원 「쏙쏙 듣고 끄덕끄덕」 — 주제 영상 ② 표정, 몸짓, 상징, 말로 마음 표현하기 (5분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-8-t2-v1.html): 내 마음을 얼굴로, 몸짓으로, 그림 카드로, 말로 나타내요.
-- [3~4학년군 3학년 8단원 「쏙쏙 듣고 끄덕끄덕」 — 주제 영상 ③ 바른 자세로 마음을 표현하며 대화하기 (5분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-8-t3-v1.html): 나에게 편한 자세로 친구 말을 듣고, 마음을 담아 대답해요.
+- [3~4학년군 3학년 7단원 「내 생각을 표현해요」 — 영상 (9분 49초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-7-v2.html): 질문을 잘 들어요. 내 방법으로 대답해요. 고개로, 카드로, 말로 대답해도 좋아요. 자막이 있어요.
+- [3~4학년군 3학년 7단원 「내 생각을 표현해요」 — 쉬운 영상 (1분 24초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-7-easy-v2.html): 질문을 들어요. 무엇은 물건, 누구는 사람. 짧고 천천히.
+- [3~4학년군 3학년 7단원 「내 생각을 표현해요」 — 주제 영상 ① 다양한 방법으로 예, 아니요 대답하기 (5분 4초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-7-t1-v2.html): 고개로, 카드로, 두 팔로, 단추로 예, 아니요 대답해요.
+- [3~4학년군 3학년 7단원 「내 생각을 표현해요」 — 주제 영상 ② 무엇, 누구, 어디를 묻는 물음에 대답하기 (4분 54초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-7-t2-v2.html): 무엇은 물건, 누구는 사람, 어디는 장소를 찾아 대답해요.
+- [3~4학년군 3학년 7단원 「내 생각을 표현해요」 — 주제 영상 ③ 경험을 떠올려 대답하기 (4분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-7-t3-v2.html): 사진과 물건을 보며 내가 겪은 일을 떠올려 대답해요.
+- [3~4학년군 3학년 8단원 「쏙쏙 듣고 끄덕끄덕」 — 영상 (11분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-8-v2.html): 말을 끝까지 들어요. 내 마음을 얼굴로, 몸짓으로, 카드로, 말로 나타내요. 자막이 있어요.
+- [3~4학년군 3학년 8단원 「쏙쏙 듣고 끄덕끄덕」 — 쉬운 영상 (1분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-8-easy-v2.html): 기쁜 마음을 나타내요. 웃어요. 손뼉을 쳐요. 짧고 천천히.
+- [3~4학년군 3학년 8단원 「쏙쏙 듣고 끄덕끄덕」 — 주제 영상 ① 귀 기울여 듣고 지시에 알맞게 행동하기 (5분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-8-t1-v2.html): 선생님 말을 끝까지 듣고, 할 일 두 가지를 차례대로 해요.
+- [3~4학년군 3학년 8단원 「쏙쏙 듣고 끄덕끄덕」 — 주제 영상 ② 표정, 몸짓, 상징, 말로 마음 표현하기 (5분 2초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-8-t2-v2.html): 내 마음을 얼굴로, 몸짓으로, 그림 카드로, 말로 나타내요.
+- [3~4학년군 3학년 8단원 「쏙쏙 듣고 끄덕끄덕」 — 주제 영상 ③ 바른 자세로 마음을 표현하며 대화하기 (5분 8초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-8-t3-v2.html): 나에게 편한 자세로 친구 말을 듣고, 마음을 담아 대답해요.
 - [3~4학년군 3학년 9단원 「글자로 만나요」 — 영상 (10분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-9-v1.html): 글자를 보고 써요. 가족을 부르는 말과 이름을 알아요. 가족을 소개해요. 자막이 있어요.
 - [3~4학년군 3학년 9단원 「글자로 만나요」 — 쉬운 영상 (1분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-9-easy-v1.html): 이모를 글자로 만나요. 보고 써요. 소개해요. 짧고 천천히.
 - [3~4학년군 3학년 9단원 「글자로 만나요」 — 주제 영상 ① 교실에서 만나는 글자 보고 쓰기 (5분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-kor-3-9-t1-v1.html): 교실에 있는 글자를 보고, 초록 점부터 차례대로 써요.
