@@ -564,6 +564,10 @@
 - [1학년 1학기 4단원 「여러 가지 낱말을 익혀요」 — 주제 영상 ⑧ 글자판과 이어 말하기, 또박또박 읽기 (6분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-4-t8-v1.html): 숨은 낱말을 찾고, 학교에 가면 하고 이어 말해요.
 - [1학년 1학기 5단원 「반갑게 인사해요」 — 단원 전체 영상 (11분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-5-v1.html): 친구에게는 안녕, 어른께는 안녕하세요! 눈을 보고 웃으며 인사해요. 11분 영상, 자막이 있어요.
 - [1학년 1학기 5단원 「반갑게 인사해요」 — 쉬운 영상 (1분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-5-easy-v1.html): 친구에게는 안녕, 어른께는 안녕하세요! 짧고 천천히.
+- [1학년 1학기 5단원 「반갑게 인사해요」 — 주제 영상 ① 친구에게, 어른께 인사해요 (6분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-5-t1-v1.html): 친구에게는 안녕! 어른께는 안녕하세요? 누구를 만났는지 봐요.
+- [1학년 1학기 5단원 「반갑게 인사해요」 — 주제 영상 ② 헤어질 때, 누가 가나요? (6분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-5-t2-v1.html): 가는 분께는 안녕히 가세요, 남아 있는 분께는 안녕히 계세요.
+- [1학년 1학기 5단원 「반갑게 인사해요」 — 주제 영상 ③ 집에서 하는 하루 인사말 (6분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-5-t3-v1.html): 나갈 때 다녀오겠습니다, 돌아오면 다녀왔습니다!
+- [1학년 1학기 5단원 「반갑게 인사해요」 — 주제 영상 ④ 마음을 전하는 인사말 (6분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-5-t4-v1.html): 고마워, 미안해, 축하해. 무슨 일인지 보고 마음을 전해요.
 - [1학년 1학기 6단원 「또박또박 읽어요」 — 단원 전체 영상 (13분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-6-v1.html): 마침표는 내리고, 물음표는 올리고, 느낌표는 힘 있게! 짚으며 또박또박 읽어요. 13분 영상, 자막이 있어요.
 - [1학년 1학기 6단원 「또박또박 읽어요」 — 쉬운 영상 (1분 33초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-6-easy-v1.html): 마침표는 내리고, 물음표는 올려요! 짧고 천천히.
 - [1학년 1학기 7단원 「알맞은 낱말을 찾아요」 — 단원 전체 영상 (11분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-7-v1.html): 빈칸에 넣고 소리 내어 읽어요. 말이 되나? 11분 영상, 자막이 있어요.
@@ -824,6 +828,7 @@
 - [교과의 말 — ‘쌍자음자’는 무엇일까? (1분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-double-consonant-v1.html): 똑같은 자음자 둘이 나란히 선 것을 쌍자음자라고 해요.
 - [교과의 말 — ‘주제’는 무엇일까? (1분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-topic-v1.html): 무엇에 대해 말할지 정한 것을 주제라고 해요.
 - [교과의 말 — ‘이웃’은 누구일까? (1분 54초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-neighbor-v1.html): 가까이 사는 사람을 이웃이라고 해요.
+- [교과의 말 — ‘상황’은 무엇일까? (1분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-situation-v1.html): 지금 무슨 일이 있는지를 상황이라고 해요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
