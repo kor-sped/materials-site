@@ -588,6 +588,10 @@
 - [1학년 1학기 7단원 「알맞은 낱말을 찾아요」 — 주제 영상 ② 받침이 있는 낱말을 바르게 써요 (6분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-7-t2-v1.html): 보고, 가리고, 써요. 헷갈리면 뒤에 말을 붙여 읽어요.
 - [1학년 1학기 7단원 「알맞은 낱말을 찾아요」 — 주제 영상 ③ 그림에서 알맞은 낱말을 찾아요 (6분 21초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-7-t3-v1.html): 왼쪽부터 오른쪽, 위와 아래를 차례로 보며 이름을 말해요.
 - [1학년 1학기 7단원 「알맞은 낱말을 찾아요」 — 주제 영상 ④ 그림을 보고 문장으로 말해요 (6분 24초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-7-t4-v1.html): 「누가, 무엇을, 어떻게」를 이으면 문장이 돼요.
+- [1학년 1학기 7단원 「알맞은 낱말을 찾아요」 — 주제 영상 ⑤ 빈칸의 앞과 가운데를 채워요 (6분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-7-t5-v1.html): 그림을 보고, 문장을 끝까지 읽고, 낱말을 넣어서 읽어요.
+- [1학년 1학기 7단원 「알맞은 낱말을 찾아요」 — 주제 영상 ⑥ 빈칸의 끝을 채우고 문장을 고쳐요 (6분 21초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-7-t6-v1.html): 하는 일을 보고 끝을 채우고, 어울리지 않는 말만 바꿔요.
+- [1학년 1학기 7단원 「알맞은 낱말을 찾아요」 — 주제 영상 ⑦ 주말에 한 일을 한 문장으로 써요 (6분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-7-t7-v1.html): 언제, 무엇을 했는지 떠올려 한 문장으로 말하고 써요.
+- [1학년 1학기 7단원 「알맞은 낱말을 찾아요」 — 주제 영상 ⑧ 배운 것을 모아 문장을 완성해요 (6분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-1-7-t8-v1.html): 낱말을 먼저 찾고, 받침을 떠올리고, 문장을 완성해요.
 - [1학년 2학기 1단원 「기분을 말해요」 — 단원 전체 영상 (12분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-1-v1.html): 멍멍 · 깡충깡충, 그리고 내 기분을 세 걸음으로 말해요. 12분 영상, 자막이 있어요.
 - [1학년 2학기 1단원 「기분을 말해요」 — 쉬운 영상 (1분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-1-easy-v1.html): 기뻐요 · 속상해요 · 화나요. 왜 그런지 말해요. 짧고 천천히.
 - [1학년 2학기 3단원 「그림일기를 써요」 — 단원 전체 영상 (11분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-3-v2.html): 바르게 서서 또박또박 발표하고, 기억에 남는 일 하나를 그림일기로 써요. 12분 영상, 자막이 있어요.
@@ -850,6 +854,7 @@
 - [교과의 말 — ‘문장 부호’는 무엇일까? (1분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-punctuation-v1.html): 문장의 뜻을 알기 쉽게 해 주는 표시를 문장 부호라고 해요.
 - [교과의 말 — ‘띄어 읽기’는 무엇일까? (2분 4초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-pausing-v1.html): 글을 읽을 때 알맞은 곳에서 쉬어 읽는 것을 띄어 읽기라고 해요.
 - [교과의 말 — ‘알맞은 낱말’은 무엇일까? (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-fitting-word-v1.html): 뜻이 꼭 맞는 낱말을 알맞은 낱말이라고 해요.
+- [교과의 말 — ‘빈칸’은 무엇일까? (1분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-blank-v1.html): 비어 있어서 채워 넣을 칸을 빈칸이라고 해요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
