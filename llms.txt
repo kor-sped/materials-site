@@ -1614,6 +1614,9 @@
 - [수 감각 27 — 가까운 몇십·몇백 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-sense-27-v2.html): 점을 찍어요 · 가운데를 찾아요 · 가까운 쪽 골라요. 약 3분, 자막이 있어요.
 - [수 감각 28 — 수의 범위 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-sense-28-v1.html): 이상·이하는 들어가요 · 초과·미만은 빠져요 · ● 들어감, ○ 빠짐. 약 3분, 자막이 있어요.
 - [수 감각 29 — 올림·버림·반올림 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-sense-29-v1.html): 어느 자리까지 밑줄 · 바로 아래 자리 · 5부터 올려요. 약 3분, 자막이 있어요.
+- [빼기를 거꾸로 풀어요 1 — 더하기는 바꿔도 같아요, 빼기는 달라요 영상 (1분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-miscon-sub-1-v1.html): 더하기는 바꿔도 같아요. 빼기는 바꾸면 달라요. 달걀로 보는 1분 영상이에요.
+- [빼기를 거꾸로 풀어요 2 — 뺄 수 있을까? 먼저 봐요 영상 (1분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-miscon-sub-2-v1.html): 앞의 수만큼 달걀을 놓고, 뺄 수 있는지 먼저 봐요. 모자라면 빌려 와요.
+- [빼기를 거꾸로 풀어요 3 — 모자라면 빌려 와요 (62 − 25) 영상 (1분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-miscon-sub-3-v1.html): 위에서 아래를 빼요. 모자라면 달걀 한 판을 빌려 와요. 62 − 25를 함께 풀어요.
 - [자료 1 — 같은 것·다른 것 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-1-v1.html): 색을 봐요 · 모양을 봐요 · 크기도 봐요. 약 4분, 자막이 있어요.
 - [자료 2 — 기준으로 나누기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-2-v1.html): 기준을 정해요 · 하나씩 들어요 · 맞는 쟁반에 놓아요. 약 4분, 자막이 있어요.
 - [자료 3 — 세고 견주기 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-3-v1.html): 줄 세워요 · 짝지어요 · 남은 것을 세요. 약 3분, 자막이 있어요.
