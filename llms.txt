@@ -1310,6 +1310,10 @@
 - [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 주제 영상 ② 묶음을 더해요 (5분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-t2-v1.html): 묶음은 묶음끼리 더해요. 낱개가 없으면 0을 써요.
 - [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 주제 영상 ③ 묶음끼리 낱개끼리 더해요 (5분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-t3-v1.html): 묶음은 묶음끼리, 낱개는 낱개끼리! 세로로도 써 봐요.
 - [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 주제 영상 ④ 낱개를 빼요 (5분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-t4-v1.html): 낱개에서 낱개를 빼요. 묶음의 수는 그대로예요.
+- [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 주제 영상 ⑤ 묶음을 빼요 (6분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-t5-v1.html): 묶음은 묶음끼리 빼요. 낱개가 없으면 0을 써요.
+- [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 주제 영상 ⑥ 묶음끼리 낱개끼리 빼요 (5분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-t6-v1.html): 낱개는 낱개끼리, 묶음은 묶음끼리! 세로로도 써 봐요.
+- [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 주제 영상 ⑦ 이야기를 식으로 써요 (5분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-t7-v1.html): 모으면 더하기, 덜어 내거나 비교하면 빼기예요.
+- [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 주제 영상 ⑧ 여러 방법으로 계산해요 (5분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-t8-v1.html): 사물로, 이어 세기로, 세로로! 내가 편한 방법으로 해요.
 - [2학년 1학기 1단원 「세 자리 수」 — 단원 전체 영상 (13분 54초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-1-v1.html): 백 먼저, 그다음 십, 마지막에 일! 세 자리 수를 읽고 쓰고, 자리의 값과 크기 비교까지 차근차근 배워요. 14분 영상, 자막이 있어요.
 - [2학년 1학기 1단원 「세 자리 수」 — 쉬운 영상 (2분 9초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-2-1-1-easy-v1.html): 칸은 셋, 숫자도 셋! 짧고 천천히.
 - [5학년 2학기 1단원 「수의 범위와 어림하기」 — 단원 전체 영상 (20분 24초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-5-2-1-v1.html): 그 수가 들어가면 ●, 빠지면 ○. 대강의 수는 올림·버림·반올림으로. 20분 영상, 자막이 있어요.
