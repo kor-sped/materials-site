@@ -910,6 +910,8 @@
 - [교과의 말 — ‘생각’은 무엇일까? (1분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-thinking-v1.html): 머릿속에 떠오른 것을 생각이라고 해요.
 - [교과의 말 — ‘자세히’는 무슨 뜻일까? (1분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-detail-v1.html): 하나하나 잘 알 수 있게 하는 것을 ‘자세히’라고 해요.
 - [교과의 말 — ‘띄어쓰기’는 무엇일까? (1분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-spacing-v1.html): 낱말과 낱말 사이를 띄어 쓰는 것을 띄어쓰기라고 해요.
+- [교과의 말 — ‘설명’은 무엇일까? (1분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-explain-v1.html): 잘 알 수 있게 알려 주는 것을 설명이라고 해요.
+- [교과의 말 — ‘중요하다’는 무슨 뜻일까? (1분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-important-v1.html): 꼭 필요하거나 꼭 알아야 할 때 중요하다고 해요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
