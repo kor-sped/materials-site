@@ -1304,8 +1304,8 @@
 - [1학년 1학기 5단원 「50까지의 수」 — 쉬운 영상 (2분 2초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-1-5-easy-v1.html): 앞에는 묶음 수, 뒤에는 낱개 수! 짧고 천천히.
 - [1학년 2학기 4단원 「덧셈과 뺄셈 (2)」 — 단원 전체 영상 (16분 8초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-4-v2.html): 10을 채워 더하고, 못 빼면 10에서 빼요. 16분 영상, 자막이 있어요.
 - [1학년 2학기 4단원 「덧셈과 뺄셈 (2)」 — 쉬운 영상 (1분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-4-easy-v1.html): 못 빼면 10에서 빼고, 남은 것을 모아요. 짧고 천천히.
-- [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 단원 전체 영상 (16분 20초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-v1.html): 묶음은 묶음끼리, 낱개는 낱개끼리! 두 자리 수를 더하고 빼는 여러 방법을 차근차근 배우고 같이 풀어 봐요. 16분 영상, 자막이 있어요.
-- [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 쉬운 영상 (2분 12초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-easy-v1.html): 낱개 먼저, 그다음 묶음! 짧고 천천히.
+- [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 단원 전체 영상 (16분 20초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-v2.html): 묶음은 묶음끼리, 낱개는 낱개끼리! 두 자리 수를 더하고 빼는 여러 방법을 차근차근 배우고 같이 풀어 봐요. 16분 영상, 자막이 있어요.
+- [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 쉬운 영상 (2분 12초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-easy-v2.html): 낱개 먼저, 그다음 묶음! 짧고 천천히.
 - [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 주제 영상 ① 낱개를 더해요 (5분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-t1-v1.html): 낱개는 낱개끼리 더해요. 묶음의 수는 그대로예요.
 - [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 주제 영상 ② 묶음을 더해요 (5분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-t2-v1.html): 묶음은 묶음끼리 더해요. 낱개가 없으면 0을 써요.
 - [1학년 2학기 6단원 「덧셈과 뺄셈 (3)」 — 주제 영상 ③ 묶음끼리 낱개끼리 더해요 (5분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-math-1-2-6-t3-v1.html): 묶음은 묶음끼리, 낱개는 낱개끼리! 세로로도 써 봐요.
