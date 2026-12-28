@@ -634,6 +634,10 @@
 - [1학년 2학기 5단원 「생각을 키워요」 — 주제 영상 ⑧ 글자 놀이와 책 이야기를 모아서 해요 (6분 57초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-5-t8-v1.html): 글자의 세 자리를 바꾸고, 새 책을 읽고 이야기해요.
 - [1학년 2학기 6단원 「문장을 읽고 써요」 — 단원 전체 영상 (11분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-6-v1.html): 본 것과 내 생각을 문장으로 쓰고, 쓸 때는 글자대로, 읽을 때는 뜻 덩어리에서 쉬어 읽어요. 11분 영상, 자막이 있어요.
 - [1학년 2학기 6단원 「문장을 읽고 써요」 — 쉬운 영상 (1분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-6-easy-v1.html): 내 생각은 "나는"으로 시작하는 문장! 짧고 천천히.
+- [1학년 2학기 6단원 「문장을 읽고 써요」 — 주제 영상 ① 본 것과 내 생각을 문장으로 써요 (6분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-6-t1-v1.html): 그림에서 본 것과 머릿속에 떠오른 생각을 문장으로 써요.
+- [1학년 2학기 6단원 「문장을 읽고 써요」 — 주제 영상 ② 무엇이 왜 그런지 자세히 써요 (6분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-6-t2-v1.html): 짧은 문장에 ‘무엇이’와 ‘왜’를 하나씩 더해요.
+- [1학년 2학기 6단원 「문장을 읽고 써요」 — 주제 영상 ③ 시를 읽고 내 생각을 써요 (6분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-6-t3-v1.html): 시에서 마음에 드는 곳을 고르고, 떠오른 생각을 써요.
+- [1학년 2학기 6단원 「문장을 읽고 써요」 — 주제 영상 ④ 소리와 글자가 다른 낱말을 바르게 써요 (6분 2초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-6-t4-v1.html): 소리 나는 대로 읽고, 쓸 때는 바른 글자로 써요.
 - [1학년 2학기 7단원 「무엇이 중요할까요」 — 단원 전체 영상 (11분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-7-v1.html): 설명하는 글에서 무엇이 중요한지 찾고, 겪은 일을 물음 다섯으로 정리해 차례대로 써요. 11분 영상, 자막이 있어요.
 - [1학년 2학기 7단원 「무엇이 중요할까요」 — 쉬운 영상 (2분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-7-easy-v1.html): 겪은 일은 언제 · 어디서 · 누구와 · 무엇을 · 느낌으로! 짧고 천천히.
 - [1학년 2학기 7단원 「무엇이 중요할까요」 — 주제 영상 ① 이야기 글일까, 설명하는 글일까 (5분 21초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-1-2-7-t1-v1.html): 설명하는 글은 사실을 알려 줘요.
@@ -899,6 +903,8 @@
 - [교과의 말 — ‘뜻’은 무엇일까? (1분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-meaning-v1.html): 낱말이 나타내는 것을 뜻이라고 해요.
 - [교과의 말 — ‘제목’은 무엇일까? (1분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-title-v1.html): 책이나 글의 이름을 제목이라고 해요.
 - [교과의 말 — ‘내용’은 무엇일까? (1분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-content-v1.html): 글에 담긴 이야기나 생각을 내용이라고 해요.
+- [교과의 말 — ‘생각’은 무엇일까? (1분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-thinking-v1.html): 머릿속에 떠오른 것을 생각이라고 해요.
+- [교과의 말 — ‘자세히’는 무슨 뜻일까? (1분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-detail-v1.html): 하나하나 잘 알 수 있게 하는 것을 ‘자세히’라고 해요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
