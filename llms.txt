@@ -676,6 +676,10 @@
 - [2학년 1학기 2단원 「말의 재미가 솔솔」 — 주제 영상 ② 말을 덧붙이며 놀아요 (6분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-2-t2-v1.html): 앞에 나온 말을 먼저 하고, 내 말을 하나 더해요.
 - [2학년 1학기 2단원 「말의 재미가 솔솔」 — 주제 영상 ③ 수수께끼를 풀고 만들어요 (6분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-2-t3-v1.html): 힌트를 끝까지 듣고 답을 찾아요. 답은 넣지 않고 힌트만으로 수수께끼도 만들어요.
 - [2학년 1학기 2단원 「말의 재미가 솔솔」 — 주제 영상 ④ 주변 낱말로 이야기를 만들어요 (6분 32초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-2-t4-v1.html): 내 가까이에서 낱말을 찾아 문장을 만들고, 다음에 생긴 일을 이어요.
+- [2학년 1학기 2단원 「말의 재미가 솔솔」 — 주제 영상 ⑤ 글을 읽고 생각과 느낌을 말해요 (6분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-2-t5-v1.html): 글을 읽고 떠오른 느낌을 까닭과 함께 말해요. 느낌은 사람마다 달라요.
+- [2학년 1학기 2단원 「말의 재미가 솔솔」 — 주제 영상 ⑥ 생각과 느낌을 문장으로 써요 (6분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-2-t6-v1.html): 느낌에 까닭을 더해 한 문장으로 써요. 떠오른 생각도 문장으로 써요.
+- [2학년 1학기 2단원 「말의 재미가 솔솔」 — 주제 영상 ⑦ 좋아하는 문장을 찾아요 (6분 48초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-2-t7-v1.html): 글에서 마음에 드는 문장을 고르고, 고른 까닭을 떠올려요.
+- [2학년 1학기 2단원 「말의 재미가 솔솔」 — 주제 영상 ⑧ 좋아하는 문장을 소개해요 (6분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-2-t8-v1.html): 글의 제목, 좋아하는 문장, 고른 까닭을 차례로 말해요. 묻고 답하는 말놀이도 해요.
 - [2학년 1학기 4단원 「분위기를 살려 읽어요」 — 단원 전체 영상 (14분 19초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-4-v1.html): 겹받침 낱말을 바르게 쓰고 읽어요. 시를 읽고 분위기를 찾아 빠르기와 크기를 바꿔 읽어요. 14분 영상, 자막이 있어요.
 - [2학년 1학기 4단원 「분위기를 살려 읽어요」 — 쉬운 영상 (1분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-4-easy-v1.html): 신나는 시는 빠르게, 조용한 시는 천천히 작게! 짧고 천천히.
 - [2학년 1학기 5단원 「마음을 짐작해요」 — 단원 전체 영상 (14분 12초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-5-v1.html): 말 · 행동 · 얼굴을 보고 친구의 마음을 짐작해요. 소리가 같은 낱말은 뜻을 보고 골라요. 14분 영상, 자막이 있어요.
@@ -942,6 +946,8 @@
 - [교과의 말 — ‘특징’은 무엇일까? (2분 9초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-feature-v1.html): 다른 것과 다르게 눈에 띄는 점을 특징이라고 해요.
 - [교과의 말 — ‘말놀이’는 무엇일까? (2분 2초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-wordplay-v1.html): 말을 가지고 재미있게 노는 것을 말놀이라고 해요.
 - [교과의 말 — ‘수수께끼’는 무엇일까? (2분 6초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-riddle-v1.html): 힌트를 듣고 답을 알아맞히는 놀이를 수수께끼라고 해요.
+- [교과의 말 — ‘느낌’은 무엇일까? (2분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-feeling-v1.html): 보거나 듣거나 겪을 때 마음에 떠오르는 것을 느낌이라고 해요.
+- [교과의 말 — ‘까닭’은 무엇일까? (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-reason-v1.html): 왜 그런지 알려 주는 것을 까닭이라고 해요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
