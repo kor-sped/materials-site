@@ -1562,7 +1562,7 @@
 - [덧셈과 뺄셈 18 — □가 있는 식 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-addsub-18-v2.html): □는 모르는 수 · =는 양쪽이 같아요 · 넣어서 맞나 봐요. 약 4분, 자막이 있어요.
 - [덧셈과 뺄셈 19 — 몇십 더하기·빼기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-addsub-19-v1.html): 10묶음끼리 세요 · 10 더하면 십만 바뀌어요 · 낱개는 그대로. 약 4분, 자막이 있어요.
 - [덧셈과 뺄셈 20 — 두 자리 ± 한 자리 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-addsub-20-v2.html): 낱개는 낱개끼리 · 10묶음은 그대로 · 일의 자리 맞춰요. 약 3분, 자막이 있어요.
-- [덧셈과 뺄셈 21 — 두 자리 ± 두 자리 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-addsub-21-v4.html): 일은 일끼리 · 십은 십끼리 · 일의 자리부터. 약 4분, 자막이 있어요.
+- [덧셈과 뺄셈 21 — 두 자리 ± 두 자리 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-addsub-21-v3.html): 일은 일끼리 · 십은 십끼리 · 일의 자리부터. 약 4분, 자막이 있어요.
 - [덧셈과 뺄셈 22 — 받아올림 있는 덧셈 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-addsub-22-v3.html): 낱개 10개면 묶어요 · 묶음은 십 칸으로 · 받아올린 1을 써요. 약 4분, 자막이 있어요.
 - [덧셈과 뺄셈 22-1(보충) — 가로식 두 자리 + 한 자리 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-addsub-22-1-v1.html): 몇십까지 먼저 뛰어요 · 더할 수를 갈라요 · 남은 만큼 더 뛰어요. 약 4분, 자막이 있어요.
 - [덧셈과 뺄셈 23 — 받아내림 있는 뺄셈 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-addsub-23-v3.html): 모자라면 묶음을 풀어요 · 십 칸은 1 줄어요 · 뒤집어 빼지 않아요. 약 4분, 자막이 있어요.
@@ -1692,6 +1692,9 @@
 - [빼기를 거꾸로 풀어요 1 — 더하기는 바꿔도 같아요, 빼기는 달라요 영상 (1분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-miscon-sub-1-v1.html): 더하기는 바꿔도 같아요. 빼기는 바꾸면 달라요. 달걀로 보는 1분 영상이에요.
 - [빼기를 거꾸로 풀어요 2 — 뺄 수 있을까? 먼저 봐요 영상 (1분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-miscon-sub-2-v1.html): 앞의 수만큼 달걀을 놓고, 뺄 수 있는지 먼저 봐요. 모자라면 빌려 와요.
 - [빼기를 거꾸로 풀어요 3 — 모자라면 빌려 와요 (62 − 25) 영상 (1분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-miscon-sub-3-v1.html): 위에서 아래를 빼요. 모자라면 달걀 한 판을 빌려 와요. 62 − 25를 함께 풀어요.
+- [칸의 수와 자리 이름이 헷갈려요 1 — 칸이 몇 개일까요? 영상 (1분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-miscon-place-1-v1.html): 칸이 몇 개인지 물으면, 칸만 하나씩 짚어요. 숫자를 물으면 칸 안을 봐요.
+- [칸의 수와 자리 이름이 헷갈려요 2 — 이름은 오른쪽부터, 읽기는 왼쪽부터 영상 (1분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-miscon-place-2-v1.html): 자리 이름은 오른쪽부터 붙여요. 수는 왼쪽부터 읽어요. 영이 든 칸은 읽지 않고 지나가요.
+- [칸의 수와 자리 이름이 헷갈려요 3 — 같은 자리끼리 더해요 (5 + 61, 65 + 4) 영상 (1분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-miscon-place-3-v1.html): 한 칸짜리 수는 일의 자리에 써요. 같은 자리끼리, 한 번만 더해요.
 - [자료 1 — 같은 것·다른 것 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-1-v1.html): 색을 봐요 · 모양을 봐요 · 크기도 봐요. 약 4분, 자막이 있어요.
 - [자료 2 — 기준으로 나누기 영상 (4분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-2-v1.html): 기준을 정해요 · 하나씩 들어요 · 맞는 쟁반에 놓아요. 약 4분, 자막이 있어요.
 - [자료 3 — 세고 견주기 영상 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/math-data-3-v1.html): 줄 세워요 · 짝지어요 · 남은 것을 세요. 약 3분, 자막이 있어요.
