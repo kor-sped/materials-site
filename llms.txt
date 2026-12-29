@@ -724,6 +724,10 @@
 - [2학년 1학기 7단원 「마음을 담아서 말해요」 — 주제 영상 ② 겪은 일을 차례대로 말해요 (6분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-7-t2-v1.html): 언제, 어디서, 무엇을 했는지 넣어, 먼저 한 일부터 차례대로 말해요.
 - [2학년 1학기 7단원 「마음을 담아서 말해요」 — 주제 영상 ③ 생각이나 느낌을 넣어 말해요 (6분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-7-t3-v1.html): 겪은 일을 말할 때 그때의 생각이나 느낌도 넣어요. 느낌은 저마다 달라요.
 - [2학년 1학기 7단원 「마음을 담아서 말해요」 — 주제 영상 ④ 겪은 일을 발표해요 (6분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-7-t4-v1.html): 짧게 적고 연습한 다음, 듣는 사람을 보며 말끝까지 또박또박 말해요.
+- [2학년 1학기 7단원 「마음을 담아서 말해요」 — 주제 영상 ⑤ 듣는 사람의 마음을 생각해요 (6분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-7-t5-v1.html): 말하기 전에, 이 말을 들으면 친구의 마음이 어떨지 생각해요.
+- [2학년 1학기 7단원 「마음을 담아서 말해요」 — 주제 영상 ⑥ 고운 말로 바꾸어 말해요 (6분 26초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-7-t6-v1.html): 까닭을 말하고 「○○해 줄래?」 하고 부탁해요. 싫은 마음도 고운 말로 말해요.
+- [2학년 1학기 7단원 「마음을 담아서 말해요」 — 주제 영상 ⑦ 고마운, 미안한, 서운한 마음을 말해요 (6분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-7-t7-v1.html): 무슨 일이 있었는지와 내 마음을 함께 말해요.
+- [2학년 1학기 7단원 「마음을 담아서 말해요」 — 주제 영상 ⑧ 생각이 달라도 고운 말로 말해요 (6분 37초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-7-t8-v1.html): 친구의 말을 끝까지 듣고, 내 생각과 까닭을 고운 말로 말해요.
 - [2학년 1학기 8단원 「다양한 작품을 감상해요」 — 단원 전체 영상 (15분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-8-v1.html): 시는 분위기를 살려 낭송하고, 느낌은 내가 고른 방법으로 나타내고, 인형극 대본을 읽고 감상 글을 세 칸으로 써요. 영상, 자막이 있어요.
 - [2학년 1학기 8단원 「다양한 작품을 감상해요」 — 쉬운 영상 (1분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-8-easy-v1.html): 느낌은 말로, 그림으로, 글로, 몸으로 나타낼 수 있어요. 내가 골라요! 짧고 천천히.
 - [2학년 2학기 1단원 「장면을 상상하며」 — 단원 전체 영상 (13분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-1-v1.html): 상상 창문을 열고 장면 속으로 들어가요. 글에 없는 마음은 인물이 되어 속마음을 상상하고, 느낌은 까닭과 함께 바른 자세로 발표해요. 영상, 자막이 있어요.
@@ -998,6 +1002,7 @@
 - [교과의 말 — ‘정리’는 무엇일까? (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-organize-v1.html): 흩어진 것을 알아보기 쉽게 모으는 일을 정리라고 해요.
 - [교과의 말 — ‘표현’은 무엇일까? (2분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-express-v1.html): 마음이나 생각을 말과 글, 그림과 몸짓으로 나타내는 일을 표현이라고 해요.
 - [교과의 말 — ‘비슷하다’는 무슨 뜻일까? (2분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-similar-v1.html): 똑같지는 않지만 닮은 점이 많을 때 비슷하다고 해요.
+- [교과의 말 — ‘고운 말’은 무엇일까? (1분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-kind-words-v1.html): 듣는 사람의 마음을 생각하며 하는 바르고 따뜻한 말을 고운 말이라고 해요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
