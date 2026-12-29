@@ -714,6 +714,10 @@
 - [2학년 1학기 6단원 「자신의 생각을 표현해요」 — 주제 영상 ② 빼도 되는 문장을 찾아요 (6분 59초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-6-t2-v1.html): 문장을 하나 빼고 다시 읽어, 중요한 문장과 빼도 되는 문장을 구별해요.
 - [2학년 1학기 6단원 「자신의 생각을 표현해요」 — 주제 영상 ③ 이야기에서 중요한 내용을 찾아요 (6분 43초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-6-t3-v1.html): 누가 나오고, 무슨 일이 있었고, 어떻게 되었는지 찾아 세 칸에 써요.
 - [2학년 1학기 6단원 「자신의 생각을 표현해요」 — 주제 영상 ④ 중요한 내용을 한 문장으로 말해요 (6분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-6-t4-v1.html): 빼도 되는 문장은 빼고, 남은 내용을 이어 한 문장으로 말해요.
+- [2학년 1학기 6단원 「자신의 생각을 표현해요」 — 주제 영상 ⑤ 인물의 생각을 찾아요 (6분 52초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-6-t5-v1.html): 인물이 한 말과 행동에서, 무엇을 어떻게 하자는 생각인지 찾아요.
+- [2학년 1학기 6단원 「자신의 생각을 표현해요」 — 주제 영상 ⑥ 까닭을 찾아요 (6분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-6-t6-v1.html): “왜?” 하고 물으며, 생각과 잘 이어지는 까닭을 찾아요.
+- [2학년 1학기 6단원 「자신의 생각을 표현해요」 — 주제 영상 ⑦ 내 생각과 까닭을 말해요 (6분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-6-t7-v1.html): 내 생각을 먼저 말하고, 까닭을 이어 말해요.
+- [2학년 1학기 6단원 「자신의 생각을 표현해요」 — 주제 영상 ⑧ 생각을 글과 그림으로 나타내요 (6분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-6-t8-v1.html): 생각 한 문장, 까닭 한 문장, 어울리는 그림으로 생각 쪽지를 만들어요.
 - [2학년 1학기 7단원 「마음을 담아서 말해요」 — 단원 전체 영상 (13분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-7-v1.html): 겪은 일은 세 문장으로 바르게 서서 발표하고, 친구 마음을 생각하며 고운 말로 말해요. 14분 영상, 자막이 있어요.
 - [2학년 1학기 7단원 「마음을 담아서 말해요」 — 쉬운 영상 (2분 9초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-7-easy-v1.html): 말하기 전에 멈추고, 친구 마음을 생각하고, 고운 말로 바꿔요! 짧고 천천히.
 - [2학년 1학기 8단원 「다양한 작품을 감상해요」 — 단원 전체 영상 (15분 13초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-8-v1.html): 시는 분위기를 살려 낭송하고, 느낌은 내가 고른 방법으로 나타내고, 인형극 대본을 읽고 감상 글을 세 칸으로 써요. 영상, 자막이 있어요.
@@ -988,6 +992,7 @@
 - [교과의 말 — ‘구별’은 무엇일까? (2분 4초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-distinguish-v1.html): 무엇이 다른지 알고 가려내는 것을 구별이라고 해요.
 - [교과의 말 — ‘방법’은 무엇일까? (2분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-method-v1.html): 어떤 일을 어떻게 하는지를 방법이라고 해요.
 - [교과의 말 — ‘정리’는 무엇일까? (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-organize-v1.html): 흩어진 것을 알아보기 쉽게 모으는 일을 정리라고 해요.
+- [교과의 말 — ‘표현’은 무엇일까? (2분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-express-v1.html): 마음이나 생각을 말과 글, 그림과 몸짓으로 나타내는 일을 표현이라고 해요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
