@@ -700,6 +700,10 @@
 - [2학년 1학기 4단원 「분위기를 살려 읽어요」 — 주제 영상 ⑧ 시를 골라 낭송해요 (6분 57초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-4-t8-v1.html): 마음에 드는 시를 골라 옮겨 쓰고, 연습하고, 분위기를 살려 낭송해요.
 - [2학년 1학기 5단원 「마음을 짐작해요」 — 단원 전체 영상 (14분 12초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-5-v1.html): 말 · 행동 · 얼굴을 보고 친구의 마음을 짐작해요. 소리가 같은 낱말은 뜻을 보고 골라요. 14분 영상, 자막이 있어요.
 - [2학년 1학기 5단원 「마음을 짐작해요」 — 쉬운 영상 (1분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-5-easy-v1.html): 말, 행동, 얼굴을 보면 마음이 보여요! 짧고 천천히.
+- [2학년 1학기 5단원 「마음을 짐작해요」 — 주제 영상 ① 마음을 나타내는 말을 알아봐요 (6분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-5-t1-v1.html): 걱정돼요 · 고마워요 · 뿌듯해요 · 설레요, 마음을 나타내는 말과 그 마음이 드는 일을 알아봐요.
+- [2학년 1학기 5단원 「마음을 짐작해요」 — 주제 영상 ② 말과 행동을 보고 마음을 짐작해요 (6분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-5-t2-v1.html): 인물이 한 말과 행동을 찾아, 어떤 마음인지 ‘것 같아요’로 말해요.
+- [2학년 1학기 5단원 「마음을 짐작해요」 — 주제 영상 ③ 까닭을 들어 마음을 말해요 (6분 58초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-5-t3-v1.html): 얼굴과 일어난 일도 함께 보고, ‘보니’로 까닭과 마음을 이어 말해요.
+- [2학년 1학기 5단원 「마음을 짐작해요」 — 주제 영상 ④ 이야기를 읽으며 마음을 짐작해요 (6분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-5-t4-v1.html): 이야기에서 바뀌는 마음을 따라가고, 나라면 어땠을지 떠올려요.
 - [2학년 1학기 6단원 「자신의 생각을 표현해요」 — 단원 전체 영상 (14분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-6-v1.html): 중요한 내용을 꾀 셋으로 찾고, 내 생각을 까닭과 함께 말해요. 14분 영상, 자막이 있어요.
 - [2학년 1학기 6단원 「자신의 생각을 표현해요」 — 쉬운 영상 (2분 7초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-6-easy-v1.html): 내 생각을 말할 때는 "왜냐하면" 하고 까닭도 말해요! 짧고 천천히.
 - [2학년 1학기 7단원 「마음을 담아서 말해요」 — 단원 전체 영상 (13분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-7-v1.html): 겪은 일은 세 문장으로 바르게 서서 발표하고, 친구 마음을 생각하며 고운 말로 말해요. 14분 영상, 자막이 있어요.
@@ -971,6 +975,8 @@
 - [교과의 말 — ‘살펴보다’는 무엇일까? (2분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-examine-v1.html): 하나하나 자세히 보는 것을 살펴본다고 해요.
 - [교과의 말 — ‘주의하다’는 무엇일까? (2분 4초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-attention-v1.html): 마음을 모아 조심하는 것을 주의한다고 해요.
 - [교과의 말 — ‘분위기’는 무엇일까? (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-atmosphere-v1.html): 어떤 곳이나 글에서 느껴지는 느낌을 분위기라고 해요.
+- [교과의 말 — ‘표정’은 무엇일까? (1분 59초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-expression-v1.html): 마음이 얼굴에 나타난 모습을 표정이라고 해요.
+- [교과의 말 — ‘행동’은 무엇일까? (1분 55초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-action-v1.html): 몸을 움직여 하는 일을 행동이라고 해요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
