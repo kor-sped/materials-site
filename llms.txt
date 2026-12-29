@@ -496,6 +496,10 @@
 - [3학년 1학기 4단원 「중요한 내용을 찾아요」 — 쉬운 영상 (2분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-3-1-4-easy-v1.html): 다 덮는 우산 문장을 찾아요. 짧고 천천히.
 - [2학년 1학기 3단원 「겪은 일을 나타내요」 — 꾸며 주는 말과 일기 쓰기 영상 (14분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-3-v1.html): '어떤?' '어떻게?' 하고 물으면 꾸며 주는 말을 찾아요. 오늘 한 일 하나를 네 칸 일기로 써요. 14분 영상, 자막이 있어요.
 - [2학년 1학기 3단원 「겪은 일을 나타내요」 — 쉬운 영상 (2분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-3-easy-v1.html): 오늘 한 일을 두 문장으로 써요. 짧고 천천히.
+- [2학년 1학기 3단원 「겪은 일을 나타내요」 — 주제 영상 ① 이름을 꾸며 주는 말을 알아요 (6분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-3-t1-v1.html): ‘어떤?’에 대답하는 말을 찾고, 꾸밀 말 앞에 넣어요.
+- [2학년 1학기 3단원 「겪은 일을 나타내요」 — 주제 영상 ② 움직임을 꾸며 주는 말을 알아요 (6분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-3-t2-v1.html): ‘어떻게?’에 대답하는 말을 찾고, 움직임을 나타내는 말 앞에 넣어요.
+- [2학년 1학기 3단원 「겪은 일을 나타내요」 — 주제 영상 ③ 꾸며 주는 말을 넣어 문장을 써요 (6분 45초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-3-t3-v1.html): 짧은 문장을 쓰고, ‘어떤?’과 ‘어떻게?’를 물어 자세한 문장으로 바꿔요.
+- [2학년 1학기 3단원 「겪은 일을 나타내요」 — 주제 영상 ④ 꾸며 주는 말이 든 문장을 읽어요 (6분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-3-t4-v1.html): 꾸며 주는 말을 찾고, 뒤에 오는 말과 이어서 읽으며 모습을 떠올려요.
 - [6학년 2학기 1단원 「깊이 있게 감상해요」 — 단원 전체 영상 (16분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-6-2-1-v2.html): 제목, 되풀이되는 말, 작가 이야기를 단서로 작가가 하고 싶었던 말을 짐작해요. 이야기는 네 걸음으로 짧게 줄여 친구에게 소개해요. 영상, 자막이 있어요.
 - [6학년 2학기 1단원 「깊이 있게 감상해요」 — 쉬운 영상 (1분 14초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-6-2-1-easy-v2.html): 되풀이되는 말과 작가 이야기, 단서 둘을 함께 보면 작가의 마음이 보여요. 짧고 천천히.
 - [6학년 2학기 2단원 「궁금한 점을 해결해요」 — 단원 전체 영상 (17분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-6-2-2-v1.html): 궁금한 일은 그 일을 하는 분께 물어봐요. 면담을 준비하고, 묻고 듣고 더 묻고, 정리하는 법을 배워요. 영상, 자막이 있어요.
@@ -948,6 +952,8 @@
 - [교과의 말 — ‘수수께끼’는 무엇일까? (2분 6초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-riddle-v1.html): 힌트를 듣고 답을 알아맞히는 놀이를 수수께끼라고 해요.
 - [교과의 말 — ‘느낌’은 무엇일까? (2분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-feeling-v1.html): 보거나 듣거나 겪을 때 마음에 떠오르는 것을 느낌이라고 해요.
 - [교과의 말 — ‘까닭’은 무엇일까? (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-reason-v1.html): 왜 그런지 알려 주는 것을 까닭이라고 해요.
+- [교과의 말 — ‘꾸며 주는 말’은 무엇일까? (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-modifier-v1.html): 뒤에 오는 말을 자세하게 해 주는 말을 꾸며 주는 말이라고 해요.
+- [교과의 말 — ‘떠올리다’는 무엇일까? (2분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-recall-v1.html): 전에 보거나 겪은 일을 다시 생각하는 것을 떠올린다고 해요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
