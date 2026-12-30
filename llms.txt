@@ -750,6 +750,10 @@
 - [2학년 2학기 1단원 「장면을 상상하며」 — 주제 영상 ⑧ 바른 자세로 발표하고 나를 돌아봐요 (6분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-1-t8-v1.html): 작품 이름, 마음에 남은 부분, 느낌과 까닭을 차례로 발표하고 잘한 점을 찾아요.
 - [2학년 2학기 2단원 「서로 존중해요」 — 단원 전체 영상 (11분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-2-v1.html): 고운 말, 칭찬, 조언, 마음을 알아주는 말로 친구와 마음 다리를 튼튼하게 놓아요. 영상, 자막이 있어요.
 - [2학년 2학기 2단원 「서로 존중해요」 — 쉬운 영상 (1분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-2-easy-v1.html): 친구 말에는 "그랬구나" 하고 마음을 알아줘요. 짧고 천천히.
+- [2학년 2학기 2단원 「서로 존중해요」 — 주제 영상 ① 서로 존중하며 대화해요 (6분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-2-t1-v1.html): 친구의 말과 마음을 소중하게 여기며 말을 주고받아요. 생각이 달라도 끝까지 들어요.
+- [2학년 2학기 2단원 「서로 존중해요」 — 주제 영상 ② 고운 말은 목소리와 얼굴도 고와요 (6분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-2-t2-v1.html): 같은 말도 목소리와 얼굴에 따라 다르게 들려요. 낱말과 목소리와 얼굴을 함께 살펴봐요.
+- [2학년 2학기 2단원 「서로 존중해요」 — 주제 영상 ③ 고운 말로 부탁하고 거절해요 (6분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-2-t3-v1.html): 이름을 부르고 필요한 것을 물어봐요. 거절할 때는 까닭과 다른 방법을 말해요.
+- [2학년 2학기 2단원 「서로 존중해요」 — 주제 영상 ④ 콕 집어서 칭찬해요 (6분 37초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-2-t4-v1.html): 친구가 한 일과 좋은 점을 이어서 말해요. 칭찬을 들으면 「고마워.」 하고 받아요.
 - [2학년 2학기 3단원 「내용을 살펴요」 — 단원 전체 영상 (12분 15초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-3-v1.html): 설명하는 글을 읽고 중심 내용을 찾고, 좋아하는 물건을 다섯 칸으로 살펴 설명하는 글을 써요. 영상, 자막이 있어요.
 - [2학년 2학기 3단원 「내용을 살펴요」 — 쉬운 영상 (1분 51초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-3-easy-v1.html): 물건을 모양 · 색 · 크기 · 느낌 · 쓰임 다섯 칸으로 설명해요. 짧고 천천히.
 - [2학년 2학기 4단원 「마음을 전해요」 — 단원 전체 영상 (13분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-4-v1.html): 문장의 종류를 알아보고, 쪽지에 담긴 마음을 찾고, 이야기 속 인물에게 내 마음을 전해요. 영상, 자막이 있어요.
@@ -1023,6 +1027,7 @@
 - [교과의 말 — ‘대본’은 무슨 뜻일까? (2분 2초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-script-v1.html): 인물이 할 말과 행동을 적은 글이 대본이에요.
 - [교과의 말 — ‘상상’은 무슨 뜻일까? (2분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-imagine-v1.html): 겪지 않은 일이나 보지 못한 것을 머릿속에 그려 보는 것이 상상이에요.
 - [교과의 말 — ‘속마음’은 무슨 뜻일까? (2분 5초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-inner-v1.html): 겉으로 말하지 않고 마음속에 담아 둔 마음이 속마음이에요.
+- [교과의 말 — ‘존중’은 무슨 뜻일까? (2분 0초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-respect-v1.html): 다른 사람의 말과 마음을 소중하게 여기는 것이 존중이에요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
