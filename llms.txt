@@ -740,6 +740,10 @@
 - [2학년 1학기 8단원 「다양한 작품을 감상해요」 — 주제 영상 ⑧ 감상 글을 세 칸으로 써요 (6분 15초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-8-t8-v1.html): 작품의 제목, 마음에 남은 장면, 느낌과 까닭을 한 칸씩 써요.
 - [2학년 2학기 1단원 「장면을 상상하며」 — 단원 전체 영상 (13분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-1-v1.html): 상상 창문을 열고 장면 속으로 들어가요. 글에 없는 마음은 인물이 되어 속마음을 상상하고, 느낌은 까닭과 함께 바른 자세로 발표해요. 영상, 자막이 있어요.
 - [2학년 2학기 1단원 「장면을 상상하며」 — 쉬운 영상 (1분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-1-easy-v1.html): 무엇이 보여요? 무엇이 들려요? 어떤 느낌이 나요? 세 창문을 열고 장면 속으로! 짧고 천천히.
+- [2학년 2학기 1단원 「장면을 상상하며」 — 주제 영상 ① 글을 읽고 장면을 떠올려요 (6분 22초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-1-t1-v1.html): 내가 글 속에 있다고 생각하며 보이는 것, 들리는 것, 느껴지는 것을 떠올려요.
+- [2학년 2학기 1단원 「장면을 상상하며」 — 주제 영상 ② 떠오르는 장면은 사람마다 달라요 (6분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-1-t2-v1.html): 같은 글을 읽어도 떠오르는 장면은 달라요. 글의 어느 말에서 떠올랐는지 말해요.
+- [2학년 2학기 1단원 「장면을 상상하며」 — 주제 영상 ③ 시에서 재미있는 표현을 찾아요 (6분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-1-t3-v1.html): 흉내 내는 말, 되풀이하는 말, 사람처럼 나타낸 말을 찾고 왜 재미있는지 말해요.
+- [2학년 2학기 1단원 「장면을 상상하며」 — 주제 영상 ④ 시를 읽은 느낌을 까닭과 함께 말해요 (6분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-1-t4-v1.html): 느낌과 까닭을 함께 말해요. 까닭은 내용, 인물의 마음, 재미있는 표현, 겪은 일에서 찾아요.
 - [2학년 2학기 2단원 「서로 존중해요」 — 단원 전체 영상 (11분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-2-v1.html): 고운 말, 칭찬, 조언, 마음을 알아주는 말로 친구와 마음 다리를 튼튼하게 놓아요. 영상, 자막이 있어요.
 - [2학년 2학기 2단원 「서로 존중해요」 — 쉬운 영상 (1분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-2-easy-v1.html): 친구 말에는 "그랬구나" 하고 마음을 알아줘요. 짧고 천천히.
 - [2학년 2학기 3단원 「내용을 살펴요」 — 단원 전체 영상 (12분 15초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-2-3-v1.html): 설명하는 글을 읽고 중심 내용을 찾고, 좋아하는 물건을 다섯 칸으로 살펴 설명하는 글을 써요. 영상, 자막이 있어요.
@@ -1013,6 +1017,7 @@
 - [교과의 말 — ‘고운 말’은 무엇일까? (1분 53초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-kind-words-v1.html): 듣는 사람의 마음을 생각하며 하는 바르고 따뜻한 말을 고운 말이라고 해요.
 - [교과의 말 — ‘감상’은 무슨 뜻일까? (2분 1초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-appreciation-v1.html): 작품을 보고 들으며 느끼고 생각하는 것이 감상이에요.
 - [교과의 말 — ‘대본’은 무슨 뜻일까? (2분 2초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-script-v1.html): 인물이 할 말과 행동을 적은 글이 대본이에요.
+- [교과의 말 — ‘상상’은 무슨 뜻일까? (2분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-imagine-v1.html): 겪지 않은 일이나 보지 못한 것을 머릿속에 그려 보는 것이 상상이에요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
