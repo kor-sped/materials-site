@@ -2028,18 +2028,18 @@
 
 ## 일상생활
 
-- [생활 속 위험 요소 — 위험을 알아봐요 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-daily-safe-7-v1.html): 위험한 소리와 표시를 알고, 위험할 때 멈춰요·봐요·말해요. 3분 영상, 자막이 있어요.
-- [생활 속 위험 요소 — 쉬운 영상 (1분 20초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-daily-safe-7-easy-v1.html): 위험하면 멈춰요! 짧고 천천히.
+- [생활 속 위험 요소 — 위험을 알아봐요 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-daily-safe-7-v2.html): 위험한 소리와 표시를 알고, 위험할 때 멈춰요·봐요·말해요. 3분 영상, 자막이 있어요.
+- [생활 속 위험 요소 — 쉬운 영상 (1분 20초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/sped-daily-safe-7-easy-v2.html): 위험하면 멈춰요! 짧고 천천히.
 - [「선생님 춤」 — 춤추기·몸풀기 (3D 애니메이션, 8초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/film-teacher-dance-a-v1.html): 선생님이 춤을 춰요. 따라 해 볼까요?
 - [「몸을 숙여 인사해요」 — 인사하기 (3D 애니메이션, 7초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/greeting-bow-puppy-v1.html): 몸을 숙여 "안녕하세요" 해요. 따라 해 볼까요?
 
 ## 행동수정 지원
 
 - [행동지원 기초 양식 4장 — ABC 기록지·기록표·BIP 틀·목표 문장](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%ED%96%89%EB%8F%99%EC%A7%80%EC%9B%90-%EA%B8%B0%EC%B4%88%EC%96%91%EC%8B%9D/%ED%96%89%EB%8F%99%EC%A7%80%EC%9B%90-%EA%B8%B0%EC%B4%88%EC%96%91%EC%8B%9D-v1.html): 아이의 행동을 기록하고 도울 계획을 세우는 선생님용 종이예요.
-- [「화를 바르게 내기」 — 영상 (10분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/bhv-anger-say-it-v4.html): 화가 나는 건 괜찮아요. 몸을 보고, 마음에 이름을 붙이고, 숨을 쉬고, 말로 알려 줘요. 자막이 있어요.
-- [「화를 바르게 내기」 — 쉬운 영상 (2분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/bhv-anger-say-it-easy-v1.html): 몸, 이름, 숨, 그리고 말. 짧고 천천히.
-- [「착한 척보다 솔직하게」 — 영상 (10분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/bhv-honest-me-v1.html): 싫다고 말해도 괜찮아요. 친구 마음도, 내 마음도 챙겨요. 화 뒤에 숨은 마음에게 먼저 말을 걸어요. 자막이 있어요.
-- [「착한 척보다 솔직하게」 — 쉬운 영상 (2분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/bhv-honest-me-easy-v1.html): 참지 말고 부드럽게, "미안, 이번에는 어려워." 짧고 천천히.
+- [「화를 바르게 내기」 — 영상 (10분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/bhv-anger-say-it-v5.html): 화가 나는 건 괜찮아요. 몸을 보고, 마음에 이름을 붙이고, 숨을 쉬고, 말로 알려 줘요. 자막이 있어요.
+- [「화를 바르게 내기」 — 쉬운 영상 (2분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/bhv-anger-say-it-easy-v2.html): 몸, 이름, 숨, 그리고 말. 짧고 천천히.
+- [「착한 척보다 솔직하게」 — 영상 (10분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/bhv-honest-me-v2.html): 싫다고 말해도 괜찮아요. 친구 마음도, 내 마음도 챙겨요. 화 뒤에 숨은 마음에게 먼저 말을 걸어요. 자막이 있어요.
+- [「착한 척보다 솔직하게」 — 쉬운 영상 (2분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/bhv-honest-me-easy-v2.html): 참지 말고 부드럽게, "미안, 이번에는 어려워." 짧고 천천히.
 - [「콩이와 뭉치의 마음 낱말」 — 그림책 (낱말 71개)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%A7%88%EC%9D%8C-%EB%82%B1%EB%A7%90-%EA%B7%B8%EB%A6%BC%EC%B1%85/%EC%BD%A9%EC%9D%B4%EC%99%80-%EB%AD%89%EC%B9%98%EC%9D%98-%EB%A7%88%EC%9D%8C-%EB%82%B1%EB%A7%90-v1.html): 콩이와 뭉치의 얼굴을 보고 마음 낱말을 맞혀요. 힌트가 세 번 있어요. 🔊 누르면 선생님이 읽어 줘요.
 - [「콩이와 뭉치의 마음 낱말」 — 영상 (10분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/kongi-feeling-words-video-v2.html): 콩이와 뭉치의 얼굴을 보고 마음 낱말을 들어요. 마지막에 내 마음도 말해 봐요. 자막이 있어요.
 - [「콩이와 뭉치의 마음 낱말」 컷아웃 영상 — 기쁨 낱말 20개 (3분 11초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/kongi-cutout-joy-v2.html): 콩이와 뭉치가 움직여요. 기쁨 낱말 20개를 보고 들어요. 내 마음과 같은 낱말을 찾아봐요.
