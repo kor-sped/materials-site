@@ -1836,15 +1836,40 @@
 - [수 가르기와 모으기 조작 연습 — 두 자리 수를 십 막대와 낱개로(자릿값)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EC%A1%B0%EC%9E%91-%EC%88%98%ED%95%99/%EC%A1%B0%EC%9E%91-%EC%88%98-%EA%B0%80%EB%A5%B4%EA%B8%B0-v1.html): 블록을 눌러 십 막대와 낱개로 갈라 봐요. 숫자 카드를 겹쳐 다시 모아요.
 - [한 자리 수 덧셈 조작 연습 — 받아올림 없는 덧셈 · 10 만들기 · 받아올림 있는 덧셈](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EC%A1%B0%EC%9E%91-%EC%88%98%ED%95%99/%EC%A1%B0%EC%9E%91-%ED%95%9C-%EC%9E%90%EB%A6%AC-%EB%8D%A7%EC%85%88-v1.html): 블록을 눌러 위로 옮겨 10을 만들어요. 남은 수를 세어 10과 더해요.
 
-## 영어
+## 통합교과
 
-- [알파벳 대문자 · 소문자 ① A ~ F (4분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-1-v1.html): A부터 F까지, 영어 글자를 보고 같이 써요. 자막이 있어요.
-- [알파벳 대문자 · 소문자 ② G ~ M (4분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-2-v1.html): G부터 M까지, 영어 글자를 보고 같이 써요. 자막이 있어요.
-- [알파벳 대문자 · 소문자 ③ N ~ T (4분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-3-v1.html): N부터 T까지, 영어 글자를 보고 같이 써요. 자막이 있어요.
-- [알파벳 대문자 · 소문자 ④ U ~ Z (4분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-4-v1.html): U부터 Z까지, 영어 글자를 보고 같이 써요. 자막이 있어요.
-- [알파벳 대문자 · 소문자 ⑤ 쉬운 낱말 12 (4분 14초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-5-v1.html): 쉬운 낱말 12개, 영어 글자를 보고 같이 써요. 자막이 있어요.
-- [알파벳 대문자 · 소문자 쉬운 영상: c · a · t (1분 6초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-easy-v1.html): c · a · t 세 글자로 cat, 영어 글자를 보고 같이 써요. 자막이 있어요.
-- [알파벳 따라 쓰기 — A~Z 대문자 · 소문자, 손가락이나 펜으로](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EC%A1%B0%EC%9E%91-%EC%98%81%EC%96%B4/%EC%A1%B0%EC%9E%91-%EC%95%8C%ED%8C%8C%EB%B2%B3-%EB%94%B0%EB%9D%BC%EC%93%B0%EA%B8%B0-v2.html): 알파벳을 손가락으로 따라 써 봐요. 먼저 보고, 따라 쓰고, 기억해서 써요.
+- [2학년 2학기 「기억」 — 단원 전체 영상 (16분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-memory-v1.html): 떠올려요, 돌아봐요, 내다봐요 — 세 길로 이 학년의 기억을 만나고 삼 학년을 준비해요. 자막이 있어요.
+- [2학년 2학기 「기억」 — 쉬운 영상 (1분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-memory-easy-v1.html): 운동회 사진 한 장으로 기억을 떠올리고, 아쉬운 일을 돌아보고, 삼 학년을 내다봐요.
+- [2학년 2학기 「물건」 — 단원 전체 영상 (16분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-thing-v1.html): 바꿔 봐요, 모두를 도와요, 만들어 놀아요 — 세 길로 우리 곁의 물건을 만나요. 자막이 있어요.
+- [2학년 2학기 「물건」 — 쉬운 영상 (1분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-thing-easy-v1.html): 연필에 지우개를 더하면 잃어버리지 않아요. 누구나 편한 물건을 생각하고, 종이컵 피리를 만들어요.
+- [2학년 2학기 「인물」 — 단원 전체 영상 (15분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-person-v1.html): 본받아요, 살펴봐요, 새롭게 해요 — 세 길로 옛날과 지금과 앞으로의 인물을 만나요. 자막이 있어요.
+- [2학년 2학기 「인물」 — 쉬운 영상 (1분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-person-easy-v1.html): 세종대왕은 한글을 만들었어요. 옛날과 지금의 시계를 보고, 내 이름을 꾸며요.
+- [2학년 2학기 「계절」 — 단원 전체 영상 (14분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-season-v1.html): 알아봐요, 느껴요, 준비해요 — 세 길로 돌고 도는 사계절을 만나요. 자막이 있어요.
+- [2학년 2학기 「계절」 — 쉬운 영상 (1분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-season-easy-v1.html): 가을은 선선해요. 바스락 소리를 느끼고, 겨울을 준비해요.
+- [2학년 1학기 「세계」 — 단원 전체 영상 (15분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-world-v1.html): 알아봐요, 즐겨요, 존중해요 — 세 길로 세계를 만나요. 다른 것은 틀린 것이 아니에요. 자막이 있어요.
+- [2학년 1학기 「세계」 — 쉬운 영상 (1분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-world-easy-v1.html): 나라마다 인사말이 달라요. 친구 나라 말로 인사해요.
+- [2학년 1학기 「마을」 — 단원 전체 영상 (13분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-village-v1.html): 살펴봐요, 함께해요, 즐겨요 — 세 길로 우리 마을을 만나요. 자막이 있어요.
+- [2학년 1학기 「마을」 — 쉬운 영상 (1분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-village-easy-v1.html): 도서관에서 살펴봐요, 함께해요, 즐겨요. 도서관에서는 조용히 말해요.
+- [2학년 1학기 「자연」 — 단원 전체 영상 (13분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-nature-v1.html): 느껴요, 알아봐요, 함께 살아요 — 세 길로 우리 둘레의 자연을 만나요. 자막이 있어요.
+- [2학년 1학기 「자연」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-nature-easy-v1.html): 꽃을 만나면 느껴요, 알아봐요, 함께 살아요. 꽃은 꺾지 않고 눈으로 봐요.
+- [2학년 1학기 「나」 — 단원 전체 영상 (15분 5초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-me-v1.html): 내 몸, 내 마음, 내 습관, 좋아하는 것, 꿈 — 다섯 열쇠로 나를 찾아봐요. 자막이 있어요.
+- [2학년 1학기 「나」 — 쉬운 영상 (1분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-me-easy-v1.html): 좋아하는 것, 잘하는 것, 하고 싶은 것. 세 마디로 나를 소개해요.
+- [1학년 1학기 「학교」 — 단원 전체 영상 (7분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-school-v2.html): 학교에 어떤 곳이 있는지, 학교에서 지킬 약속, 친구와 즐겁게 노는 법을 알아요. 8분 영상, 자막이 있어요.
+- [1학년 1학기 「학교」 — 쉬운 영상 (1분 18초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-school-easy-v2.html): 아플 때는 보건실, 배고플 때는 급식실! 짧고 천천히.
+- [1학년 1학기 「사람들」 — 단원 전체 영상 (8분 18초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-people-v1.html): 내 둘레의 사람들을 알고, 마음을 알아 배려하고, 함께 어울리는 법을 알아요. 8분 영상, 자막이 있어요.
+- [1학년 1학기 「사람들」 — 쉬운 영상 (1분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-people-easy-v1.html): 친구가 슬퍼 보이면 "괜찮아?" 웃으면 "멋지다!" 짧고 천천히.
+- [1학년 1학기 「우리나라」 — 단원 전체 영상 (8분 4초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-korea-v1.html): 우리나라의 모습을 알고, 우리 문화를 즐기고, 소중히 여겨요. 8분 영상, 자막이 있어요.
+- [1학년 1학기 「우리나라」 — 쉬운 영상 (1분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-korea-easy-v1.html): 태극기는 빨강과 파랑, 우리나라 꽃은 무궁화. 짧고 천천히.
+- [1학년 1학기 「탐험」 — 단원 전체 영상 (9분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-explore-v2.html): 궁금한 곳을 상상하고, 책에서 찾아보고, 그리고 만들어서 나타내요. 9분 영상, 자막이 있어요.
+- [1학년 1학기 「탐험」 — 쉬운 영상 (1분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-explore-easy-v1.html): 우주선을 타고, 우주복을 입고, 가방을 메면 준비 끝. 짧고 천천히.
+- [1학년 2학기 「하루」 — 단원 전체 영상 (10분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-day-v1.html): 해가 뜨고 지는 하루를 알고, 건강하게 보내고, 오늘을 소중히 여겨요. 10분 영상, 자막이 있어요.
+- [1학년 2학기 「하루」 — 쉬운 영상 (1분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-day-easy-v1.html): 아침, 낮, 저녁, 밤. 하루의 차례를 짧고 천천히.
+- [1학년 2학기 「약속」 — 단원 전체 영상 (11분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-promise-v1.html): 지구를 위한 약속과 어린이를 위한 약속을 찾아 약속 나무를 채워요. 12분 영상, 자막이 있어요.
+- [1학년 2학기 「약속」 — 쉬운 영상 (1분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-promise-easy-v1.html): 물을 잠가요, 불을 꺼요, 내 물병을 써요. 약속 셋을 짧고 천천히.
+- [1학년 2학기 「상상」 — 단원 전체 영상 (13분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-imagine-v1.html): 감각으로 느끼고, 다르게 보고, "만약에!" 상상하고, 여러 가지로 나타내고, 친구 생각도 좋아해요. 14분 영상, 자막이 있어요.
+- [1학년 2학기 「상상」 — 쉬운 영상 (1분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-imagine-easy-v1.html): 컵 하나로 모자, 망원경, 꽃병을 상상해요. 짧고 천천히.
+- [1학년 2학기 「이야기」 — 단원 전체 영상 (13분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-story-v1.html): 내가 겪은 일을 떠올리고, 알아보고, 함께 만들고, 발표회에서 보여 줘요. 14분 영상, 자막이 있어요.
+- [1학년 2학기 「이야기」 — 쉬운 영상 (1분 45초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-story-easy-v1.html): 기억에 남는 일 하나를 세 마디로 들려줘요. 짧고 천천히.
 
 ## 사회
 
@@ -1971,40 +1996,15 @@
 - [세계지도 — 대륙 7개, 바다 5개 (3분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/continents-oceans-v2.html): 세계지도에서 큰 땅 7개와 큰 바다 5개를 알아봐요. 3분 영상, 자막이 있어요.
 - [대륙 이동 — 2억 년 타임랩스 (2분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/continental-drift-v2.html): 아주 옛날부터 지금까지 땅이 움직인 모습을 2분 영상으로 봐요. 자막이 있어요.
 
-## 통합교과
+## 영어
 
-- [2학년 2학기 「기억」 — 단원 전체 영상 (16분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-memory-v1.html): 떠올려요, 돌아봐요, 내다봐요 — 세 길로 이 학년의 기억을 만나고 삼 학년을 준비해요. 자막이 있어요.
-- [2학년 2학기 「기억」 — 쉬운 영상 (1분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-memory-easy-v1.html): 운동회 사진 한 장으로 기억을 떠올리고, 아쉬운 일을 돌아보고, 삼 학년을 내다봐요.
-- [2학년 2학기 「물건」 — 단원 전체 영상 (16분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-thing-v1.html): 바꿔 봐요, 모두를 도와요, 만들어 놀아요 — 세 길로 우리 곁의 물건을 만나요. 자막이 있어요.
-- [2학년 2학기 「물건」 — 쉬운 영상 (1분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-thing-easy-v1.html): 연필에 지우개를 더하면 잃어버리지 않아요. 누구나 편한 물건을 생각하고, 종이컵 피리를 만들어요.
-- [2학년 2학기 「인물」 — 단원 전체 영상 (15분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-person-v1.html): 본받아요, 살펴봐요, 새롭게 해요 — 세 길로 옛날과 지금과 앞으로의 인물을 만나요. 자막이 있어요.
-- [2학년 2학기 「인물」 — 쉬운 영상 (1분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-person-easy-v1.html): 세종대왕은 한글을 만들었어요. 옛날과 지금의 시계를 보고, 내 이름을 꾸며요.
-- [2학년 2학기 「계절」 — 단원 전체 영상 (14분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-season-v1.html): 알아봐요, 느껴요, 준비해요 — 세 길로 돌고 도는 사계절을 만나요. 자막이 있어요.
-- [2학년 2학기 「계절」 — 쉬운 영상 (1분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-2-season-easy-v1.html): 가을은 선선해요. 바스락 소리를 느끼고, 겨울을 준비해요.
-- [2학년 1학기 「세계」 — 단원 전체 영상 (15분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-world-v1.html): 알아봐요, 즐겨요, 존중해요 — 세 길로 세계를 만나요. 다른 것은 틀린 것이 아니에요. 자막이 있어요.
-- [2학년 1학기 「세계」 — 쉬운 영상 (1분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-world-easy-v1.html): 나라마다 인사말이 달라요. 친구 나라 말로 인사해요.
-- [2학년 1학기 「마을」 — 단원 전체 영상 (13분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-village-v1.html): 살펴봐요, 함께해요, 즐겨요 — 세 길로 우리 마을을 만나요. 자막이 있어요.
-- [2학년 1학기 「마을」 — 쉬운 영상 (1분 35초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-village-easy-v1.html): 도서관에서 살펴봐요, 함께해요, 즐겨요. 도서관에서는 조용히 말해요.
-- [2학년 1학기 「자연」 — 단원 전체 영상 (13분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-nature-v1.html): 느껴요, 알아봐요, 함께 살아요 — 세 길로 우리 둘레의 자연을 만나요. 자막이 있어요.
-- [2학년 1학기 「자연」 — 쉬운 영상 (1분 30초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-nature-easy-v1.html): 꽃을 만나면 느껴요, 알아봐요, 함께 살아요. 꽃은 꺾지 않고 눈으로 봐요.
-- [2학년 1학기 「나」 — 단원 전체 영상 (15분 5초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-me-v1.html): 내 몸, 내 마음, 내 습관, 좋아하는 것, 꿈 — 다섯 열쇠로 나를 찾아봐요. 자막이 있어요.
-- [2학년 1학기 「나」 — 쉬운 영상 (1분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-2-1-me-easy-v1.html): 좋아하는 것, 잘하는 것, 하고 싶은 것. 세 마디로 나를 소개해요.
-- [1학년 1학기 「학교」 — 단원 전체 영상 (7분 47초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-school-v2.html): 학교에 어떤 곳이 있는지, 학교에서 지킬 약속, 친구와 즐겁게 노는 법을 알아요. 8분 영상, 자막이 있어요.
-- [1학년 1학기 「학교」 — 쉬운 영상 (1분 18초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-school-easy-v2.html): 아플 때는 보건실, 배고플 때는 급식실! 짧고 천천히.
-- [1학년 1학기 「사람들」 — 단원 전체 영상 (8분 18초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-people-v1.html): 내 둘레의 사람들을 알고, 마음을 알아 배려하고, 함께 어울리는 법을 알아요. 8분 영상, 자막이 있어요.
-- [1학년 1학기 「사람들」 — 쉬운 영상 (1분 34초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-people-easy-v1.html): 친구가 슬퍼 보이면 "괜찮아?" 웃으면 "멋지다!" 짧고 천천히.
-- [1학년 1학기 「우리나라」 — 단원 전체 영상 (8분 4초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-korea-v1.html): 우리나라의 모습을 알고, 우리 문화를 즐기고, 소중히 여겨요. 8분 영상, 자막이 있어요.
-- [1학년 1학기 「우리나라」 — 쉬운 영상 (1분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-korea-easy-v1.html): 태극기는 빨강과 파랑, 우리나라 꽃은 무궁화. 짧고 천천히.
-- [1학년 1학기 「탐험」 — 단원 전체 영상 (9분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-explore-v2.html): 궁금한 곳을 상상하고, 책에서 찾아보고, 그리고 만들어서 나타내요. 9분 영상, 자막이 있어요.
-- [1학년 1학기 「탐험」 — 쉬운 영상 (1분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-1-explore-easy-v1.html): 우주선을 타고, 우주복을 입고, 가방을 메면 준비 끝. 짧고 천천히.
-- [1학년 2학기 「하루」 — 단원 전체 영상 (10분 38초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-day-v1.html): 해가 뜨고 지는 하루를 알고, 건강하게 보내고, 오늘을 소중히 여겨요. 10분 영상, 자막이 있어요.
-- [1학년 2학기 「하루」 — 쉬운 영상 (1분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-day-easy-v1.html): 아침, 낮, 저녁, 밤. 하루의 차례를 짧고 천천히.
-- [1학년 2학기 「약속」 — 단원 전체 영상 (11분 46초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-promise-v1.html): 지구를 위한 약속과 어린이를 위한 약속을 찾아 약속 나무를 채워요. 12분 영상, 자막이 있어요.
-- [1학년 2학기 「약속」 — 쉬운 영상 (1분 50초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-promise-easy-v1.html): 물을 잠가요, 불을 꺼요, 내 물병을 써요. 약속 셋을 짧고 천천히.
-- [1학년 2학기 「상상」 — 단원 전체 영상 (13분 41초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-imagine-v1.html): 감각으로 느끼고, 다르게 보고, "만약에!" 상상하고, 여러 가지로 나타내고, 친구 생각도 좋아해요. 14분 영상, 자막이 있어요.
-- [1학년 2학기 「상상」 — 쉬운 영상 (1분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-imagine-easy-v1.html): 컵 하나로 모자, 망원경, 꽃병을 상상해요. 짧고 천천히.
-- [1학년 2학기 「이야기」 — 단원 전체 영상 (13분 56초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-story-v1.html): 내가 겪은 일을 떠올리고, 알아보고, 함께 만들고, 발표회에서 보여 줘요. 14분 영상, 자막이 있어요.
-- [1학년 2학기 「이야기」 — 쉬운 영상 (1분 45초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-int-1-2-story-easy-v1.html): 기억에 남는 일 하나를 세 마디로 들려줘요. 짧고 천천히.
+- [알파벳 대문자 · 소문자 ① A ~ F (4분 28초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-1-v1.html): A부터 F까지, 영어 글자를 보고 같이 써요. 자막이 있어요.
+- [알파벳 대문자 · 소문자 ② G ~ M (4분 39초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-2-v1.html): G부터 M까지, 영어 글자를 보고 같이 써요. 자막이 있어요.
+- [알파벳 대문자 · 소문자 ③ N ~ T (4분 31초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-3-v1.html): N부터 T까지, 영어 글자를 보고 같이 써요. 자막이 있어요.
+- [알파벳 대문자 · 소문자 ④ U ~ Z (4분 3초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-4-v1.html): U부터 Z까지, 영어 글자를 보고 같이 써요. 자막이 있어요.
+- [알파벳 대문자 · 소문자 ⑤ 쉬운 낱말 12 (4분 14초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-5-v1.html): 쉬운 낱말 12개, 영어 글자를 보고 같이 써요. 자막이 있어요.
+- [알파벳 대문자 · 소문자 쉬운 영상: c · a · t (1분 6초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/topic-abc-easy-v1.html): c · a · t 세 글자로 cat, 영어 글자를 보고 같이 써요. 자막이 있어요.
+- [알파벳 따라 쓰기 — A~Z 대문자 · 소문자, 손가락이나 펜으로](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EC%A1%B0%EC%9E%91-%EC%98%81%EC%96%B4/%EC%A1%B0%EC%9E%91-%EC%95%8C%ED%8C%8C%EB%B2%B3-%EB%94%B0%EB%9D%BC%EC%93%B0%EA%B8%B0-v2.html): 알파벳을 손가락으로 따라 써 봐요. 먼저 보고, 따라 쓰고, 기억해서 써요.
 
 ## 영상자료
 
