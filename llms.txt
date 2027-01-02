@@ -518,6 +518,10 @@
 - [3학년 1학기 5단원 「인물에게 마음을 전해요」 — 쉬운 영상 (1분 42초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-3-1-5-easy-v1.html): 성격은 늘 그런 모습이에요. 글이 바로 말해 주거나, 말과 행동을 봐요. 짧고 천천히.
 - [3학년 1학기 4단원 「중요한 내용을 찾아요」 — 중심 문장 찾기와 간추리기 영상 (17분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-3-1-4-v1.html): 글에서 빼면 안 되는 문장을 찾아요. 우산처럼 다 덮는 문장이 중심 문장! 17분 영상, 자막이 있어요.
 - [3학년 1학기 4단원 「중요한 내용을 찾아요」 — 쉬운 영상 (2분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-3-1-4-easy-v1.html): 다 덮는 우산 문장을 찾아요. 짧고 천천히.
+- [3학년 1학기 4단원 「중요한 내용을 찾아요」 — 주제 영상 ① 설명을 들으며 중요한 내용을 찾아요 (6분 36초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-3-1-4-t1-v1.html): 무엇을 알려고 듣는지 생각하며 들어요. ‘첫째, 둘째’ 뒤의 말과 강조하는 말이 중요해요.
+- [3학년 1학기 4단원 「중요한 내용을 찾아요」 — 주제 영상 ② 중요한 내용을 짧게 메모해요 (6분 20초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-3-1-4-t2-v1.html): 메모는 중요한 내용을 짧게 쓴 글이에요. 제목, 번호, 별표를 쓰면 알아보기 쉬워요.
+- [3학년 1학기 4단원 「중요한 내용을 찾아요」 — 주제 영상 ③ 영상을 보며 중요한 내용을 찾아요 (6분 10초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-3-1-4-t3-v1.html): 영상을 볼 때는 소리를 들으며 그림과 글자도 함께 봐요. 강조하는 내용을 찾아 메모해요.
+- [3학년 1학기 4단원 「중요한 내용을 찾아요」 — 주제 영상 ④ 설명하는 글에서 중요한 내용을 찾아요 (6분 44초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-3-1-4-t4-v1.html): 모르는 낱말은 앞뒤를 읽고 짐작해요. 문단마다 중심 문장과 중요한 낱말을 찾아요.
 - [2학년 1학기 3단원 「겪은 일을 나타내요」 — 꾸며 주는 말과 일기 쓰기 영상 (14분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-3-v2.html): '어떤?' '어떻게?' 하고 물으면 꾸며 주는 말을 찾아요. 오늘 한 일 하나를 네 칸 일기로 써요. 14분 영상, 자막이 있어요.
 - [2학년 1학기 3단원 「겪은 일을 나타내요」 — 쉬운 영상 (2분)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-3-easy-v2.html): 오늘 한 일을 두 문장으로 써요. 짧고 천천히.
 - [2학년 1학기 3단원 「겪은 일을 나타내요」 — 주제 영상 ① 이름을 꾸며 주는 말을 알아요 (6분 29초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/gen-kor-2-1-3-t1-v1.html): ‘어떤?’에 대답하는 말을 찾고, 꾸밀 말 앞에 넣어요.
@@ -1120,6 +1124,7 @@
 - [교과의 말 — ‘감각적 표현’은 무슨 뜻일까? (2분 25초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-sensory-v1.html): 느낀 것을 생생하게 나타낸 말이 ‘감각적 표현’이에요.
 - [교과의 말 — ‘문장의 짜임’은 무슨 뜻일까? (2분 17초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-sentence-form-v1.html): 문장이 어떤 덩어리로 이루어져 있는지가 ‘문장의 짜임’이에요.
 - [교과의 말 — ‘문단’은 무슨 뜻일까? (2분 21초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-paragraph-v1.html): 문장이 모여 한 가지 생각을 나타내는 것이 ‘문단’이에요.
+- [교과의 말 — ‘메모’는 무슨 뜻일까? (2분 12초)](https://kor-sped.github.io/materials-site/%EC%98%81%EC%83%81/subject-words-korean-memo-v1.html): 기억하거나 알리려고 짧게 쓴 글이 ‘메모’예요.
 - [받침 낱말 연습판 — 주제 14개, 누르고 듣기 · 나누기 놀이 · 듣고 찾기](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%97%B0%EC%8A%B5%ED%8C%90-v1.html): 그림을 누르면 소리가 나요. 받침이 있는지 보고 바구니에 넣어요.
 - [받침 낱말 학습지 — 추석 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EC%B6%94%EC%84%9D-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 추석 낱말로 색칠하고, 오려 붙이고, 이어요.
 - [받침 낱말 학습지 — 가족 (6장)](https://kor-sped.github.io/materials-site/%EC%9E%90%EB%A3%8C/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4/%EB%B0%9B%EC%B9%A8-%EB%8B%A8%EC%96%B4-%EA%B0%80%EC%A1%B1-%ED%95%99%EC%8A%B5%EC%A7%80-v2.html): 가족 낱말로 색칠하고, 오려 붙이고, 이어요.
